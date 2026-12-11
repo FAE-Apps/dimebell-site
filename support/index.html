@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Dimebell</title>
+<meta name="description" content="Snooze costs a dime. Getting up is free.">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header>
+<a class="brand" href="../"><img src="../assets/icon.png" alt="">Dimebell</a>
+<nav><a href="../support/">Support</a><a href="../terms/">Terms</a><a href="../privacy/">Privacy</a></nav>
+</header>
+<main>
+<h1>Support</h1>
+<p class="lead">Questions, a fee to dispute, or something not ringing right? We're here.</p>
+<div class="card">
+<h2>Contact us</h2>
+<p>Email <strong>[SUPPORT EMAIL]</strong>. Include the email on your account and, for a fee, the alarm date. You can also dispute any fee in the app within 30 days (Tab &rarr; the fee &rarr; Dispute).</p>
+<p>To delete your account, open Settings &rarr; Delete account, or email us.</p>
+</div>
+<h2>How Dimebell works</h2>
+<div class="card"><h3>How it works</h3><ul><li>Stop is always free.</li><li>Each snooze (10 minutes) adds $0.10 to your tab.</li><li>Not up within 15 minutes of the first ring? That&#x27;s $1, once per alarm.</li><li>Fees go on a tab. Your card is charged when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.</li></ul></div>
+<div class="card"><h3>Grace: slack you earn</h3><ul><li>Getting up earns Grace. Up on time: +2. Up early, in the 30 minutes before your alarm: +3. Kept your wind-down (honor system): +1. 10 Grace covers one snooze, up to 2 a week. Grace never covers the $1 late fee. Grace is not money. It has no cash value and can&#x27;t be bought, sold or refunded.</li></ul></div>
+<div class="card"><h3>Fair by design</h3><ul><li>Caps: never more than $2 a day, $10 a week or $30 a month.</li><li>No ring, no charge. If we can&#x27;t confirm your alarm rang, that alarm has no fees.</li><li>4 sick days every 30 days, usable up to 12 hours after the alarm.</li><li>Pause for vacation or a rough patch, as long as you need.</li><li>A notice for every fee, a reminder the day before every card charge, and a receipt after.</li><li>Dispute any fee in the app within 30 days. Your first dispute each month is approved automatically.</li><li>Remove your card or delete your account in Settings, any time.</li></ul></div>
+<div class="card"><h3>You agree first</h3><ul><li>You need a card to set an alarm, and charges start only after you read and agree to a separate charge authorization. Nothing is pre-checked.</li></ul></div>
+<div class="card"><h3>What your phone allows (the honest part)</h3><ul><li>iPhone needs iOS 26 or later. Alarms ring through Silent mode and Focus, even if Dimebell is closed.</li><li>iPhone doesn&#x27;t let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the built-in test ring.</li><li>Dimebell checks your settings when you set an alarm and again at bedtime. If something can&#x27;t be confirmed, your alarm still rings, but that night has no charges and no Grace.</li><li>If your phone is off or out of battery, the alarm can&#x27;t ring, and you won&#x27;t be charged.</li></ul></div>
+<div class="card"><h3>Good to know</h3><ul><li>For adults 18 and older in the US.</li><li>Dimebell is an alarm with stakes, not a sleep or health product. It makes no medical claims.</li><li>Most adults need 7 or more hours of sleep. Dimebell never rewards cutting it short.</li><li>Cards are saved and charged by Stripe. Dimebell never stores your full card number.</li><li>Set the alarm. Get up. Keep your dime.</li></ul></div>
+<h2>What your phone allows</h2>
+<p>We&#x27;d rather be honest than promise what phones can&#x27;t do.</p>
+<ul>
+<li>iPhone (iOS 26 or later): alarms ring through Silent mode and Focus, even if Dimebell is closed. iPhone doesn&#x27;t let apps read or change alarm volume, so keep Ringtone and Alerts up and run a test ring.</li>
+<li>Android 8 or later: Dimebell rings on your alarm volume and can raise it while ringing. Some phones close apps to save battery, so set Dimebell&#x27;s battery use to Unrestricted.</li>
+<li>We never charge when we&#x27;re unsure. Phone off, app closed by your phone, or no record of a ring? No charge.</li>
+<li>You can always stop the alarm. Stop is free.</li>
+</ul>
+<h3>Platform details</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>iPhone (iOS 26+)</th>
+<th>Android 8+</th>
+<th>Web / Expo Go</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alarm engine</td>
+<td>AlarmKit (system alarm)</td>
+<td><code>AlarmManager.setAlarmClock</code> + our ringing service</td>
+<td>JS simulation (demo only)</td>
+</tr>
+<tr>
+<td>Rings when the app is closed</td>
+<td>✅ Yes, the system schedules it</td>
+<td>✅ Yes, unless the app is force-stopped or killed by aggressive battery settings</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Rings on Silent / Vibrate</td>
+<td>✅ Yes</td>
+<td>✅ Yes (uses the alarm volume, not the ringer)</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Rings through Focus / Do Not Disturb</td>
+<td>✅ Yes</td>
+<td>✅ If "Alarms" are allowed in DND/Modes (the default). The readiness check flags it if not</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Ringing screen</td>
+<td>System AlarmKit UI (Lock Screen, Dynamic Island, StandBy, Apple Watch). We set the title, button text and tint only</td>
+<td>Our full-screen activity (A4), shown over the lock screen</td>
+<td>—</td>
+</tr>
+<tr>
+<td>App can read the alarm volume</td>
+<td>❌ No API</td>
+<td>✅ <code>STREAM_ALARM</code></td>
+<td>❌</td>
+</tr>
+<tr>
+<td>App can raise the volume</td>
+<td>❌ iOS controls loudness</td>
+<td>✅ Raised to your chosen minimum while ringing, then restored. Some OEMs clamp this</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>How long it rings</td>
+<td>Until you stop or snooze. The system default sound loops; iOS sets any hard limit (unverified)</td>
+<td>Until you stop or snooze, max 15 min, then logged as <code>timeout</code> (unattended)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Snooze</td>
+<td>10 min (AlarmKit countdown, <code>postAlert = 600</code>)</td>
+<td>10 min (re-armed with <code>setAlarmClock</code>)</td>
+<td>10 min (simulated)</td>
+</tr>
+<tr>
+<td>Survives reboot</td>
+<td>✅</td>
+<td>✅ Re-armed at boot, before first unlock if direct boot works (§4)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Ring evidence for charges</td>
+<td>Stop/Snooze App Intents write to the App Group log. The <code>alarmUpdates</code> observer is a backup. Ring time is inferred as the scheduled time when only a Stop/Snooze is seen (see §3)</td>
+<td>The service logs <code>ring</code> when audio starts, plus <code>stop</code>/<code>snooze</code>/<code>timeout</code></td>
+<td>Never counts</td>
+</tr>
+<tr>
+<td>Custom alarm sounds</td>
+<td>❌ Not in M1 (reports of custom sounds playing only once)</td>
+<td>❌ Not in M1 (uses the default alarm sound)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Detects phone use at night</td>
+<td>❌ Not in v1</td>
+<td>❌ Not in v1</td>
+<td>❌</td>
+</tr>
+<tr>
+<td>Charges possible</td>
+<td>✅</td>
+<td>✅</td>
+<td>❌ Demo only</td>
+</tr>
+</tbody>
+</table>
+
+</main>
+<footer>
+<p><a href="../terms/">Terms of Use</a><a href="../privacy/">Privacy Policy</a><a href="../charge-authorization/">Charge Authorization</a><a href="../support/">Support</a></p>
+<p>Dimebell is for adults 18 and older in the US. It is an alarm with stakes, not a sleep or health product.</p>
+</footer>
+</body>
+</html>

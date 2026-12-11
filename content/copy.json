@@ -1,0 +1,715 @@
+{
+  "_meta": {
+    "version": "1.1.0",
+    "date": "2026-12-11",
+    "locale": "en-US",
+    "placeholders": "Curly braces are filled by the app, e.g. {amount}. Money placeholders arrive pre-formatted as US dollars with a $ sign and cents only when needed: $0.10, $1, $1.10, $5.20. Grace placeholders are plain whole numbers, never with $.",
+    "rules": "Money is always exact. Grace is never called money, credits, cash or balance. No medical claims. No shame words. See docs/design/copy.md."
+  },
+
+  "brand": {
+    "appName": "Dimebell",
+    "storeName": "Dimebell: Accountability Alarm",
+    "tagline": "Snooze costs a dime. Getting up is free.",
+    "demoBadge": "Demo mode: no real charges"
+  },
+
+  "onboarding": {
+    "skip": "Skip",
+    "next": "Next",
+    "start": "Let's set it up",
+    "cards": [
+      {
+        "id": "accountability",
+        "headline": "Accountability is the whole point.",
+        "body": "Dimebell puts a little money on your wake-up, so tonight's promise holds tomorrow.",
+        "imageAlt": "A woman sitting up in bed at sunrise, smiling at her phone."
+      },
+      {
+        "id": "how",
+        "headline": "Snooze costs a dime.",
+        "body": "Each snooze: $0.10. Not up within 15 minutes of the first ring: $1. Getting up is free.",
+        "imageAlt": "A woman leaning on a sunny kitchen counter with coffee, smiling at her phone."
+      },
+      {
+        "id": "grace",
+        "headline": "Getting up earns Grace.",
+        "body": "On-time mornings earn Grace. 10 Grace covers one snooze. It's not money, just a little slack.",
+        "imageAlt": "A woman with a gym bag outside a gym at dawn, checking her phone."
+      },
+      {
+        "id": "fairness",
+        "headline": "Fair, by design.",
+        "body": "Caps: $2 a day, $10 a week, $30 a month. No ring, no charge. Sick days included.",
+        "imageAlt": "A woman on a morning train with coffee, calmly checking her phone."
+      }
+    ]
+  },
+
+  "auth": {
+    "title": "Make your account",
+    "subtitle": "Your account keeps your alarms, your tab and your Grace in one place.",
+    "emailLabel": "Email",
+    "emailPlaceholder": "you@example.com",
+    "passwordLabel": "Password",
+    "passwordHint": "At least 8 characters.",
+    "createAccount": "Create account",
+    "signIn": "Sign in",
+    "haveAccount": "Already have an account? Sign in",
+    "noAccount": "New here? Make an account",
+    "forgotPassword": "Forgot password?",
+    "resetSent": "Check your email for a reset link.",
+    "signOut": "Sign out",
+    "legalLine": "Next up: our Terms and Privacy Policy, in plain words. Charges get their own OK later."
+  },
+
+  "ageGate": {
+    "title": "Quick check",
+    "body": "Dimebell can charge a card, so it's for adults in the US only.",
+    "birthdateLabel": "Your date of birth",
+    "countryLine": "I live in the United States.",
+    "continue": "Continue",
+    "under18Title": "Sorry, Dimebell is 18+",
+    "under18Body": "Because Dimebell charges a card, you need to be 18 or older to use it.",
+    "notUsTitle": "US only for now",
+    "notUsBody": "Dimebell is only available in the United States right now. We hope to grow soon."
+  },
+
+  "terms": {
+    "title": "The fine print, in plain words",
+    "summary": [
+      "Dimebell is an alarm with stakes you choose to set for yourself.",
+      "You're responsible for charges caused by your own taps, like snoozing, as recorded by the app.",
+      "If the app, your phone or our systems fail, you don't pay. No ring, no charge.",
+      "You can dispute any fee within 30 days, pause any time, and delete your account in Settings."
+    ],
+    "readFull": "Read the full Terms of Service",
+    "readPrivacy": "Read the Privacy Policy",
+    "checkbox": "I've read and agree to the Terms of Service and Privacy Policy.",
+    "continue": "Agree and continue",
+    "note": "This doesn't turn on charges. You'll OK those on their own screen."
+  },
+
+  "connectCard": {
+    "title": "Connect a card",
+    "why": "Your card is how the alarm keeps its promise. Without stakes, it's just another alarm you can ignore.",
+    "gate": "You can set alarms once a card is connected and you've agreed to the charges.",
+    "nothingToday": "Nothing is charged today.",
+    "security": "Your card is saved by Stripe, our payment partner. Dimebell never sees or stores your full card number.",
+    "addCard": "Add card",
+    "changeCard": "Change card",
+    "cardOnFile": "{brand} •••• {last4}",
+    "saved": "Card saved.",
+    "demoLabel": "Demo mode: no real charges",
+    "demoBody": "This build uses a pretend card. Every fee is make-believe, so try anything.",
+    "demoAddCard": "Use demo card"
+  },
+
+  "authorization": {
+    "title": "Your charge authorization",
+    "intro": "This is the whole deal. Please read it before you agree.",
+    "authorizes": "You authorize {legalEntity}, {cityState}, to charge your {brand} •••• {last4} for fees you choose to set for yourself:",
+    "triggers": [
+      "$0.10 each time you snooze, even after the 15-minute mark. A snooze lasts 10 minutes.",
+      "$1 if you don't stop the alarm within 15 minutes of its first ring. Once per alarm."
+    ],
+    "capsTitle": "Caps",
+    "caps": "Never more than $2 a day, $10 a week or $30 a month, all fees added together.",
+    "graceTitle": "Grace",
+    "grace": "Grace you earn by getting up can cover a snooze. It never covers the $1 late fee. Grace has no cash value and can't be bought, sold or refunded.",
+    "whenTitle": "When your card is charged",
+    "when": "Fees go on a tab. We charge your card when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.",
+    "range": "Each card charge is between $0.50 and $7.00. If a charge would ever fall outside that, we'll tell you at least 10 days ahead. A tab under $0.50 rolls forward.",
+    "notices": "You'll get a notice for every fee, a reminder 24 hours before each card charge, and a receipt after.",
+    "noRingTitle": "No ring, no charge",
+    "noRing": "If we can't confirm your alarm rang (phone off, app closed by your phone, a failed check or our mistake), that alarm has no fees.",
+    "disputeTitle": "Disputes",
+    "dispute": "Think a fee is wrong? Open it in your Tab and tap Dispute within 30 days. Your first dispute each month is approved automatically. Others are reviewed by a person.",
+    "cancelTitle": "How to stop",
+    "cancel": "Remove your card in Settings › Payment and charges, or delete your account in Settings › Account. Either works right away. Alarms you've set still ring, with no fees or Grace, but new or changed alarms need a card. Fees from before are still settled; when you delete your account, a tab under $0.50 is forgiven. Want a break instead? Use Pause.",
+    "eligibility": "You're 18 or older and live in the US. You agree to get these terms, receipts and notices electronically. We'll email you a copy, and you can view it any time in Settings.",
+    "checkbox": "I authorize Dimebell to charge my card for these fees, on these terms.",
+    "slideToAgree": "Slide to agree",
+    "slideDisabledHint": "Tick the box above first.",
+    "slideA11y": "Slide to agree to the charge authorization. Double-tap and hold, then drag right.",
+    "agreed": "You're all set. Charges are on.",
+    "notNow": "Not now",
+    "notNowNote": "You can look around, but alarms stay off until you agree.",
+    "viewTerms": "Terms of Service",
+    "versionLine": "Authorization version {version}",
+    "reconsentTitle": "Our charge terms changed",
+    "reconsentBody": "Here's what's different. Nothing changes for you until you agree again. Until then, your alarms ring with no charges.",
+    "reconsentOld": "Before",
+    "reconsentNew": "Now",
+    "emailCopySent": "We emailed a copy of your authorization to {email}."
+  },
+
+  "readiness": {
+    "title": "Readiness check",
+    "subtitle": "We check these so your alarm can really ring. If something fails, your alarm still rings, but that night has no charges.",
+    "allGood": "All set. Charges are on tonight.",
+    "runAgain": "Check again",
+    "fix": "Fix it",
+    "statusOk": "Ready",
+    "statusFail": "Needs a fix",
+    "statusWarn": "Worth a look",
+    "rows": {
+      "card": {
+        "title": "Card connected",
+        "ok": "{brand} •••• {last4} is ready.",
+        "fix": "Add or update your card to set alarms."
+      },
+      "notifications": {
+        "title": "Notifications",
+        "ok": "On. You'll see fees, Grace and bedtime checks.",
+        "fix": "Turn on notifications for Dimebell in Settings so you see every fee the moment it happens."
+      },
+      "alarmPermission": {
+        "title": "Alarm permission",
+        "ok": "Dimebell can schedule alarms.",
+        "fixIos": "Open Settings › Dimebell › Alarms and turn it on.",
+        "fixAndroid": "Open Settings › Apps › Dimebell › Alarms & reminders and allow it."
+      },
+      "exactAlarms": {
+        "title": "Exact alarms (Android)",
+        "ok": "Your alarm will ring on the minute.",
+        "fix": "Allow \"Alarms & reminders\" for Dimebell so your phone doesn't delay the alarm."
+      },
+      "fullScreen": {
+        "title": "Full-screen alarm (Android)",
+        "ok": "The alarm will fill your screen, even when locked.",
+        "fix": "Allow full-screen notifications for Dimebell. Without it, the alarm may show as a small banner."
+      },
+      "battery": {
+        "title": "Battery optimization (Android)",
+        "ok": "Your phone won't put Dimebell to sleep.",
+        "fix": "Set Dimebell's battery use to \"Unrestricted\". Some phones close apps overnight to save power."
+      },
+      "doNotDisturb": {
+        "title": "Do Not Disturb (Android)",
+        "ok": "Alarms are allowed during Do Not Disturb.",
+        "fix": "In Do Not Disturb or Modes, allow Alarms so Dimebell can ring."
+      },
+      "alarmVolume": {
+        "title": "Alarm volume",
+        "okAndroid": "Alarm volume is up. Dimebell will raise it to your minimum while it rings.",
+        "fixAndroid": "Your alarm volume is at {percent}%. Turn it up, or let Dimebell raise it while ringing.",
+        "iosAttest": "iPhone doesn't let apps read or change alarm volume. Turn up Ringtone and Alerts in Settings › Sounds & Haptics, then confirm.",
+        "iosAttestButton": "My volume is up"
+      },
+      "silentSwitch": {
+        "title": "Silent mode and Focus (iPhone)",
+        "body": "Good news: Dimebell alarms ring through Silent mode and Focus. Loudness follows your Ringtone and Alerts volume."
+      },
+      "testRing": {
+        "title": "Test ring",
+        "ok": "Test ring heard and stopped on {date}.",
+        "fix": "Run a 10-second test so we know your phone can ring and record your Stop.",
+        "button": "Ring in 10 seconds",
+        "waiting": "Ringing in {seconds} seconds. Tap Stop when you hear it.",
+        "passed": "Heard it. Test passed.",
+        "failed": "We didn't record your Stop. Check the items above and try again.",
+        "due": "Time for a quick test ring. We ask after phone or app updates, and once a week."
+      },
+      "scheduled": {
+        "title": "Alarm scheduled",
+        "ok": "Your phone has tomorrow's alarm.",
+        "fix": "Your phone doesn't show this alarm. Tap to set it again."
+      },
+      "clock": {
+        "title": "Time and time zone",
+        "ok": "Your clock looks right.",
+        "fix": "Your time zone changed. We've moved your alarm. Check it looks right."
+      }
+    },
+    "chargesOffTonight": {
+      "title": "Charges off tonight",
+      "body": "We couldn't confirm {item}. Your alarm will still ring, but tonight has no fees and no Grace.",
+      "cta": "Fix it",
+      "fixedTitle": "Fixed. Charges are back on.",
+      "fixedBody": "Tonight counts again."
+    }
+  },
+
+  "home": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "nextAlarm": "Next alarm",
+    "nextAlarmValue": "{day} at {time}",
+    "statusArmed": "Armed. Charges on.",
+    "statusChargesOff": "Rings tonight. Charges off.",
+    "statusPaused": "Paused until {date}. No charges.",
+    "statusNoCard": "Add a card to set alarms.",
+    "statusCardProblem": "Card problem. Alarms ring, no charges.",
+    "statusNeedsFix": "{count} thing needs a fix.",
+    "statusNeedsFixPlural": "{count} things need a fix.",
+    "stakesLine": "Snooze $0.10 · Late $1 · Cap $2 a day",
+    "tabLabel": "Your tab",
+    "tabValue": "{amount}",
+    "tabSettles": "Charges at $5 or on {date}",
+    "weekCap": "This week: {weekAmount} of $10",
+    "graceLabel": "Grace",
+    "graceValue": "{grace} Grace",
+    "graceCovers": "Covers {count} snooze",
+    "graceCoversPlural": "Covers {count} snoozes",
+    "graceCoversNone": "{needed} more to cover a snooze",
+    "streak": "{count} mornings up in a row",
+    "addAlarm": "Add alarm",
+    "imUp": "I'm up",
+    "imUpHint": "Up before your alarm? Stop it now. In the 30 minutes before it rings, that can earn Up early."
+  },
+
+  "alarmEditor": {
+    "titleNew": "New alarm",
+    "titleEdit": "Edit alarm",
+    "time": "Time",
+    "repeat": "Repeat",
+    "repeatOnce": "Once",
+    "repeatWeekdays": "Weekdays",
+    "repeatEveryDay": "Every day",
+    "label": "Label",
+    "labelPlaceholder": "Work, gym, anything",
+    "snooze": "Snooze",
+    "snoozeValue": "10 minutes · $0.10 each",
+    "lateValue": "Not up in 15 minutes: $1",
+    "oneSnoozeNote": "You get one snooze before the 15-minute mark.",
+    "sound": "Sound",
+    "bedtime": "Bedtime reminder",
+    "bedtimeValue": "{time}",
+    "preview": "Tomorrow at {time}: snooze $0.10, late $1. Never more than $2 a day.",
+    "earlyNote": "Changing the time within 8 hours of the alarm means no Up early bonus that morning.",
+    "save": "Save alarm",
+    "delete": "Delete alarm",
+    "deleteConfirm": "Delete this alarm?",
+    "skipNext": "Skip next ring",
+    "skipNextDone": "Skipped {date}. No charges, no Grace for that one.",
+    "shortSleepNote": "Heads up: that's under 7 hours in bed. Most adults need 7 or more hours of sleep.",
+    "shortSleepAdjust": "Adjust",
+    "shortSleepKeep": "Keep it",
+    "gateNoCard": "Add a working card and OK the charges to set or change alarms. You can still turn an alarm off.",
+    "gateChargesOff": "Saved. This alarm will ring, but charges are off until the readiness check passes."
+  },
+
+  "ringing": {
+    "title": "Time to get up",
+    "label": "{label}",
+    "time": "{time}",
+    "stop": "Stop",
+    "snoozePaid": "Snooze · $0.10",
+    "snoozeGrace": "Snooze · use Grace (10)",
+    "snoozeCapReached": "Snooze · $0 (cap reached)",
+    "snoozeChargesOff": "Snooze · no charge tonight",
+    "graceWeekLimit": "Grace covers up to 2 snoozes a week. This one is $0.10.",
+    "lateClock": "Late fee at {time}",
+    "oneSnoozeNote": "One snooze fits before the 15-minute mark.",
+    "lateHit": "15 minutes passed. Late fee: $1. Snoozes still cost $0.10.",
+    "stopA11y": "Stop alarm. Free.",
+    "snoozePaidA11y": "Snooze for 10 minutes. Adds 10 cents to your tab.",
+    "snoozeGraceA11y": "Snooze for 10 minutes. Uses 10 Grace, no charge.",
+    "systemAlarmStop": "Stop",
+    "systemAlarmSnooze": "Snooze $0.10",
+    "systemAlarmSnoozeGrace": "Snooze (Grace)",
+    "snoozedCountdown": "Ringing again at {time}",
+    "snoozedPosted": "+$0.10 on your tab",
+    "snoozedCovered": "Covered by Grace. Nothing on your tab."
+  },
+
+  "morning": {
+    "onTime": {
+      "title": "Up on time.",
+      "body": "First ring, no snooze. That's the deal, kept.",
+      "grace": "+2 Grace",
+      "charge": "$0 today"
+    },
+    "upEarly": {
+      "title": "Up before the bell.",
+      "body": "You beat your alarm. Nice and easy.",
+      "grace": "+3 Grace",
+      "charge": "$0 today",
+      "shortSleepNoBonus": "Up early, but that left under 7 hours planned in bed, so no Grace this time. Rest counts too."
+    },
+    "snoozed": {
+      "title": "Snoozed ×{count}.",
+      "body": "Up before the 15-minute mark. That's a win with a small fee.",
+      "charge": "+{amount} on your tab",
+      "chargeCovered": "{covered} covered by Grace. +{amount} on your tab.",
+      "chargeAllCovered": "Covered by Grace. $0 on your tab."
+    },
+    "late": {
+      "title": "Late today.",
+      "body": "Tomorrow's a new one.",
+      "charge": "+{amount} on your tab ($1 late fee{snoozePart})",
+      "snoozePart": " + {snoozeAmount} snoozes",
+      "graceNote": "Grace can't cover the late fee. Feeling unwell? Use a sick day."
+    },
+    "excused": {
+      "title": "Excused.",
+      "bodySick": "Sick day. No fees, no Grace. Feel better.",
+      "bodyPause": "Paused. No fees, no Grace.",
+      "bodyTimeZone": "Your clock or time zone changed, so this one doesn't count.",
+      "bodyDispute": "Dispute approved. Fees removed.",
+      "charge": "$0 today"
+    },
+    "notVerified": {
+      "title": "Not verified.",
+      "body": "We couldn't confirm your alarm rang, so it doesn't count. No ring, no charge.",
+      "charge": "$0 today",
+      "tip": "Run the readiness check so tomorrow counts."
+    },
+    "chargesOff": {
+      "title": "Charges were off.",
+      "body": "{reason}. Your alarm rang, but this morning has no fees and no Grace.",
+      "charge": "$0 today"
+    },
+    "capReached": "Today's $2 cap is reached. No more fees today.",
+    "weekCapReached": "This week's $10 cap is reached. No more fees until Monday.",
+    "monthCapReached": "This month's $30 cap is reached. No more fees until the 1st.",
+    "sickDayCta": "Use a sick day",
+    "disputeCta": "Dispute",
+    "done": "Done"
+  },
+
+  "tab": {
+    "title": "Tab",
+    "openTab": "Open tab",
+    "settleRule": "We charge your card when the tab reaches $5 or on {date}, whichever comes first.",
+    "nextPreview": "Charge preview: {amount} to {brand} •••• {last4} on {date}.",
+    "weekCap": "This week: {weekAmount} of $10",
+    "monthCap": "This month: {monthAmount} of $30",
+    "history": "History",
+    "itemSnooze": "Snooze · {time}",
+    "itemLate": "Late fee · {alarmLabel}",
+    "itemCovered": "Snooze covered by Grace",
+    "itemVoided": "Voided · {reason}",
+    "itemDisputed": "Dispute pending",
+    "itemRefunded": "Refunded",
+    "reasonSickDay": "sick day",
+    "reasonDispute": "dispute approved",
+    "reasonNoRing": "no ring, no charge",
+    "settlement": "Charged {amount} · {brand} •••• {last4}",
+    "settlementFailed": "Card declined · {amount} still open",
+    "rolledForward": "Under $0.50, rolled forward",
+    "viewReceipt": "View receipt",
+    "dispute": "Dispute"
+  },
+
+  "dispute": {
+    "title": "Dispute this fee",
+    "itemLine": "{item} · {amount} · {date}",
+    "body": "Tell us what happened. A sentence is plenty.",
+    "reasons": [
+      "My alarm didn't ring",
+      "I didn't tap snooze",
+      "I was up on time",
+      "I was sick or had an emergency",
+      "Something else"
+    ],
+    "notePlaceholder": "Optional details",
+    "submit": "Send dispute",
+    "autoApproved": "Approved. {amount} is off your tab.",
+    "underReview": "Sent. A person will review it and we'll let you know. This fee won't be charged while we look.",
+    "approved": "Approved. {amount} is off your tab.",
+    "declined": "We looked, and this fee stays. Here's why: {reason}",
+    "firstFreeNote": "Your first dispute each month is approved automatically.",
+    "windowNote": "You can dispute a fee for 30 days after it lands on your tab.",
+    "tooLate": "This fee is more than 30 days old, so it can't be disputed in the app. Contact support if something looks wrong."
+  },
+
+  "grace": {
+    "title": "Grace",
+    "lead": "Grace is a little slack you earn by getting up. It's not money.",
+    "haveLine": "You have {grace} Grace",
+    "coversLine": "That covers {count} snooze",
+    "coversLinePlural": "That covers {count} snoozes",
+    "earnTitle": "How to earn",
+    "earn": [
+      "Up on time (first ring, no snooze): +2",
+      "Up early (stop it in the 30 minutes before it rings): +3, once a day",
+      "Wind-down kept (honor system): +1"
+    ],
+    "earlyRules": "Up early counts when the alarm was set at least 8 hours ahead and not changed, and you still planned 7 or more hours in bed.",
+    "spendTitle": "How it's used",
+    "spend": [
+      "10 Grace covers one snooze.",
+      "Up to 2 covered snoozes a week.",
+      "Grace never covers the $1 late fee."
+    ],
+    "autoUse": "Use Grace automatically on snooze",
+    "autoUseHint": "On: when you have 10 or more, a snooze uses Grace instead of $0.10. Off: snoozes go on your tab and you save Grace.",
+    "limitsTitle": "Limits",
+    "limits": [
+      "You can hold up to 30 Grace.",
+      "Each Grace expires 30 days after you earn it.",
+      "No Grace on paused, sick, unverified or charges-off mornings."
+    ],
+    "full": "Grace full (30). Use some to earn more.",
+    "expiring": "{grace} Grace expire on {date}.",
+    "legal": "Grace has no cash value. It can't be bought, sold, transferred, refunded or exchanged for money, and it ends if you delete your account.",
+    "historyTitle": "Grace history",
+    "historyEarned": "+{grace} · {reason}",
+    "historySpent": "−10 · covered a snooze",
+    "historyExpired": "−{grace} · expired"
+  },
+
+  "sickDay": {
+    "title": "Sick day",
+    "body": "Not well? Take a sick day. No reason needed. It removes that alarm's fees.",
+    "remaining": "{count} of 4 left in the last 30 days",
+    "window": "Use it up to 12 hours after the alarm.",
+    "noGrace": "Sick days earn no Grace.",
+    "confirm": "Use a sick day",
+    "done": "Sick day used. {amount} removed. Rest up.",
+    "noneLeft": "You've used 4 sick days in the last 30 days. Need more time? Pause your alarms instead.",
+    "tooLate": "Sick days work up to 12 hours after the alarm. You can still dispute the fee."
+  },
+
+  "pause": {
+    "title": "Pause",
+    "body": "Vacation, new baby, night shifts, a rough week. Pause for as long as you need.",
+    "how": "While paused: no charges, no Grace. Your alarms can still ring if you want them to.",
+    "from": "From",
+    "until": "Until",
+    "untilOpen": "Until I turn it back on",
+    "ringWhilePaused": "Keep my alarms ringing",
+    "confirm": "Pause charges",
+    "active": "Paused until {date}. No charges, no Grace.",
+    "activeOpen": "Paused. No charges, no Grace.",
+    "resume": "Resume now",
+    "resumed": "Welcome back. Charges are on from your next alarm.",
+    "careNudge": "Taking care of yourself comes first. Want to pause alarms for a few days?",
+    "careNudgeYes": "Pause",
+    "careNudgeNo": "No thanks"
+  },
+
+  "windDown": {
+    "title": "Wind-down",
+    "body": "An honor-system bedtime. Tap \"Going to sleep\" and put the phone down. Keep it, earn +1 Grace.",
+    "honor": "Honor system. Dimebell can't see what other apps you use.",
+    "start": "Going to sleep",
+    "started": "Sleep well. Your alarm is set for {time}.",
+    "rule": "Open Dimebell before your alarm for anything except checking it, and tonight's +1 doesn't count.",
+    "morningAsk": "Did you stay off your phone last night?",
+    "morningYes": "Yes",
+    "morningNo": "Not really",
+    "morningYesResult": "+1 Grace for winding down.",
+    "morningNoResult": "Thanks for being honest. Tonight's a fresh try.",
+    "reminder": "Bedtime in 30 minutes. A good time to start winding down.",
+    "tip": "Tip: start winding down 30 minutes before bed, screens off.",
+    "toggle": "Wind-down reminders",
+    "bedtimeLabel": "Bedtime"
+  },
+
+  "settings": {
+    "title": "Settings",
+    "sectionAlarms": "Alarms",
+    "sectionMoney": "Payment and charges",
+    "sectionGrace": "Grace",
+    "sectionBreaks": "Breaks",
+    "sectionHelp": "Help",
+    "sectionAccount": "Account",
+    "readiness": "Readiness check",
+    "testRing": "Test ring",
+    "windDown": "Wind-down",
+    "card": "Card",
+    "removeCard": "Remove card",
+    "removeCardConfirmTitle": "Remove your card?",
+    "removeCardConfirmBody": "Fees stop right away. Alarms you've set keep ringing, with no fees and no Grace. To set or change an alarm, add a card again. Your open tab of {amount} is still due.",
+    "removeCardConfirm": "Remove card",
+    "authorization": "Your charge authorization",
+    "authorizationSigned": "Agreed {date} · version {version}",
+    "caps": "Caps: $2 a day · $10 a week · $30 a month",
+    "graceAutoUse": "Use Grace automatically",
+    "sickDays": "Sick days",
+    "pause": "Pause",
+    "notifications": "Notifications",
+    "howItWorks": "How Dimebell works",
+    "platformLimits": "What your phone allows",
+    "contact": "Contact support",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "deleteAccount": "Delete account",
+    "signOut": "Sign out",
+    "demoMode": "Demo mode",
+    "demoModeHint": "Demo mode: no real charges. Fees and tabs are pretend.",
+    "version": "Version {version}"
+  },
+
+  "platformLimits": {
+    "title": "What your phone allows",
+    "lead": "We'd rather be honest than promise what phones can't do.",
+    "iphone": "iPhone (iOS 26 or later): alarms ring through Silent mode and Focus, even if Dimebell is closed. iPhone doesn't let apps read or change alarm volume, so keep Ringtone and Alerts up and run a test ring.",
+    "android": "Android 8 or later: Dimebell rings on your alarm volume and can raise it while ringing. Some phones close apps to save battery, so set Dimebell's battery use to Unrestricted.",
+    "neverSure": "We never charge when we're unsure. Phone off, app closed by your phone, or no record of a ring? No charge.",
+    "stop": "You can always stop the alarm. Stop is free."
+  },
+
+  "deleteAccount": {
+    "title": "Delete account",
+    "body": "This deletes your account, alarms and Grace, and removes your card.",
+    "tab": "Your open tab of {amount} is charged to your card now. Nothing after that.",
+    "tabZero": "Your tab is $0. Nothing more will be charged.",
+    "tabForgiven": "Your open tab of {amount} is under $0.50, so it's on us. Nothing will be charged.",
+    "tabNoCard": "There's no working card to charge your open tab of {amount}, so it's on us. Nothing will be charged.",
+    "grace": "Your {grace} Grace ends with your account. It has no cash value.",
+    "records": "We keep only the payment and consent records the law requires.",
+    "confirmLabel": "This can't be undone.",
+    "confirm": "Delete my account",
+    "done": "Your account is deleted. We emailed a confirmation. Thanks for trying Dimebell."
+  },
+
+  "nudges": {
+    "threeLate": {
+      "body": "Three late mornings in a row. Try a bedtime 30 minutes earlier this week?",
+      "yes": "Set bedtime",
+      "no": "Not now"
+    },
+    "shortSleep": {
+      "body": "Heads up: that's under 7 hours in bed. Most adults need 7 or more hours of sleep.",
+      "yes": "Adjust",
+      "no": "Keep it"
+    },
+    "consistency": {
+      "body": "Waking within about an hour of the same time every day, weekends too, can make mornings easier.",
+      "yes": "Got it"
+    },
+    "struggling": {
+      "body": "Struggling to wake up, or sleepy during the day? Talk with your health care provider or an AASM-accredited sleep center.",
+      "yes": "Learn more",
+      "no": "Dismiss"
+    },
+    "drowsyDriving": {
+      "body": "Short night? If you feel drowsy, don't drive. If you get sleepy at the wheel, pull over somewhere safe.",
+      "yes": "OK"
+    },
+    "highTab": {
+      "body": "This week's tab is {weekAmount}. Want to move your alarm or take a break?",
+      "yes": "Edit alarm",
+      "no": "Keep going"
+    },
+    "snoozeHeavy": {
+      "body": "Snooze-heavy week. Try charging your phone across the room so Stop means standing up.",
+      "yes": "Got it"
+    },
+    "dontShowAgain": "Don't show again"
+  },
+
+  "notifications": {
+    "chargePosted": {
+      "title": "Snooze: +$0.10",
+      "body": "Tab: {tabAmount}. Today: {dayAmount} of $2."
+    },
+    "chargeCovered": {
+      "title": "Snooze covered by Grace",
+      "body": "−10 Grace. Nothing added to your tab. {grace} Grace left."
+    },
+    "lateFeePosted": {
+      "title": "Late fee: +$1",
+      "body": "Tab: {tabAmount}. Unwell? You can use a sick day for 12 hours."
+    },
+    "capReached": {
+      "title": "Cap reached",
+      "bodyDay": "Today's $2 cap is reached. No more fees today.",
+      "bodyWeek": "This week's $10 cap is reached. No more fees until Monday.",
+      "bodyMonth": "This month's $30 cap is reached. No more fees until the 1st."
+    },
+    "graceEarned": {
+      "title": "+{grace} Grace",
+      "bodyOnTime": "Up on time. You have {total} Grace.",
+      "bodyEarly": "Up early. You have {total} Grace.",
+      "bodyWindDown": "Wind-down kept. You have {total} Grace.",
+      "bodyFull": "Grace full at 30. Nice."
+    },
+    "settlementPreview": {
+      "title": "Card charge tomorrow: {amount}",
+      "body": "{count} fees on {brand} •••• {last4}. Tap to review or dispute."
+    },
+    "settlementReceipt": {
+      "title": "Charged {amount}",
+      "body": "Your tab is settled on {brand} •••• {last4}. Tap for the itemized receipt."
+    },
+    "bedtimeRecheckFailed": {
+      "title": "Charges off tonight",
+      "body": "We couldn't confirm {item}. Your alarm still rings. Fix it to make tonight count."
+    },
+    "cardDeclined": {
+      "title": "Card declined",
+      "body": "We couldn't charge {amount} to •••• {last4}. Your alarms still ring, with no fees or Grace. Update your card to set or change alarms.",
+      "finalTitle": "Still can't charge your card",
+      "finalBody": "We've stopped retrying. Your alarms still ring, with no fees or Grace. Add a working card to set or change alarms."
+    },
+    "testRingDue": {
+      "title": "Quick test ring?",
+      "body": "Your phone or Dimebell updated. A 10-second test keeps charges on."
+    },
+    "windDownReminder": {
+      "title": "Bedtime in 30 minutes",
+      "body": "A good time to start winding down."
+    },
+    "disputeResolved": {
+      "title": "Dispute approved",
+      "body": "{amount} is off your tab."
+    },
+    "authorizationEmailed": {
+      "title": "Your authorization copy",
+      "body": "We emailed a copy of your charge authorization to {email}."
+    }
+  },
+
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "offline": "You're offline. Your alarms still ring. We'll sync when you're back.",
+    "cardFailed": "That card didn't save. Check the details or try another card.",
+    "cardNeedsAuth": "Your bank wants to confirm this card. Tap to continue.",
+    "alarmNotScheduled": "Your phone didn't accept this alarm. Check alarm permission in the readiness check.",
+    "permissionDenied": "Permission is off. Open Settings to turn it on.",
+    "sessionExpired": "Please sign in again.",
+    "disputeFailed": "Your dispute didn't send. Please try again.",
+    "deleteFailed": "We couldn't delete your account right now. Please try again or contact support.",
+    "clockChanged": "Your clock changed. We've checked your alarms. Alarms in the next 24 hours have no charges.",
+    "serverDown": "Our servers are having a moment. Your alarms still ring. Anything that happens now has no charges."
+  },
+
+  "empty": {
+    "alarms": {
+      "title": "No alarms yet",
+      "body": "Set one for tomorrow. Getting up is free.",
+      "cta": "Add alarm"
+    },
+    "tab": {
+      "title": "Your tab is $0",
+      "body": "No fees yet. Keep it that way."
+    },
+    "history": {
+      "title": "No mornings yet",
+      "body": "Your first morning shows up here after your alarm rings."
+    },
+    "grace": {
+      "title": "0 Grace",
+      "body": "Get up on the first ring to earn your first 2."
+    },
+    "disputes": {
+      "title": "No disputes",
+      "body": "If a fee ever looks wrong, open it in your Tab and tap Dispute within 30 days."
+    }
+  },
+
+  "appStore": {
+    "name": "Dimebell: Accountability Alarm",
+    "subtitle": "Snooze costs a dime.",
+    "promoText": "Snooze costs a dime. Getting up is free. An alarm with small, capped stakes you set for yourself, plus Grace you earn by showing up. No ring, no charge.",
+    "keywords": "wake up,snooze,clock,morning,routine,habit,commitment,get up,heavy sleeper,oversleep,stakes,pledge",
+    "description": "Snooze costs a dime. Getting up is free.\n\nDimebell is an alarm clock built for one thing: accountability. You put a little money on your wake-up, so the promise you make at night holds in the morning.\n\nHOW IT WORKS\n• Stop is always free.\n• Each snooze (10 minutes) adds $0.10 to your tab.\n• Not up within 15 minutes of the first ring? That's $1, once per alarm.\n• Fees go on a tab. Your card is charged when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.\n\nGRACE: SLACK YOU EARN\nGetting up earns Grace. Up on time: +2. Up early, in the 30 minutes before your alarm: +3. Kept your wind-down (honor system): +1. 10 Grace covers one snooze, up to 2 a week. Grace never covers the $1 late fee. Grace is not money. It has no cash value and can't be bought, sold or refunded.\n\nFAIR BY DESIGN\n• Caps: never more than $2 a day, $10 a week or $30 a month.\n• No ring, no charge. If we can't confirm your alarm rang, that alarm has no fees.\n• 4 sick days every 30 days, usable up to 12 hours after the alarm.\n• Pause for vacation or a rough patch, as long as you need.\n• A notice for every fee, a reminder the day before every card charge, and a receipt after.\n• Dispute any fee in the app within 30 days. Your first dispute each month is approved automatically.\n• Remove your card or delete your account in Settings, any time.\n\nYOU AGREE FIRST\nYou need a card to set an alarm, and charges start only after you read and agree to a separate charge authorization. Nothing is pre-checked.\n\nWHAT YOUR PHONE ALLOWS (THE HONEST PART)\n• iPhone needs iOS 26 or later. Alarms ring through Silent mode and Focus, even if Dimebell is closed.\n• iPhone doesn't let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the built-in test ring.\n• Dimebell checks your settings when you set an alarm and again at bedtime. If something can't be confirmed, your alarm still rings, but that night has no charges and no Grace.\n• If your phone is off or out of battery, the alarm can't ring, and you won't be charged.\n\nGOOD TO KNOW\n• For adults 18 and older in the US.\n• Dimebell is an alarm with stakes, not a sleep or health product. It makes no medical claims.\n• Most adults need 7 or more hours of sleep. Dimebell never rewards cutting it short.\n• Cards are saved and charged by Stripe. Dimebell never stores your full card number.\n\nSet the alarm. Get up. Keep your dime."
+  },
+
+  "taglines": {
+    "primary": "Snooze costs a dime. Getting up is free.",
+    "alternatives": [
+      "Your alarm, with a little on the line.",
+      "Hit snooze, pay a dime. Show up, earn Grace.",
+      "Keep tonight's promise tomorrow morning.",
+      "Small stakes. Real mornings.",
+      "The alarm that holds you to it."
+    ]
+  }
+}
