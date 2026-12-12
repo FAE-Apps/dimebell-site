@@ -21,25 +21,25 @@
         "id": "accountability",
         "headline": "Accountability is the whole point.",
         "body": "Dimebell puts a little money on your wake-up, so tonight's promise holds tomorrow.",
-        "imageAlt": "A woman sitting up in bed at sunrise, smiling at her phone."
+        "imageAlt": "A woman lying in bed in the morning, smiling at her phone."
       },
       {
         "id": "how",
         "headline": "Snooze costs a dime.",
         "body": "Each snooze: $0.10. Not up within 15 minutes of the first ring: $1. Getting up is free.",
-        "imageAlt": "A woman leaning on a sunny kitchen counter with coffee, smiling at her phone."
+        "imageAlt": "A woman sitting at a sunny kitchen counter, smiling at her phone."
       },
       {
         "id": "grace",
         "headline": "Getting up earns Grace.",
         "body": "On-time mornings earn Grace. 10 Grace covers one snooze. It's not money, just a little slack.",
-        "imageAlt": "A woman with a gym bag outside a gym at dawn, checking her phone."
+        "imageAlt": "A woman with a cup of coffee, smiling at her phone."
       },
       {
         "id": "fairness",
         "headline": "Fair, by design.",
         "body": "Caps: $2 a day, $10 a week, $30 a month. No ring, no charge. Sick days included.",
-        "imageAlt": "A woman on a morning train with coffee, calmly checking her phone."
+        "imageAlt": "A woman in a yellow raincoat on a city street, checking her phone."
       }
     ]
   },
@@ -112,15 +112,15 @@
     "grace": "Grace you earn by getting up can cover a snooze. It never covers the $1 late fee. Grace has no cash value and can't be bought, sold or refunded.",
     "whenTitle": "When your card is charged",
     "when": "Fees go on a tab. We charge your card when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.",
-    "range": "Each card charge is between $0.50 and $7.00. If a charge would ever fall outside that, we'll tell you at least 10 days ahead. A tab under $0.50 rolls forward.",
-    "notices": "You'll get a notice for every fee, a reminder 24 hours before each card charge, and a receipt after.",
+    "range": "Each card charge is between $0.50 and $7.00. A tab under $0.50 rolls forward. You have the right to hear the amount and date of every charge 10 days ahead. By agreeing, you choose to get that 10-day notice only if a charge would fall outside $0.50 to $7.00. You still get a reminder 24 hours before every charge.",
+    "notices": "You'll get a notice for every fee, a reminder 24 hours before each card charge, a receipt after, and a yearly reminder of these terms and how to stop. If we ever change a fee, trigger or cap, we'll tell you 7 to 30 days ahead and ask you to agree again.",
     "noRingTitle": "No ring, no charge",
     "noRing": "If we can't confirm your alarm rang (phone off, app closed by your phone, a failed check or our mistake), that alarm has no fees.",
     "disputeTitle": "Disputes",
     "dispute": "Think a fee is wrong? Open it in your Tab and tap Dispute within 30 days. Your first dispute each month is approved automatically. Others are reviewed by a person.",
     "cancelTitle": "How to stop",
-    "cancel": "Remove your card in Settings › Payment and charges, or delete your account in Settings › Account. Either works right away. Alarms you've set still ring, with no fees or Grace, but new or changed alarms need a card. Fees from before are still settled; when you delete your account, a tab under $0.50 is forgiven. Want a break instead? Use Pause.",
-    "eligibility": "You're 18 or older and live in the US. You agree to get these terms, receipts and notices electronically. You can view this authorization any time in Settings.",
+    "cancel": "Remove your card in Settings › Payment and charges, or delete your account in Settings › Account. Either works right away. You can also email us with the subject \"Cancel\", and fees stop by the next business day. Stopping is free. Alarms you've set still ring, with no fees or Grace, but new or changed alarms need a card. Fees from before are still settled; when you delete your account, a tab under $0.50 is forgiven. Want a break instead? Use Pause.",
+    "eligibility": "You're 18 or older and live in the US. Amounts include any tax. You agree to get these terms, receipts and notices electronically. You can view this authorization any time in Settings.",
     "checkbox": "I authorize Dimebell to charge my card for these fees, on these terms.",
     "slideToAgree": "Slide to agree",
     "slideDisabledHint": "Tick the box above first.",
@@ -744,11 +744,15 @@
       "updatedBody": "Please read and agree again. Alarms you've set keep ringing in the meantime."
     },
     "card": {
+      "bulletsTitle": "Before you add a card",
       "bullets": [
-        "Fees go on a tab first",
-        "Never more than $2 a day, $10 a week",
-        "No ring, no charge"
+        "Each snooze is $0.10. Not up within 15 minutes of the first ring is $1, once per alarm.",
+        "Never more than $2 a day, $10 a week or $30 a month.",
+        "Fees go on a tab. Your card is charged when it reaches $5, or 30 days after your oldest fee.",
+        "No ring, no charge. Dispute any fee within 30 days.",
+        "Stop any time: remove your card or delete your account in Settings."
       ],
+      "bulletsNext": "Next, you'll read the full charge authorization. Nothing is charged until you agree.",
       "numberLabel": "Card number",
       "expiryLabel": "Expires",
       "expiryPlaceholder": "MM/YY",

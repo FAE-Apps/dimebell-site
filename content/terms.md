@@ -1,8 +1,6 @@
 # Dimebell Terms of Use
 
-Version 1.1 · Effective December 12, 2026
-
-DRAFT. Must be reviewed by a licensed attorney before use. See README.md in this folder.
+Version 1.2 · Effective December 12, 2026
 
 These Terms of Use ("Terms") are an agreement between you and Michael Lamar, an individual residing in Georgia, doing business as FAE Apps ("Dimebell", "we", "us"), about the Dimebell app and related services (the "Service").
 
@@ -12,7 +10,7 @@ By creating an account or using the Service, you agree to these Terms, the [Char
 
 ## 1. Eligibility
 
-You must be at least 18 years old, live in the United States, and be able to form a binding contract. By using the Service you confirm that you meet these requirements. If we learn that a user is under 18, we will close the account and refund all charges that user paid.
+You must be at least 18 years old, live in the United States, and be able to form a binding contract. By using the Service you confirm that you meet these requirements. We may also use age information that Apple, Google or your device provides (such as an age range) to confirm that you are 18 or older, and we will not let an account that this information shows is under 18 arm alarms. If we learn that a user is under 18, we will close the account and refund all charges that user paid.
 
 You may use only a payment card that you are authorized to use. You sign in with your email address and a password. You are responsible for keeping your login secure and for activity on your account.
 
@@ -22,7 +20,7 @@ Dimebell is an alarm clock built for accountability. You set alarms, and you agr
 
 A saved payment card and a signed Charge Authorization are required before you can arm an alarm.
 
-The fees are an accountability fee you choose to set for yourself. They are not a purchase of any digital content or feature, a wager, or a fine imposed by us.
+The fees are an accountability fee you choose to set for yourself, in an amount fixed in advance for each snooze or late alarm. They are not a purchase of any digital content or feature, a wager, damages, or a fine imposed by us. Nothing is ever paid to you, nothing is awarded by chance, and you can stop at any time without any fee for stopping (see Section 13). The amounts stated are the total you pay; any tax that applies is included.
 
 ## 3. Your Responsibilities
 
@@ -67,20 +65,20 @@ Fees are charged only under the separate **Charge Authorization** you sign in th
 - **Late:** $1.00 if you do not stop an alarm within 15 minutes of its first ring, at most once per alarm.
 - Grace may cover a snooze. Grace never covers the late fee.
 
-We will not raise a fee, change a trigger or raise a cap without your new, express consent, and any change applies only to future alarms. If these Terms and the Charge Authorization conflict on a charge, the Charge Authorization controls.
+We will not raise a fee, change a trigger or raise a cap without telling you 7 to 30 days before the change, explaining how to stop, and getting your new, express consent. Any change applies only to future alarms. If these Terms and the Charge Authorization conflict on a charge, the Charge Authorization controls.
 
 ## 8. Caps, Tab and Settlement
 
 **Caps.** Fees will never exceed $2.00 per day, $10.00 per week or $30.00 per month. Any fee that would exceed a cap is not created.
 
-**Tab and settlement.** Fees accrue on a running tab. We charge your saved card when the tab reaches $5.00, or 30 days after your oldest unpaid fee, whichever comes first. Each card charge will be between $0.50 and $7.00 (the $5.00 threshold plus at most one day's $2.00 cap); a tab under $0.50 carries forward. If a charge would ever fall outside that range we will notify you at least 10 days in advance. We send an in-app notice of each fee, a reminder at least 24 hours before each card charge, and an itemized receipt after it. Charges appear on your card statement beginning with **DIMEBELL**.
+**Tab and settlement.** Fees accrue on a running tab. We charge your saved card when the tab reaches $5.00, or 30 days after your oldest unpaid fee, whichever comes first. Each card charge will be between $0.50 and $7.00 (the $5.00 threshold plus at most one day's $2.00 cap); a tab under $0.50 carries forward. If a charge would ever fall outside that range we will notify you at least 10 days in advance. We send an in-app notice of each fee, a reminder at least 24 hours before each card charge, and an itemized receipt after it. You have the right to 10 days' notice of the amount and date of each charge; by agreeing to the Charge Authorization you choose to receive that notice only when a charge would fall outside $0.50 to $7.00. Once a year while your authorization is active, we remind you by email of the fees, caps and how to stop. Charges appear on your card statement beginning with **DIMEBELL**.
 
 Payments are processed by Stripe. Fees are not refundable except as stated in these Terms or the Charge Authorization, or as required by law.
 ## 9. No Ring, No Charge; Disputes
 
 **No ring, no charge.** If the app cannot show that your alarm actually rang (for example, a readiness check failed, the ring was not logged, the operating system closed the app, your phone was off, or the state is unknown), that alarm creates no fees and no Grace. We also do not charge for fees caused by app errors, server problems, duplicates, or clock or time-zone errors, and we will reverse any such fee we find.
 
-**Disputes.** Every fee has a Dispute button in the app. You may dispute a fee in the app within 30 days after it is added to your tab. If an approved dispute covers a fee already charged to your card, we refund it to that card. Your first dispute each calendar month is approved automatically; we review others in good faith and respond promptly. You may also contact us at mike@formeragencyexecs.com. Nothing in these Terms limits any right you have with your card issuer or under law, including chargeback rights for unauthorized or erroneous charges. We ask that you contact us first so we can fix the problem quickly.
+**Disputes.** Every fee has a Dispute button in the app. You may dispute a fee in the app within 30 days after it is added to your tab. If an approved dispute covers a fee already charged to your card, we refund it to that card. Your first dispute each calendar month is approved automatically; we review others in good faith and respond promptly. You may also contact us at mike@formeragencyexecs.com. Nothing in these Terms limits any right you have with your card issuer or under law, including chargeback rights for unauthorized or erroneous charges. We ask that you contact us first so we can fix the problem quickly. If you dispute a charge with your card issuer, we may pause new fees on your account until the dispute is resolved; your alarms keep ringing.
 
 ## 10. Sick Days and Pause
 
@@ -108,7 +106,7 @@ If your card requires extra authentication, we will ask you to confirm the charg
 
 ## 13. Revoking Authorization; Closing Your Account
 
-You can revoke the Charge Authorization at any time by removing your card or deleting your account in Settings. This takes effect immediately, and no new fees are created after it.
+You can revoke the Charge Authorization at any time by removing your card or deleting your account in Settings, which takes effect immediately. You can also email mike@formeragencyexecs.com with the subject "Cancel" from your account email; we stop new fees no later than the next business day and confirm by email. No new fees are created after you revoke, and there is no charge for revoking. Your card issuer may also let you stop payments to us.
 
 **Removing your card.** Fees on your tab from before you removed it remain due; we may charge them to the card before it is removed or ask you to pay them in the app. Without a working card you cannot arm or edit alarms. Alarms already armed still ring, but create no fees and no Grace until you add a working card and agree to the Charge Authorization again.
 
@@ -159,6 +157,8 @@ You agree to indemnify us against third-party claims, and related reasonable cos
 
 **30-day opt-out.** You may opt out of this Section 20 by emailing mike@formeragencyexecs.com within 30 days after you first accept these Terms, with your name, account email and a statement that you opt out of arbitration. Opting out does not affect any other part of these Terms.
 
+**Future changes.** If we change this Section 20 after you accept it, you may reject the change by emailing us within 30 days after it takes effect; the version you last accepted then continues to apply to you.
+
 **Severability.** If any part of this Section 20 is found unenforceable, the rest remains in effect, except as stated in the class action waiver paragraph.
 
 ## 21. Governing Law and Venue
@@ -169,13 +169,28 @@ These Terms are governed by the Federal Arbitration Act and the laws of the Stat
 
 We may update these Terms. We will tell you in the app and by email before material changes take effect, show what changed, and ask you to accept the new version before you arm new alarms. **Changes to fee amounts, triggers, caps or settlement always need your new opt-in to the Charge Authorization** and apply only to future alarms. If you do not accept, you may stop using the Service and delete your account; fees already incurred remain subject to the version you accepted. Changes do not apply to disputes we already knew of before the change.
 
-## 23. Electronic Communications
+## 23. Electronic Records and Communications
 
-You agree that we may provide these Terms, the Charge Authorization, notices, previews and receipts electronically, in the app or by email. You can save or print them at any time. You may withdraw this consent by deleting your account.
+You agree that we may provide these Terms, the Charge Authorization, notices, previews, reminders and receipts electronically, in the app or by email, and that your tick-and-slide agreement is your electronic signature. This consent covers your whole relationship with us.
+
+- **What you need:** a phone that runs the current Dimebell app, an email account, and a way to view or save text (the app and your email do this).
+- **Paper copies:** email us to ask for a paper copy of any of these records; we will mail it free of charge.
+- **Keep your email current:** you can update it in the app or by emailing us.
+- **Withdrawing consent:** you may withdraw it by emailing us or deleting your account. Because the Service works only electronically, withdrawing ends the Charge Authorization and closes your account (as in Section 13). There is no fee for withdrawing.
 
 ## 24. App Stores
 
-These Terms are between you and us, not Apple or Google. Apple and Google are not responsible for the Service or its support. Apple and its subsidiaries are third-party beneficiaries of these Terms for iOS users and may enforce them. You must also follow the app store's terms of service.
+These Terms are between you and us, not Apple or Google, and we alone are responsible for the app and its content. If you got the app from Apple's App Store:
+
+- your license is limited to using the app on Apple-branded devices you own or control, as allowed by the App Store's Usage Rules;
+- Apple has no obligation to provide maintenance or support for the app;
+- if the app fails to conform to any applicable warranty, you may notify Apple, and Apple will refund the purchase price of the app (if any); to the maximum extent permitted by law, Apple has no other warranty obligation for the app;
+- Apple is not responsible for any claims by you or others relating to the app, including product liability claims, claims that the app fails to meet legal or regulatory requirements, and consumer-protection, privacy or similar claims; we, not Apple, are responsible for investigating, defending, settling and discharging any claim that the app or your use of it infringes a third party's intellectual property rights;
+- you confirm that you are not located in a country subject to a US government embargo or designated as a "terrorist supporting" country, and that you are not on any US government list of prohibited or restricted parties;
+- you must comply with applicable third-party terms (for example, your wireless carrier's) when using the app; and
+- Apple and its subsidiaries are third-party beneficiaries of these Terms and may enforce them against you.
+
+Questions, complaints or claims about the app go to us at the contact details in Section 26. Apple and Google are not responsible for the Service or its support. You must also follow the app store's terms of service.
 
 ## 25. General
 
