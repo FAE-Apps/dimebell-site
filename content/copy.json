@@ -139,7 +139,7 @@
   "readiness": {
     "title": "Readiness check",
     "subtitle": "We check these so your alarm can really ring. If something fails, your alarm still rings, but that night has no charges.",
-    "allGood": "All set. Charges are on tonight.",
+    "allGood": "All set. Charges are on.",
     "runAgain": "Check again",
     "fix": "Fix it",
     "statusOk": "Ready",
@@ -671,11 +671,20 @@
     }
   },
   "appStore": {
-    "name": "Dimebell: Accountability Alarm",
-    "subtitle": "Snooze costs a dime.",
-    "promoText": "Snooze costs a dime. Getting up is free. An alarm with small, capped stakes you set for yourself, plus Grace you earn by showing up. No ring, no charge.",
-    "keywords": "wake up,snooze,clock,morning,routine,habit,commitment,get up,heavy sleeper,oversleep,stakes,pledge",
-    "description": "Snooze costs a dime. Getting up is free.\n\nDimebell is an alarm clock built for one thing: accountability. You put a little money on your wake-up, so the promise you make at night holds in the morning.\n\nHOW IT WORKS\n• Stop is always free.\n• Each snooze (10 minutes) adds $0.10 to your tab.\n• Not up within 15 minutes of the first ring? That's $1, once per alarm.\n• Fees go on a tab. Your card is charged when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.\n\nGRACE: SLACK YOU EARN\nGetting up earns Grace. Up on time: +2. Up early, in the 30 minutes before your alarm: +3. Kept your wind-down (honor system): +1. 10 Grace covers one snooze, up to 2 a week. Grace never covers the $1 late fee. Grace is not money. It has no cash value and can't be bought, sold or refunded.\n\nFAIR BY DESIGN\n• Caps: never more than $2 a day, $10 a week or $30 a month.\n• No ring, no charge. If we can't confirm your alarm rang, that alarm has no fees.\n• 4 sick days every 30 days, usable up to 12 hours after the alarm.\n• Pause for vacation or a rough patch, as long as you need.\n• A notice for every fee, a reminder the day before every card charge, and a receipt after.\n• Dispute any fee in the app within 30 days. Your first dispute each month is approved automatically.\n• Remove your card or delete your account in Settings, any time.\n\nYOU AGREE FIRST\nYou need a card to set an alarm, and charges start only after you read and agree to a separate charge authorization. Nothing is pre-checked.\n\nWHAT YOUR PHONE ALLOWS (THE HONEST PART)\n• iPhone needs iOS 26 or later. Alarms ring through Silent mode and Focus, even if Dimebell is closed.\n• iPhone doesn't let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the built-in test ring.\n• Dimebell checks your settings when you set an alarm and each time you open it. At bedtime it sends a reminder: tap it and the check runs again. If no check ran in the 36 hours before an alarm, or something can't be confirmed, your alarm still rings, but that night has no charges and no Grace.\n• If your phone is off or out of battery, the alarm can't ring, and you won't be charged.\n\nGOOD TO KNOW\n• For adults 18 and older in the US.\n• Dimebell is an alarm with stakes, not a sleep or health product. It makes no medical claims.\n• Most adults need 7 or more hours of sleep. Dimebell never gives its early-riser bonus for cutting sleep short.\n• Cards are saved and charged by Stripe. Dimebell never stores your full card number.\n\nSet the alarm. Get up. Keep your dime."
+    "name": "Dimebell: Wake Up Alarm Clock",
+    "subtitle": "Anti-Snooze Accountability",
+    "promoText": "Snooze costs a dime. Getting up is free. On-time mornings earn Grace, and fees are capped at $2 a day, $10 a week and $30 a month.",
+    "promoTextNewYear": "New year, same alarm you keep snoozing? Make 2027 the year you get up. Snooze costs a dime, getting up is free, and fees are capped at $2 a day.",
+    "keywords": "heavy,sleeper,morning,routine,habit,fee,pay,money,commit,oversleep,early,riser,dime,goal,discipline",
+    "description": "Snooze costs a dime. Getting up is free.\n\nDimebell is an anti-snooze alarm clock with small, fixed fees. Every snooze costs $0.10. If you haven't stopped the alarm 15 minutes after it first rings, that's $1, once per alarm. Stop it at the first ring and you pay nothing at all.\n\nIt's built for heavy sleepers, chronic snoozers and anyone trying to keep an early morning routine. You agree to the fees once, before your first alarm, so the promise you make at night holds in the morning.\n\nFAIR BY DESIGN\n• Fee caps: fees are capped at $2 a day, $10 a week and $30 a month, all fees added together.\n• No ring, no charge. If we can't confirm your alarm rang, that alarm has no fees.\n• Fees go on a tab. Your card is charged when the tab reaches $5, or 30 days after your oldest unpaid fee, whichever comes first.\n• A notice for every fee, a reminder the day before each scheduled card charge, and a receipt after. If you delete your account, an open tab of $0.50 or more is charged right away.\n• Dispute any fee in the app within 30 days. Your first dispute each month is approved automatically.\n• 4 sick days every 30 days, usable up to 12 hours after the alarm.\n• Pause for vacation or a rough patch, as long as you need.\n• Remove your card or delete your account in Settings, any time.\n\nGRACE: SLACK YOU EARN\nOn-time mornings earn Grace. Up at the first ring: +2. Up early, in the 30 minutes before your alarm: +3. Kept your wind-down (honor system, opt in): +1. 10 Grace covers one snooze, up to 2 a week. Grace never covers the $1 late fee. Up early counts when the alarm was set at least 8 hours ahead and not changed. Grace expires after 30 days, and you can hold up to 30. Grace is not money. It has no cash value and can't be bought, sold, transferred or refunded.\n\nA REAL ALARM\n• Built on Apple's AlarmKit: your alarm rings even when Dimebell is closed, on Silent and through Focus.\n• It shows on your Lock Screen, in the Dynamic Island, in StandBy and on a paired Apple Watch.\n• Dimebell checks your settings when you set an alarm and each time you open it. At bedtime it sends a reminder: tap it and the readiness check runs again. If no check ran in the 36 hours before an alarm, or something can't be confirmed, your alarm still rings, but that night has no charges and no Grace.\n• iPhone doesn't let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the built-in test ring.\n• If your phone is off or out of battery, the alarm can't ring, and you won't be charged.\n\nSLEEP COMES FIRST\nMost adults need 7 or more hours of sleep. Dimebell never gives its early-riser bonus for cutting sleep below 7 hours, and it gently tells you when an alarm leaves less than that. Dimebell is an accountability alarm, not a sleep or health product. It makes no medical claims.\n\nHOW IT WORKS\n1. Add a card and read the charge authorization. Nothing is pre-checked, and charges start only after you agree.\n2. Set your alarm and pass the readiness check.\n3. Up at the first ring? It's free, and you earn Grace.\n4. Snoozed or late? The fee goes on your tab with a notice, always within the caps.\n\nGOOD TO KNOW\n• Requires iOS 26 or later.\n• For adults 18 and older in the US.\n• You need a card to set an alarm. Cards are saved and charged by Stripe. Dimebell never stores your full card number.\n\nTerms of Use: https://fae-apps.github.io/dimebell-site/terms/\nPrivacy Policy: https://fae-apps.github.io/dimebell-site/privacy/\n\nSet the alarm. Get up. Keep your dime.",
+    "esMX": {
+      "name": "Dimebell: Alarma Despertador",
+      "subtitle": "Posponer cuesta 10 centavos",
+      "promoText": "Posponer cuesta 10 centavos de dólar. Levantarte es gratis. Las mañanas a tiempo te dan Grace, y los cargos tienen un tope de 2 USD al día.",
+      "promoTextNewYear": "¿Año nuevo, misma alarma que sigues posponiendo? Haz de 2027 el año en que te levantas. Posponer cuesta 10 centavos y los cargos tienen tope de 2 USD al día.",
+      "keywords": "despertar,madrugar,temprano,rutina,hábito,multa,sueño,pesado,dormilón,reto,mañana,disciplina",
+      "description": "Posponer cuesta 10 centavos. Levantarte es gratis.\n\nDimebell es una alarma despertador anti-posponer con cargos pequeños y fijos. Cada vez que pospones, son $0.10. Si no has apagado la alarma 15 minutos después de que sonó por primera vez, pagas $1, una sola vez por alarma. Apágala al primer timbre y no pagas nada.\n\nTodos los montos son en dólares estadounidenses (USD). Por ahora, la app está en inglés.\n\nEstá hecha para quienes tienen el sueño pesado, posponen sin parar o quieren una rutina de madrugar. Aceptas los cargos una vez, antes de tu primera alarma, y lo que te prometes en la noche se cumple en la mañana.\n\nJUSTA DESDE EL DISEÑO\n• Topes: los cargos suman como máximo $2 al día, $10 a la semana y $30 al mes.\n• Si no suena, no se cobra. Si no podemos confirmar que sonó, esa alarma no genera cargos.\n• Los cargos se suman a tu cuenta de cargos y se cobran a tu tarjeta cuando llega a $5, o 30 días después de tu cargo pendiente más antiguo, lo que pase primero.\n• Un aviso por cada cargo, un recordatorio el día antes de cada cobro programado a tu tarjeta y un recibo después. Si eliminas tu cuenta, se cobra en ese momento lo pendiente desde $0.50.\n• Disputa cualquier cargo en la app en 30 días. Tu primera disputa de cada mes se aprueba automáticamente.\n• 4 días de enfermedad cada 30 días, que puedes usar hasta 12 horas después de la alarma.\n• Pausa por vacaciones o una temporada difícil, el tiempo que necesites.\n• Quita tu tarjeta o elimina tu cuenta en Ajustes cuando quieras.\n\nGRACE: MARGEN QUE TE GANAS\nLas mañanas a tiempo te dan Grace. Te levantas al primer timbre: +2. Temprano, en los 30 minutos antes de tu alarma: +3. Cumpliste tu rutina para desconectarte (según tu palabra, si lo activas): +1. Con 10 de Grace se cubre una pospuesta, hasta 2 por semana. Grace nunca cubre el cargo de $1 por llegar tarde. Levantarte temprano cuenta si pusiste la alarma al menos 8 horas antes y no la cambiaste. Grace vence a los 30 días y puedes juntar hasta 30. Grace no es dinero. No tiene valor en efectivo y no se puede comprar, vender, transferir ni reembolsar.\n\nUNA ALARMA DE VERDAD\n• Hecha con AlarmKit de Apple: tu alarma suena aunque Dimebell esté cerrada, en modo silencio y con un modo de concentración activo.\n• Aparece en tu pantalla bloqueada, en la Dynamic Island, en StandBy y en tu Apple Watch enlazado.\n• Dimebell revisa tu configuración al poner una alarma y cada vez que la abres. A la hora de dormir te manda un recordatorio: tócalo y la revisión vuelve a correr. Si no hubo revisión en las 36 horas antes de una alarma, o algo no se puede confirmar, tu alarma suena igual, pero esa noche no hay cargos ni Grace.\n• El iPhone no deja que las apps lean ni cambien el volumen de la alarma. Sube el volumen de Tono y alertas y haz la prueba de timbre.\n• Si tu teléfono está apagado o sin batería, la alarma no puede sonar y no se te cobra.\n\nPRIMERO, DORMIR BIEN\nLa mayoría de los adultos necesita 7 horas o más de sueño. Dimebell nunca da su bono por madrugar si eso te deja con menos de 7 horas de sueño, y te avisa con calma si una alarma te deja menos. Dimebell es una alarma de compromiso, no un producto de sueño ni de salud. No hace afirmaciones médicas.\n\nCÓMO FUNCIONA\n1. Agrega una tarjeta y lee la autorización de cobro. Nada viene marcado de antemano, y los cargos empiezan solo después de que aceptas.\n2. Pon tu alarma y pasa la revisión.\n3. ¿Te levantaste al primer timbre? Es gratis y ganas Grace.\n4. ¿Pospusiste o llegaste tarde? El cargo se suma a tu cuenta con un aviso, siempre dentro de los topes.\n\nBUENO SABER\n• Requiere iOS 26 o posterior.\n• Para adultos de 18 años o más en Estados Unidos.\n• Necesitas una tarjeta para poner una alarma. Stripe guarda y cobra la tarjeta. Dimebell nunca guarda el número completo de tu tarjeta.\n\nTérminos de uso (en inglés): https://fae-apps.github.io/dimebell-site/terms/\nAviso de privacidad (en inglés): https://fae-apps.github.io/dimebell-site/privacy/\n\nPon la alarma. Levántate. Quédate con tus 10 centavos."
+    }
   },
   "taglines": {
     "primary": "Snooze costs a dime. Getting up is free.",
@@ -762,9 +771,9 @@
       "triggersTitle": "What adds a fee",
       "noticesTitle": "Notices",
       "eligibilityTitle": "Who can agree",
-      "legalEntity": "Dimebell",
-      "_cityStateNote": "Founder input, not final copy: the legal entity's city and state (docs/legal/README.md 'Fill in before use', DECISIONS Q3). The bracket stays until the founder supplies it; do not invent an address.",
-      "cityState": "[CITY, STATE]",
+      "legalEntity": "Michael Lamar, doing business as FAE Apps",
+      "_cityStateNote": "The legal entity's city and state, from FAE Apps' existing published terms (Peptide Tracker). Change it if an LLC becomes merchant of record.",
+      "cityState": "Dahlonega, Georgia",
       "useButton": "Use a button instead",
       "confirmTitle": "Agree to these charges?",
       "confirmAgree": "Agree",
@@ -788,7 +797,7 @@
       "checking": "Checking",
       "authorizationTitle": "Charge authorization",
       "authorizationOk": "Agreed. Charges can be on.",
-      "authorizationFix": "Agree to the charge authorization so tonight can count.",
+      "authorizationFix": "Agree to the charge authorization so your alarm can count.",
       "continueChargesOff": "Continue with charges off",
       "unavailable": "This can't be checked here, so charges stay off. Real alarms need the iPhone or Android app.",
       "demoNote": "Demo mode: these checks are simulated so you can try everything. Run the test ring to turn charges on.",
@@ -1003,7 +1012,11 @@
         "body": "Your tab is now under $0.50, so nothing will be charged tomorrow. It stays on your tab."
       },
       "settlementStatusCanceled": "Canceled",
-      "receiptEmailed": "We emailed your itemized receipt to {email}."
+      "receiptEmailed": "We emailed your itemized receipt to {email}.",
+      "disputeRejected": {
+        "title": "Dispute reviewed",
+        "body": "We looked at your {amount} fee and it stays on your tab. Contact support if something looks wrong."
+      }
     },
     "receipt": {
       "title": "Receipt",
@@ -1068,6 +1081,92 @@
       "settlement": {
         "needsReauthorization": "We updated the charge authorization. Sign the new version for your card. Your tab waits until then."
       }
+    },
+    "round4": {
+      "dispute": {
+        "rejected": "Dispute reviewed {date}: this fee stays on your tab."
+      },
+      "home": {
+        "chargeOnHold": "Card charge on hold",
+        "chargeOnHoldSign": "{amount} waits until you sign",
+        "chargeOnHoldCard": "{amount} waits for a working card"
+      },
+      "receipt": {
+        "chargedNothing": "Charged to your card"
+      },
+      "authorization": {
+        "notNowNoteRinging": "Your alarms still ring, with no charges, until you agree."
+      },
+      "readiness": {
+        "authorizationNewCard": "Sign the charge authorization for your new card.",
+        "newCardBody": "Sign the charge authorization for your new card. Your alarm will still ring, but it has no fees and no Grace until you sign."
+      }
+    },
+    "round5": {
+      "dispute": {
+        "rejectedPaid": "Dispute reviewed {date}: this fee stays paid. Nothing more is charged.",
+        "rejectedPaidBody": "We looked at your {amount} fee. It was already paid and stays paid; nothing more is charged. Contact support if something looks wrong."
+      },
+      "refund": {
+        "refusedShort": "Not refunded",
+        "refusedTitle": "Refund not approved",
+        "refusedBody": "Your {amount} fee wasn't refunded: {reason}. It stays paid; nothing more is charged. Contact support if something looks wrong.",
+        "refusedLine": "Not refunded: {reason}. This fee stays paid; nothing more is charged.",
+        "reason": {
+          "not_refundable": "this fee can't be refunded",
+          "dispute_rejected": "a reviewer already looked at this fee",
+          "dispute_expired": "the fee is more than 30 days old",
+          "occurrence_not_found": "we couldn't find that alarm",
+          "sick_day_too_late": "the sick day came more than 12 hours after the alarm",
+          "sick_day_limit": "4 sick days were already used in the last 30 days",
+          "ring_verified": "the alarm's ring was recorded"
+        }
+      },
+      "deleteAccount": {
+        "tabUnsigned": "Your card isn't covered by a signed charge authorization, so your open tab of {amount} is on us. Nothing will be charged."
+      },
+      "ringing": {
+        "noFeesShort": "No fees tonight.",
+        "more": "More"
+      }
+    },
+    "appIcon": {
+      "title": "App icon",
+      "hint": "Pick the icon on your Home Screen.",
+      "default": "Classic: cream bell on indigo",
+      "gold": "Gold: indigo bell on gold",
+      "bigdime": "Big dime: a gold dime on indigo",
+      "changed": "App icon changed.",
+      "unsupported": "This phone can’t change the app icon."
+    },
+    "storeShots": {
+      "_note": "D33: store-screenshot mode only. The authorization without the legal entity line (no placeholders in screenshots).",
+      "authorizes": "You authorize Dimebell to charge your {brand} •••• {last4} for fees you choose to set for yourself:",
+      "notFound": "This page isn’t here."
     }
+  },
+  "challenge": {
+    "_note": "D31: the 7-Day No-Snooze Challenge screen (dimebell://challenge). Progress only: no money, no Grace, no prizes. Never shaming.",
+    "title": "7-Day No-Snooze Challenge",
+    "intro": "Stop your alarm at the first ring, seven mornings in a row.",
+    "progress": "{count} of {target} mornings",
+    "progressA11y": "{count} of {target} mornings in a row, stopped at the first ring",
+    "morningDone": "Morning {n}: done",
+    "morningToGo": "Morning {n}: to come",
+    "startBody": "Your next first-ring stop is morning 1.",
+    "keepGoing": "Nice rhythm. {left} to go.",
+    "keepGoingOne": "One more morning to go.",
+    "doneTitle": "7 for 7. You did it.",
+    "doneBody": "Seven mornings in a row, no snooze. That rhythm is yours now.",
+    "explainerTitle": "How it works",
+    "rules": [
+      "A morning counts when you stop the alarm at the first ring, with no snooze.",
+      "A snooze or a late stop starts the count again. Every morning is a fresh start.",
+      "Sick days, paused nights and nights with charges off don’t count and don’t reset it."
+    ],
+    "noMoney": "Just for you: no money, no Grace, no prizes. Only the streak.",
+    "homeCard": "No-Snooze Challenge",
+    "homeCardDone": "7 of 7 mornings. Done!",
+    "settingsRow": "7-Day No-Snooze Challenge"
   }
 }

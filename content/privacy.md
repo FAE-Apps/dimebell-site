@@ -1,10 +1,10 @@
 # Dimebell Privacy Policy
 
-Version 1.1 · Effective [EFFECTIVE DATE]
+Version 1.1 · Effective December 12, 2026
 
 DRAFT. Must be reviewed by a licensed attorney before use. See README.md in this folder.
 
-This Privacy Policy explains how [LEGAL ENTITY NAME] ("Dimebell", "we", "us") collects, uses and shares information when you use the Dimebell app and related services (the "Service"). Dimebell is for adults in the United States.
+This Privacy Policy explains how Michael Lamar, doing business as FAE Apps ("Dimebell", "we", "us") collects, uses and shares information when you use the Dimebell app and related services (the "Service"). Dimebell is for adults in the United States.
 
 ## 1. Information We Collect
 
@@ -58,7 +58,7 @@ We share information only with:
 
 ## 5. Deleting Your Account and Data
 
-You can delete your account in the app under Settings. Deletion revokes your Charge Authorization, removes your profile, alarm and readiness data, and ends your Grace. We keep only the consent and payment records the law requires (see Section 4). If your tab is $0.50 or more, it is charged once at deletion; a smaller tab is forgiven (see Terms Section 13). You can also email [SUPPORT EMAIL] to request deletion.
+You can delete your account in the app under Settings. Deletion revokes your Charge Authorization, removes your profile, alarm and readiness data, and ends your Grace. We keep only the consent and payment records the law requires (see Section 4). If your tab is $0.50 or more, it is charged once at deletion; a smaller tab is forgiven (see Terms Section 13). You can also email mike@formeragencyexecs.com to request deletion.
 
 ## 6. Your Privacy Rights, Including California (CCPA/CPRA)
 
@@ -72,13 +72,13 @@ Depending on where you live, you may have the right to:
 - **limit use of sensitive personal information** (we use account login and payment-related data only to provide the Service, as permitted by law); and
 - **not be discriminated against** for exercising these rights.
 
-To make a request, email [SUPPORT EMAIL] or use the in-app options. We will verify your identity by confirming control of your account email. You may use an authorized agent, and we may ask for proof of the agent's authority. We will respond within the time required by law (for California, 45 days, extendable once). If we deny a request, you may appeal by replying to our decision.
+To make a request, email mike@formeragencyexecs.com or use the in-app options. We will verify your identity by confirming control of your account email. You may use an authorized agent, and we may ask for proof of the agent's authority. We will respond within the time required by law (for California, 45 days, extendable once). If we deny a request, you may appeal by replying to our decision.
 
 **Categories collected in the last 12 months** (CCPA terms): identifiers (email, account ID, IP address); characteristics (date of birth, used only for the age check); commercial information (fees, tab, payment history); financial information (card token, brand and last 4 digits, held via Stripe); internet or device activity (alarm events, readiness checks, device and app version). Sources: you, your device, and Stripe. Purposes and recipients are listed in Sections 2 and 3. Sensitive personal information: account login credentials and payment-card-related data, used only to provide the Service.
 
 ## 7. Children
 
-The Service is only for people 18 or older. We do not knowingly collect information from anyone under 18. If we learn we have, we will delete it (keeping only records needed to refund charges) and close the account. Contact [SUPPORT EMAIL] if you believe a minor has used the Service.
+The Service is only for people 18 or older. We do not knowingly collect information from anyone under 18. If we learn we have, we will delete it (keeping only records needed to refund charges) and close the account. Contact mike@formeragencyexecs.com if you believe a minor has used the Service.
 
 ## 8. Security
 
@@ -94,6 +94,6 @@ We will post updates in the app with a new version number and effective date. We
 
 ## 11. Contact
 
-[LEGAL ENTITY NAME]
-[ADDRESS]
-[SUPPORT EMAIL]
+Michael Lamar, doing business as FAE Apps
+195 Morrison Road, Dahlonega, Georgia 30533, United States
+mike@formeragencyexecs.com

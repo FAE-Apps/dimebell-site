@@ -38,7 +38,7 @@ LEGAL = [
     ("privacy", "privacy.md"),
     ("charge-authorization", "charge-authorization.md"),
 ]
-SUPPORT_EMAIL = "[SUPPORT EMAIL]"  # placeholder, same as docs/legal; fill in before launch
+SUPPORT_EMAIL = "mike@formeragencyexecs.com"
 
 
 def sync():

@@ -1,8 +1,8 @@
 # Dimebell Charge Authorization
 
-Version 1.1 · Effective [EFFECTIVE DATE]
+Version 1.1 · Effective December 12, 2026
 
-By ticking the box and sliding to agree, you authorize [LEGAL ENTITY NAME] ("Dimebell", "we") to charge the card you saved (shown by brand and last 4 digits) for the fees below, which you choose to set for yourself. You must be 18 or older.
+By ticking the box and sliding to agree, you authorize Michael Lamar, doing business as FAE Apps ("Dimebell", "we") to charge the card you saved (shown by brand and last 4 digits) for the fees below, which you choose to set for yourself. You must be 18 or older.
 
 ## What triggers a fee
 
@@ -39,4 +39,4 @@ We won't raise an amount or limit, or change a trigger, without asking you to ag
 
 We keep a record of your consent (version, date and time, card brand and last 4, how you agreed) for at least 3 years, or 1 year after your account closes, whichever is longer. You can view a copy in Settings any time. You agree to receive this authorization, notices and receipts electronically.
 
-This authorization is part of the [Terms of Use](terms.md). Questions: [SUPPORT EMAIL], [ADDRESS].
+This authorization is part of the [Terms of Use](terms.md). Questions: mike@formeragencyexecs.com, 195 Morrison Road, Dahlonega, Georgia 30533, United States.

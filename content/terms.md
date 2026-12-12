@@ -1,10 +1,10 @@
 # Dimebell Terms of Use
 
-Version 1.1 · Effective [EFFECTIVE DATE]
+Version 1.1 · Effective December 12, 2026
 
 DRAFT. Must be reviewed by a licensed attorney before use. See README.md in this folder.
 
-These Terms of Use ("Terms") are an agreement between you and [LEGAL ENTITY NAME], a [STATE] [entity type] ("Dimebell", "we", "us"), about the Dimebell app and related services (the "Service").
+These Terms of Use ("Terms") are an agreement between you and Michael Lamar, an individual residing in Georgia, doing business as FAE Apps ("Dimebell", "we", "us"), about the Dimebell app and related services (the "Service").
 
 **Please read Section 20 (Arbitration and Class Action Waiver). It affects how disputes are resolved. You may opt out within 30 days.**
 
@@ -80,7 +80,7 @@ Payments are processed by Stripe. Fees are not refundable except as stated in th
 
 **No ring, no charge.** If the app cannot show that your alarm actually rang (for example, a readiness check failed, the ring was not logged, the operating system closed the app, your phone was off, or the state is unknown), that alarm creates no fees and no Grace. We also do not charge for fees caused by app errors, server problems, duplicates, or clock or time-zone errors, and we will reverse any such fee we find.
 
-**Disputes.** Every fee has a Dispute button in the app. You may dispute a fee in the app within 30 days after it is added to your tab. If an approved dispute covers a fee already charged to your card, we refund it to that card. Your first dispute each calendar month is approved automatically; we review others in good faith and respond promptly. You may also contact us at [SUPPORT EMAIL]. Nothing in these Terms limits any right you have with your card issuer or under law, including chargeback rights for unauthorized or erroneous charges. We ask that you contact us first so we can fix the problem quickly.
+**Disputes.** Every fee has a Dispute button in the app. You may dispute a fee in the app within 30 days after it is added to your tab. If an approved dispute covers a fee already charged to your card, we refund it to that card. Your first dispute each calendar month is approved automatically; we review others in good faith and respond promptly. You may also contact us at mike@formeragencyexecs.com. Nothing in these Terms limits any right you have with your card issuer or under law, including chargeback rights for unauthorized or erroneous charges. We ask that you contact us first so we can fix the problem quickly.
 
 ## 10. Sick Days and Pause
 
@@ -147,7 +147,7 @@ You agree to indemnify us against third-party claims, and related reasonable cos
 
 ## 20. Arbitration and Class Action Waiver
 
-**Informal resolution first.** Before filing a claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice describing the dispute and the relief sought to [SUPPORT EMAIL] or [ADDRESS] (for you) or to your account email (for us).
+**Informal resolution first.** Before filing a claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice describing the dispute and the relief sought to mike@formeragencyexecs.com or 195 Morrison Road, Dahlonega, Georgia 30533, United States (for you) or to your account email (for us).
 
 **Binding arbitration.** If not resolved, any dispute arising out of or relating to these Terms or the Service will be resolved by binding individual arbitration under the Federal Arbitration Act, administered by [the American Arbitration Association under its Consumer Arbitration Rules]. The arbitration will take place in the county where you live, or by video or written submissions if you prefer. **We will pay all arbitration filing, administration and arbitrator fees** for claims under $10,000, unless the arbitrator finds your claim frivolous. The arbitrator may award the same individual relief a court could, and the limitation periods that would apply in court apply in arbitration.
 
@@ -157,13 +157,13 @@ You agree to indemnify us against third-party claims, and related reasonable cos
 
 **Mass filings.** If 25 or more similar demands are filed by or with the help of the same counsel, they will be administered in batches under the arbitration provider's mass-arbitration rules, and the parties will cooperate in good faith to reduce costs.
 
-**30-day opt-out.** You may opt out of this Section 20 by emailing [SUPPORT EMAIL] within 30 days after you first accept these Terms, with your name, account email and a statement that you opt out of arbitration. Opting out does not affect any other part of these Terms.
+**30-day opt-out.** You may opt out of this Section 20 by emailing mike@formeragencyexecs.com within 30 days after you first accept these Terms, with your name, account email and a statement that you opt out of arbitration. Opting out does not affect any other part of these Terms.
 
 **Severability.** If any part of this Section 20 is found unenforceable, the rest remains in effect, except as stated in the class action waiver paragraph.
 
 ## 21. Governing Law and Venue
 
-These Terms are governed by the Federal Arbitration Act and the laws of the State of [STATE], without regard to conflict-of-law rules, except that nothing here removes protections you have under the consumer-protection laws of the state where you live. Subject to Section 20, claims will be brought in the state or federal courts in your county of residence or in [COUNTY], [STATE].
+These Terms are governed by the Federal Arbitration Act and the laws of the State of Georgia, without regard to conflict-of-law rules, except that nothing here removes protections you have under the consumer-protection laws of the state where you live. Subject to Section 20, claims will be brought in the state or federal courts in your county of residence or in Lumpkin County, Georgia.
 
 ## 22. Changes to These Terms
 
@@ -183,6 +183,6 @@ These Terms, the Charge Authorization and the Privacy Policy are the entire agre
 
 ## 26. Contact
 
-[LEGAL ENTITY NAME]
-[ADDRESS]
-[SUPPORT EMAIL]
+Michael Lamar, doing business as FAE Apps
+195 Morrison Road, Dahlonega, Georgia 30533, United States
+mike@formeragencyexecs.com
