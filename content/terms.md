@@ -51,7 +51,7 @@ What the app can do depends on your phone. In summary:
 
 - **iPhone (iOS 26 or later):** alarms use Apple's AlarmKit and ring through Silent mode and Focus. Apps cannot read or change alarm volume. How long the alarm sound plays is controlled by iOS.
 - **Android (8 or later):** alarms ring on the alarm volume stream. The app can read alarm volume and, with your permission, raise it to a minimum you choose while ringing. Do Not Disturb settings, phone-maker battery optimizations or force-stopping the app can prevent an alarm.
-- The app runs readiness checks when you arm an alarm, at bedtime, and when the alarm rings. If a required check fails or cannot be confirmed, the alarm still rings, but that night carries **no fees and no Grace**.
+- The app runs readiness checks when you set, change or turn on an alarm, and each time you open the app (including from its bedtime reminder notification). No check runs at the moment the alarm rings: each alarm is judged by the most recent check before it, which is recorded with that alarm. If no check has run in the 36 hours before an alarm, or a required check fails or cannot be confirmed, the alarm still rings, but that night carries **no fees and no Grace**.
 
 The in-app help describes these limits in more detail and may be updated as the platforms change.
 
@@ -86,7 +86,7 @@ Payments are processed by Stripe. Fees are not refundable except as stated in th
 
 **Sick days.** You may mark up to 4 sick days in any 30-day period, up to 12 hours after an alarm. A sick day voids that alarm's fees.
 
-**Pause.** You may pause accountability for any length of time, for example for vacation. While paused, alarms ring as normal but create no fees and no Grace.
+**Pause.** You may pause accountability for any length of time, for example for vacation. While paused, alarms ring as normal but create no fees and no Grace. A pause covers only alarms at least 1 hour after it starts; an alarm sooner than that counts as usual (you can use a sick day for it instead).
 
 ## 11. Grace
 
