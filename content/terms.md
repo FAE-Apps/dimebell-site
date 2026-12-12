@@ -4,7 +4,7 @@ Version 1.2 · Effective December 12, 2026
 
 These Terms of Use ("Terms") are an agreement between you and Michael Lamar, an individual residing in Georgia, doing business as FAE Apps ("Dimebell", "we", "us"), about the Dimebell app and related services (the "Service").
 
-**Please read Section 20 (Arbitration and Class Action Waiver). It affects how disputes are resolved. You may opt out within 30 days.**
+**Please read Sections 4, 17, 18 and 20. You use Dimebell at your own risk. They limit our liability to you, waive class actions and jury trials where the law allows, and require disputes to be brought individually in Lumpkin County, Georgia.**
 
 By creating an account or using the Service, you agree to these Terms, the [Charge Authorization](charge-authorization.md) and our [Privacy Policy](privacy.md). If you do not agree, do not use the Service.
 
@@ -42,6 +42,8 @@ You are responsible for fees triggered by your own actions (such as tapping Snoo
 Dimebell helps you wake up. It does not guarantee that an alarm will ring, that it will be loud enough, or that you will wake up. Phones, operating systems, settings, batteries and hardware can stop an alarm in ways we cannot control or detect.
 
 **Do not rely on Dimebell as your only alarm for anything important,** such as work shifts, travel, medication timing, caring for others, or safety-critical tasks. Use a backup alarm where it matters.
+
+**ASSUMPTION OF RISK AND RELEASE.** YOU USE DIMEBELL AT YOUR OWN RISK. YOU UNDERSTAND THAT AN ALARM MAY NOT RING, MAY NOT BE HEARD, OR MAY NOT WAKE YOU, AND YOU ACCEPT ALL RISK OF OVERSLEEPING OR WAKING LATE. TO THE FULLEST EXTENT PERMITTED BY LAW, YOU RELEASE US FROM ALL CLAIMS FOR LOSS OR DAMAGE OF ANY KIND THAT ARISE FROM AN ALARM THAT DID NOT RING, RANG LATE, WAS TOO QUIET OR DID NOT WAKE YOU, INCLUDING CLAIMS BASED ON OUR NEGLIGENCE. This release does not cover our gross negligence, willful misconduct or fraud, or anything else the law does not allow us to release. Your remedy for an alarm that did not ring is that you are never charged for it (Section 9).
 
 ## 5. Platform Limits
 
@@ -128,46 +130,43 @@ We and our licensors own the Service, including the app, content, name and logo.
 
 TO THE FULLEST EXTENT PERMITTED BY LAW, THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE". WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT ANY ALARM WILL RING, THAT THE SERVICE WILL BE UNINTERRUPTED OR ERROR-FREE, OR THAT YOU WILL ACHIEVE ANY RESULT.
 
-Some states do not allow the exclusion of implied warranties, so some of these exclusions may not apply to you. This section does not limit our obligations under Sections 8 and 9 (caps, no ring no charge, and disputes).
+WE MAKE NO PROMISE ABOUT THE SERVICE EXCEPT THOSE STATED IN THESE TERMS AND THE CHARGE AUTHORIZATION. NO ADVICE OR INFORMATION FROM US, IN THE APP, THE STORE LISTING OR ELSEWHERE, CREATES ANY WARRANTY. Some states do not allow the exclusion of implied warranties, so some of these exclusions may not apply to you. This section does not limit our obligations under Sections 8 and 9 (caps, no ring no charge, and disputes).
 
 ## 18. Limitation of Liability
 
 TO THE FULLEST EXTENT PERMITTED BY LAW:
 
-- WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR FOR LOST WAGES, LOST EMPLOYMENT, MISSED APPOINTMENTS, TRAVEL OR OTHER LOSSES ARISING FROM OVERSLEEPING OR AN ALARM THAT DID NOT RING OR WAS NOT HEARD; AND
-- OUR TOTAL LIABILITY FOR ALL CLAIMS RELATING TO THE SERVICE IS LIMITED TO THE GREATER OF (A) THE FEES YOU PAID US IN THE 12 MONTHS BEFORE THE CLAIM AND (B) $100.
+- WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES, OR FOR LOST WAGES, LOST PROFITS, LOST EMPLOYMENT, MISSED APPOINTMENTS, MISSED FLIGHTS OR TRAVEL, MISSED MEDICATION, EMOTIONAL DISTRESS, OR ANY OTHER LOSS ARISING FROM OVERSLEEPING OR FROM AN ALARM THAT DID NOT RING, RANG LATE OR WAS NOT HEARD, EVEN IF WE WERE TOLD SUCH LOSS WAS POSSIBLE;
+- OUR TOTAL LIABILITY FOR ALL CLAIMS OF ANY KIND RELATING TO THE SERVICE OR THESE TERMS, TOGETHER, IS LIMITED TO THE FEES YOU PAID US IN THE 12 MONTHS BEFORE THE EVENT GIVING RISE TO THE CLAIM, OR $10 IF YOU PAID NOTHING; AND
+- THESE LIMITS APPLY TO EVERY THEORY OF LIABILITY, INCLUDING CONTRACT, WARRANTY, NEGLIGENCE, STRICT LIABILITY AND STATUTE, AND EVEN IF A REMEDY FAILS OF ITS ESSENTIAL PURPOSE. THEY ARE A BASIS OF THE BARGAIN: THE SERVICE'S FEES ARE SET ASSUMING THEM.
 
-**Consumer-law carve-out.** These limits do not apply to liability that cannot be limited or excluded under applicable law, including liability for our fraud, gross negligence or willful misconduct, for death or personal injury caused by our negligence, or for refunds of fees charged in error or without authorization. They do not waive any non-waivable right you have under federal or state consumer-protection law. Some states do not allow these limits, so they may not apply to you.
+**What these limits cannot remove.** The law does not let us limit some things, so these limits do not apply to: refunds of fees charged in error or without your authorization; your rights under the Electronic Fund Transfer Act and your card issuer's dispute rights; our fraud, gross negligence or willful misconduct; and any other right that federal or state consumer-protection law says cannot be waived. Some states do not allow these limits, so some may not apply to you; in that case our liability is limited to the smallest amount the law allows.
 
 ## 19. Indemnity
 
-You agree to indemnify us against third-party claims, and related reasonable costs, arising from your breach of these Terms, your misuse of the Service, or your use of a payment card you were not authorized to use. This does not apply to the extent a claim is caused by our own breach, negligence or misconduct, and it does not require you to cover claims arising from ordinary use of the Service as intended.
+You agree to indemnify and hold us harmless against third-party claims, and related reasonable costs including attorneys' fees, arising from your breach of these Terms, your misuse of the Service, your violation of law or of anyone's rights, or your use of a payment card you were not authorized to use. This does not apply to the extent a claim is caused by our own breach, negligence or misconduct, and it does not require you to cover claims arising from ordinary use of the Service as intended.
 
-## 20. Arbitration and Class Action Waiver
+## 20. Disputes
 
-**Informal resolution first.** Before filing a claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice describing the dispute and the relief sought to mike@formeragencyexecs.com or 195 Morrison Road, Dahlonega, Georgia 30533, United States (for you) or to your account email (for us).
+**No arbitration.** Disputes are decided by courts, as set out below, not by arbitration.
 
-**Binding arbitration.** If not resolved, any dispute arising out of or relating to these Terms or the Service will be resolved by binding individual arbitration under the Federal Arbitration Act, administered by [the American Arbitration Association under its Consumer Arbitration Rules]. The arbitration will take place in the county where you live, or by video or written submissions if you prefer. **We will pay all arbitration filing, administration and arbitrator fees** for claims under $10,000, unless the arbitrator finds your claim frivolous. The arbitrator may award the same individual relief a court could, and the limitation periods that would apply in court apply in arbitration.
+**Talk to us first.** Before filing any claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice with your name, account email, a description of the dispute and the relief you want to mike@formeragencyexecs.com or 195 Morrison Road, Dahlonega, Georgia 30533, United States (for you) or to your account email (for us). Most fee problems are fixed fastest with the in-app Dispute button.
 
-**Small-claims carve-out.** Either party may instead bring an individual claim in small-claims court if it qualifies. Either party may also seek relief in court for infringement of intellectual property.
+**Where claims are brought.** Any claim arising out of or relating to these Terms or the Service must be brought only in the state courts of Lumpkin County, Georgia, or the United States District Court for the Northern District of Georgia (Gainesville Division), and you and we consent to those courts' personal jurisdiction. Either party may instead bring an individual claim in a small-claims court where you live, if it qualifies.
 
-**Class action waiver.** You and we may bring claims only on an individual basis, not as a plaintiff or class member in any class, collective or representative proceeding. The arbitrator may not consolidate claims of multiple people. If this waiver is found unenforceable as to any claim or form of relief, that claim or relief (and only that) will be decided in court, after any individual arbitration is complete. Public injunctive relief, where it cannot be waived under applicable law, may be sought in court.
+**Individual claims only.** To the fullest extent permitted by law, you and we may bring claims against each other only in an individual capacity, not as a plaintiff or class member in any class, collective, consolidated or representative action, and a court may not join or consolidate claims of more than one person. If this paragraph is found unenforceable for a claim, it does not apply to that claim, and the rest of these Terms remains in effect.
 
-**Mass filings.** If 25 or more similar demands are filed by or with the help of the same counsel, they will be administered in batches under the arbitration provider's mass-arbitration rules, and the parties will cooperate in good faith to reduce costs.
+**Jury trial waiver.** TO THE FULLEST EXTENT PERMITTED BY LAW, YOU AND WE EACH WAIVE THE RIGHT TO A JURY TRIAL IN ANY CLAIM ARISING OUT OF OR RELATING TO THESE TERMS OR THE SERVICE. Where a court will not enforce this waiver, the claim is tried to a jury.
 
-**30-day opt-out.** You may opt out of this Section 20 by emailing mike@formeragencyexecs.com within 30 days after you first accept these Terms, with your name, account email and a statement that you opt out of arbitration. Opting out does not affect any other part of these Terms.
+**Time limit.** To the extent permitted by law, any claim must be filed within one year after it arises, or it is permanently barred. This does not shorten any period that a consumer-protection law (including the Electronic Fund Transfer Act) says cannot be shortened, or your time to dispute a charge with your card issuer.
 
-**Future changes.** If we change this Section 20 after you accept it, you may reject the change by emailing us within 30 days after it takes effect; the version you last accepted then continues to apply to you.
+## 21. Governing Law
 
-**Severability.** If any part of this Section 20 is found unenforceable, the rest remains in effect, except as stated in the class action waiver paragraph.
-
-## 21. Governing Law and Venue
-
-These Terms are governed by the Federal Arbitration Act and the laws of the State of Georgia, without regard to conflict-of-law rules, except that nothing here removes protections you have under the consumer-protection laws of the state where you live. Subject to Section 20, claims will be brought in the state or federal courts in your county of residence or in Lumpkin County, Georgia.
+These Terms are governed by the laws of the State of Georgia and applicable federal law, without regard to conflict-of-law rules, except that nothing here removes protections you have under the consumer-protection laws of the state where you live.
 
 ## 22. Changes to These Terms
 
-We may update these Terms. We will tell you in the app and by email before material changes take effect, show what changed, and ask you to accept the new version before you arm new alarms. **Changes to fee amounts, triggers, caps or settlement always need your new opt-in to the Charge Authorization** and apply only to future alarms. If you do not accept, you may stop using the Service and delete your account; fees already incurred remain subject to the version you accepted. Changes do not apply to disputes we already knew of before the change.
+We may update these Terms. We will tell you in the app and by email before material changes take effect, show what changed, and ask you to accept the new version before you arm new alarms. **Changes to fee amounts, triggers, caps or settlement always need your new opt-in to the Charge Authorization** and apply only to future alarms. If you do not accept, you may stop using the Service and delete your account; fees already incurred remain subject to the version you accepted. Changes to Section 20 do not apply to claims that arose before the change.
 
 ## 23. Electronic Records and Communications
 

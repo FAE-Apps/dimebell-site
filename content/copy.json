@@ -861,13 +861,15 @@
         "cardExpired": "Your card has expired. Update it to set or change alarms. You can still turn an alarm off.",
         "cardDeclined": "Your card was declined. Update it to set or change alarms. You can still turn an alarm off.",
         "noAuthorization": "Agree to the charge authorization to set or change alarms.",
-        "authorizationOutdated": "The charge authorization changed. Agree to the new version to set or change alarms."
+        "authorizationOutdated": "The charge authorization changed. Agree to the new version to set or change alarms.",
+        "ageMinor": "Your Apple Account says you're under 18. Dimebell is 18+, so you can't set alarms and nothing is charged. You can still turn an alarm off, or delete your account in Settings."
       },
       "fix": {
         "terms": "Review the Terms",
         "card": "Update card",
         "addCard": "Add a card",
-        "authorization": "Review the authorization"
+        "authorization": "Review the authorization",
+        "settings": "Open Settings"
       },
       "deleteLate": "It's past the 15-minute mark, so deleting it now counts as a late stop: {amount} goes on your tab.",
       "deleteActive": "It's ringing or snoozed now. Deleting it stops it, with no late fee before {time}.",
@@ -889,7 +891,8 @@
         "readiness": "The readiness check didn't pass",
         "clock": "Your clock or time zone changed",
         "card": "There was a problem with your card",
-        "consent": "The charge authorization needed a new OK"
+        "consent": "The charge authorization needed a new OK",
+        "age": "Your Apple Account says you're under 18"
       }
     },
     "tab": {
