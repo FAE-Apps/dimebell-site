@@ -97,5 +97,5 @@ We will post updates in the app with a new version number and effective date. We
 ## 11. Contact
 
 Michael Lamar, doing business as FAE Apps
-195 Morrison Road, Dahlonega, Georgia 30533, United States
+Dahlonega, Georgia, United States
 mike@formeragencyexecs.com

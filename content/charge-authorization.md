@@ -41,4 +41,4 @@ We won't raise an amount or limit, or change a trigger, without telling you 7 to
 
 We keep a record of your consent (version, date and time, card brand and last 4, how you agreed) for at least 3 years, or 1 year after your account closes, whichever is longer. We email you a copy when you agree, and you can view it in Settings any time. You agree to receive this authorization, notices and receipts electronically (see Terms Section 23).
 
-This authorization is part of the [Terms of Use](terms.md). Questions: mike@formeragencyexecs.com, 195 Morrison Road, Dahlonega, Georgia 30533, United States.
+This authorization is part of the [Terms of Use](terms.md). Questions: mike@formeragencyexecs.com (Dahlonega, Georgia, United States).

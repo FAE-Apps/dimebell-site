@@ -150,7 +150,7 @@ You agree to indemnify and hold us harmless against third-party claims, and rela
 
 **No arbitration.** Disputes are decided by courts, as set out below, not by arbitration.
 
-**Talk to us first.** Before filing any claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice with your name, account email, a description of the dispute and the relief you want to mike@formeragencyexecs.com or 195 Morrison Road, Dahlonega, Georgia 30533, United States (for you) or to your account email (for us). Most fee problems are fixed fastest with the in-app Dispute button.
+**Talk to us first.** Before filing any claim, you and we agree to try to resolve the dispute informally for 30 days. Send a written notice with your name, account email, a description of the dispute and the relief you want to mike@formeragencyexecs.com (for you) or to your account email (for us). Most fee problems are fixed fastest with the in-app Dispute button.
 
 **Where claims are brought.** Any claim arising out of or relating to these Terms or the Service must be brought only in the state courts of Lumpkin County, Georgia, or the United States District Court for the Northern District of Georgia (Gainesville Division), and you and we consent to those courts' personal jurisdiction. Either party may instead bring an individual claim in a small-claims court where you live, if it qualifies.
 
@@ -198,5 +198,5 @@ These Terms, the Charge Authorization and the Privacy Policy are the entire agre
 ## 26. Contact
 
 Michael Lamar, doing business as FAE Apps
-195 Morrison Road, Dahlonega, Georgia 30533, United States
+Dahlonega, Georgia, United States
 mike@formeragencyexecs.com
