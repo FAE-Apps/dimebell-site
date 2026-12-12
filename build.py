@@ -41,6 +41,17 @@ LEGAL = [
 SUPPORT_EMAIL = "mike@formeragencyexecs.com"
 
 
+# Only these files may sit in content/: this repo is public. docs/legal/README.md (internal attorney
+# notes and risk ranking) must never be copied here.
+PUBLIC_CONTENT = set(SOURCES)
+
+
+def check_public_content():
+    extra = sorted(p.name for p in CONTENT.iterdir() if p.is_file() and p.name not in PUBLIC_CONTENT)
+    if extra:
+        raise SystemExit(f"content/ has files that must not be public: {extra}")
+
+
 def sync():
     if not APP.is_dir():
         print(f"note: {APP} not found, using committed content/")
@@ -223,4 +234,5 @@ def build():
 if __name__ == "__main__":
     if "--no-sync" not in sys.argv:
         sync()
+    check_public_content()
     build()
