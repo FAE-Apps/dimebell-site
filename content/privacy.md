@@ -20,7 +20,7 @@ This Privacy Policy explains how Michael Lamar, doing business as FAE Apps ("Dim
 
 **Alarm events.** Alarm times and schedules, when an alarm rang, snooze and stop taps, the fees and Grace each event created, sick days, pauses, and disputes.
 
-**Device readiness checks.** Results of the checks the app runs when you set an alarm and when you open the app, such as whether alarm and notification permissions are granted, whether the alarm is scheduled, and on Android the alarm volume level, Do Not Disturb status and battery-optimization status, with your device model, operating-system version and app version.
+**Device readiness checks.** Results of the checks the app runs when you set an alarm and when you open the app, such as whether alarm and notification permissions are granted, whether the alarm is scheduled, and, where your phone lets the app read them, the alarm volume level, Do Not Disturb status and battery-optimization status, with your device model, operating-system version and app version.
 
 **Optional wind-down data.** If you turn on wind-down (honor) mode, your bedtime tap and app opens after bedtime are processed **on your device** only to decide Grace. We do not collect your use of other apps.
 

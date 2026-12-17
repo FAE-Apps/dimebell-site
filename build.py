@@ -9,7 +9,6 @@ Sources (copied into content/ so the site builds without the app repo):
     ../dimebell/docs/legal/{terms,charge-authorization,privacy}.md
     ../dimebell/docs/design/copy.json   (name, tagline, platform limits, how it works)
     ../dimebell/docs/design/tokens.json (colors)
-    ../dimebell/docs/PLATFORM-LIMITS.md (section 1 table)
 
 Requires: pip install markdown
 """
@@ -31,7 +30,6 @@ SOURCES = {
     "privacy.md": APP / "docs/legal/privacy.md",
     "copy.json": APP / "docs/design/copy.json",
     "tokens.json": APP / "docs/design/tokens.json",
-    "PLATFORM-LIMITS.md": APP / "docs/PLATFORM-LIMITS.md",
 }
 LEGAL = [
     ("terms", "terms.md"),
@@ -169,11 +167,29 @@ def how_it_works(description):
     return "\n".join(out)
 
 
-def platform_table(limits_md):
-    m = re.search(r"^## 1\..*?\n(.*?)(?=^## 2\.)", limits_md, re.S | re.M)
-    section = m.group(1) if m else ""
-    table = "\n".join(l for l in section.splitlines() if l.startswith("|"))
-    return md(table)
+def without_shared_lead(promo, tagline):
+    """DJ-39: drop the promo's leading sentences that the hero tagline already says."""
+    sentences = re.split(r"(?<=[.!?])\s+", promo.strip())
+    while sentences and sentences[0] in tagline:
+        sentences.pop(0)
+    return " ".join(sentences)
+
+
+# JQ-23 / JQ-24 / JQ-25 release check: the public pages are what App Review and iPhone users read.
+# No draft banner, no other mobile platform, no card-era or internal engineering wording.
+BANNED = re.compile(
+    r"\b(Draft|Android|Stripe|stakes?|card charges?|tab|Expo Go|demo only|postAlert|setAlarmClock|App Group)\b", re.I
+)
+
+
+def check_public_pages():
+    problems = []
+    for p in sorted(ROOT.glob("**/*.html")):
+        text = re.sub(r"<[^>]+>", " ", p.read_text(encoding="utf-8"))
+        for m in BANNED.finditer(text):
+            problems.append(f"{p.relative_to(ROOT)}: {m.group(0)!r} in ...{text[max(0, m.start() - 50):m.end() + 30].strip()}...")
+    if problems:
+        raise SystemExit("public pages fail the release check:\n" + "\n".join(problems))
 
 
 def build():
@@ -183,7 +199,7 @@ def build():
 
     write("assets/site.css", css(tokens).lstrip())
 
-    promo = copy["appStore"]["promoText"].replace(tagline, "").strip()
+    promo = without_shared_lead(copy["appStore"]["promoText"], tagline)
     landing = f"""<section class="hero">
 <img src="assets/icon.png" alt="{html.escape(name)} app icon">
 <h1>{html.escape(name)}</h1>
@@ -198,11 +214,12 @@ def build():
     for slug, file in LEGAL:
         text = (CONTENT / file).read_text()
         title = re.search(r"^#\s+(.+)$", text, re.M).group(1).strip()
-        body = '<p class="notice">Draft pending legal review. Placeholders in [BRACKETS] are filled in before launch.</p>\n' + md(fix_links(text))
+        if "[" in re.sub(r"\[[^\]]*\]\([^)]*\)", "", text):
+            raise SystemExit(f"{file} still has a [PLACEHOLDER]; fill it before publishing")
+        body = md(fix_links(text))
         write(f"{slug}/index.html", page(title, body, 1, copy))
 
     pl = copy["platformLimits"]
-    limits_md = (CONTENT / "PLATFORM-LIMITS.md").read_text()
     support = f"""<h1>Support</h1>
 <p class="lead">Questions, a fee to dispute, or something not ringing right? We're here.</p>
 <div class="card">
@@ -216,12 +233,9 @@ def build():
 <p>{html.escape(pl["lead"])}</p>
 <ul>
 <li>{html.escape(pl["iphone"])}</li>
-<li>{html.escape(pl["android"])}</li>
 <li>{html.escape(pl["neverSure"])}</li>
 <li>{html.escape(pl["stop"])}</li>
 </ul>
-<h3>Platform details</h3>
-{platform_table(limits_md)}
 """
     write("support/index.html", page("Support", support, 1, copy))
 
@@ -236,3 +250,4 @@ if __name__ == "__main__":
         sync()
     check_public_content()
     build()
+    check_public_pages()

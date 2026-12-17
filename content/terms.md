@@ -29,7 +29,7 @@ The alarm depends on your phone. You are responsible for:
 - choosing your alarm times and settings;
 - keeping your phone switched on, charged (or plugged in) and within hearing range;
 - keeping the alarm or ringer volume at a level that will wake you, especially on iPhone, where apps cannot read or change alarm volume;
-- granting and keeping the permissions the app requests (alarms, notifications, and on Android exact alarms, full-screen alerts and battery exemptions), and not letting Focus, Do Not Disturb or battery-saving settings block alarms;
+- granting and keeping the permissions the app requests (alarms and notifications, and any other alarm permission your phone asks for), and not letting Focus, Do Not Disturb or battery-saving settings block alarms;
 - installing app and operating-system updates, and re-running the in-app checks and test ring after an update;
 - keeping the app installed, and your phone backed up, if you want to keep your jar (see Section 8); and
 - checking the in-app activity list and notices.
@@ -49,7 +49,6 @@ Dimebell helps you wake up. It does not guarantee that an alarm will ring, that 
 What the app can do depends on your phone. In summary:
 
 - **iPhone (iOS 26 or later):** alarms use Apple's AlarmKit and ring through Silent mode and Focus. Apps cannot read or change alarm volume. How long the alarm sound plays is controlled by iOS.
-- **Android (8 or later):** alarms ring on the alarm volume stream. The app can read alarm volume and, with your permission, raise it to a minimum you choose while ringing. Do Not Disturb settings, phone-maker battery optimizations or force-stopping the app can prevent an alarm.
 - The app runs readiness checks when you set, change or turn on an alarm, and each time you open the app (including from its bedtime reminder notification). No check runs at the moment the alarm rings: each alarm is judged by the most recent check before it, which is recorded with that alarm. If no check has run in the 36 hours before an alarm, or a required check fails or cannot be confirmed, the alarm still rings, but that night carries **no fees and no Grace**.
 
 The in-app help describes these limits in more detail and may be updated as the platforms change.

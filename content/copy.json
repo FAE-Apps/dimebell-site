@@ -324,7 +324,7 @@
     "disputeCta": "Dispute",
     "done": "Done"
   },
-  "tab": {
+  "jarHistory": {
     "title": "Dime Jar",
     "weekCap": "This week: {weekAmount} of {weekCap}",
     "monthCap": "This month: {monthAmount} of {monthCap}",
@@ -584,7 +584,7 @@
       "body": "Set one for tomorrow. Stop at the first ring and nothing comes out of your jar.",
       "cta": "Add alarm"
     },
-    "tab": {
+    "fees": {
       "title": "No fees yet",
       "body": "Nothing has come out of your Dime Jar. Keep it that way."
     },
@@ -687,7 +687,7 @@
         "capMonth": "Monthly cap",
         "paymentTitle": "How fees are paid",
         "paymentBefore": "charged to your card in batches",
-        "paymentNow": "taken from your prepaid Dime Jar, filled through Apple. At least {min} in the jar to set alarms. No card charges and no debt."
+        "paymentNow": "taken from your prepaid Dime Jar, filled through Apple. At least {min} in the jar to set alarms. No card is ever charged and there is never a debt."
       },
       "slideTapHint": "Tap to agree with a button instead.",
       "cashTitle": "No cash value",
@@ -703,7 +703,7 @@
       "authorizationOk": "Agreed. Fees can be on.",
       "authorizationFix": "Agree to the fee authorization so your alarm can count.",
       "continueChargesOff": "Continue with fees off",
-      "unavailable": "This can't be checked here, so fees stay off. Real alarms need the iPhone or Android app.",
+      "unavailable": "This can't be checked here, so fees stay off. Real alarms need the Dimebell app on your phone.",
       "demoNote": "These checks are simulated here so you can try everything. Run the test ring to turn fees on.",
       "checkedAt": "Checked at {time}. Nothing changed.",
       "checkedChanged": "Checked at {time}.",
@@ -793,7 +793,7 @@
         "jar": "Your Dime Jar was empty"
       }
     },
-    "tab": {
+    "fees": {
       "detailTitle": "Fee",
       "evidenceTitle": "What we recorded",
       "status": {
