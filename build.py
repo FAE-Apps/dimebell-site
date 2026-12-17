@@ -135,8 +135,8 @@ def page(title, body, depth, copy):
 {body}
 </main>
 <footer>
-<p><a href="{up}terms/">Terms of Use</a><a href="{up}privacy/">Privacy Policy</a><a href="{up}charge-authorization/">Charge Authorization</a><a href="{up}support/">Support</a></p>
-<p>{html.escape(name)} is for adults 18 and older in the US. It is an alarm with stakes, not a sleep or health product.</p>
+<p><a href="{up}terms/">Terms of Use</a><a href="{up}privacy/">Privacy Policy</a><a href="{up}charge-authorization/">Fee Authorization</a><a href="{up}support/">Support</a></p>
+<p>{html.escape(name)} is for adults 18 and older in the US. It is an alarm with small fees, not a sleep or health product.</p>
 </footer>
 </body>
 </html>
@@ -191,7 +191,7 @@ def build():
 <p>{html.escape(promo)}</p>
 <span class="badge">Coming soon to the App Store</span>
 </section>
-<p class="muted" style="text-align:center"><a href="support/">Support</a> · <a href="terms/">Terms</a> · <a href="privacy/">Privacy</a> · <a href="charge-authorization/">Charge Authorization</a></p>
+<p class="muted" style="text-align:center"><a href="support/">Support</a> · <a href="terms/">Terms</a> · <a href="privacy/">Privacy</a> · <a href="charge-authorization/">Fee Authorization</a></p>
 """
     write("index.html", page(name, landing, 0, copy))
 
@@ -207,8 +207,8 @@ def build():
 <p class="lead">Questions, a fee to dispute, or something not ringing right? We're here.</p>
 <div class="card">
 <h2>Contact us</h2>
-<p>Email <strong>{html.escape(SUPPORT_EMAIL)}</strong>. Include the email on your account and, for a fee, the alarm date. You can also dispute any fee in the app within 30 days (Tab &rarr; the fee &rarr; Dispute).</p>
-<p>To delete your account, open Settings &rarr; Delete account, or email us.</p>
+<p>Email <strong>{html.escape(SUPPORT_EMAIL)}</strong>. For a fee, include the alarm date. You can also dispute any fee in the app within 30 days (Dime Jar &rarr; the fee &rarr; Dispute).</p>
+<p>There is no account. To remove your data, open Settings &rarr; Erase all data. Anything left in your Dime Jar is given up; the app shows the amount before you confirm. Purchase refunds go through Apple at reportaproblem.apple.com.</p>
 </div>
 <h2>How Dimebell works</h2>
 {how_it_works(copy["appStore"]["description"])}
