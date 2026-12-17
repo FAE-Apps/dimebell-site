@@ -156,7 +156,7 @@ def how_it_works(description):
         if not line:
             continue
         if re.fullmatch(r"[A-Z0-9 :'()&,.-]+", line) and len(line) > 3:
-            cur = {"title": line.capitalize(), "items": []}
+            cur = {"title": re.sub(r"\bdime jar\b", "Dime Jar", line.capitalize(), flags=re.I), "items": []}
             blocks.append(cur)
         elif cur is not None:
             cur["items"].append(line.lstrip("• ").strip())
