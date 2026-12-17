@@ -487,7 +487,8 @@
     "dialogBody": "The {amount} in your Dime Jar is given up. It has no cash value and we can't refund it. This can't be undone.",
     "dialogBodyEmpty": "Your alarms, Grace and history are erased. This can't be undone.",
     "dialogConfirm": "Erase everything",
-    "done": "All data erased. Thanks for trying Dimebell."
+    "done": "All data erased. Thanks for trying Dimebell.",
+    "graceNone": "You have no Grace to erase."
   },
   "nudges": {
     "threeLate": {
@@ -613,7 +614,7 @@
       "promoText": "Posponer cuesta 10 centavos de dólar. Antes de tu primera alarma necesitas un paquete de Dime Jar. Los cargos tienen un tope de 2 USD al día. Sin registro.",
       "promoTextNewYear": "¿Año nuevo, misma alarma que sigues posponiendo? Haz de 2027 el año en que te levantas. Posponer cuesta 10 centavos y los cargos tienen tope de 2 USD al día.",
       "keywords": "despertar,madrugar,temprano,rutina,hábito,multa,sueño,pesado,dormilón,reto,mañana,disciplina",
-      "description": "Posponer cuesta 10 centavos. Para poner alarmas necesitas un paquete de Dime Jar (compra en la app, desde $5).\n\nDimebell es una alarma despertador anti-posponer con cargos pequeños y fijos. Cada vez que pospones, son $0.10. Si a los 15 minutos del primer timbre no la has apagado, son $1, una sola vez por alarma. Apágala al primer timbre y no hay cargo.\n\nTodos los montos son en dólares estadounidenses (USD). Por ahora, la app está en inglés.\n\nPara quien tiene el sueño pesado, pospone sin parar o quiere madrugar. Los cargos salen de tu Dime Jar, cargos prepagados que compras dentro de la app de Apple. Sin cuenta ni deudas. Aceptas los cargos una vez y lo que te prometes en la noche se cumple en la mañana.\n\nJUSTA DESDE EL DISEÑO\n• Los cargos suman como máximo $2 al día, $10 a la semana y $30 al mes.\n• Si no suena, no se cobra. Si no podemos confirmar que sonó, esa alarma no genera cargos.\n• Cada cargo sale de tu alcancía al momento, con un aviso. Si queda poco, toma solo lo que quede. Nunca debes nada.\n• Disputa cualquier cargo en la app en 30 días y regresa a tu alcancía.\n• 4 días de enfermedad cada 30 días, para usar hasta 12 horas después de la alarma. Sus cargos regresan a tu alcancía.\n• Pausa por vacaciones el tiempo que necesites.\n• Dejar de usarla es gratis: pausa, apaga tus alarmas o revoca la autorización en Ajustes.\n\nGRACE: MARGEN QUE TE GANAS\nLas mañanas a tiempo te dan Grace. Al primer timbre: +2. Temprano, en los 30 minutos antes de tu alarma: +3. Rutina para desconectarte cumplida (opcional, según tu palabra): +1. Con 10 de Grace se cubre una pospuesta, hasta 2 por semana. Grace nunca cubre el cargo de $1 por llegar tarde. Levantarte temprano cuenta si pusiste la alarma al menos 8 horas antes y no la cambiaste. Grace vence a los 30 días y puedes juntar hasta 30. Grace no es dinero. No tiene valor en efectivo y no se puede comprar, vender, transferir ni reembolsar.\n\nUNA ALARMA DE VERDAD\n• Con AlarmKit de Apple, tu alarma suena con Dimebell cerrada, en silencio o con un modo de concentración.\n• Aparece en la pantalla bloqueada, la Dynamic Island, StandBy y tu Apple Watch enlazado.\n• Dimebell revisa tu configuración al poner una alarma y cada vez que la abres. A la hora de dormir, toca su recordatorio para revisar de nuevo. Si no hubo revisión en las 36 horas previas o algo no se confirma, la alarma suena igual, pero esa noche no hay cargos ni Grace.\n• El iPhone no deja que las apps lean ni cambien el volumen de la alarma: sube Tono y alertas y haz la prueba de timbre.\n• Con el teléfono apagado o sin batería, la alarma no suena y no hay cargo.\n\nTU DIME JAR\nLos paquetes de cargos prepagados son desde $5 y necesitas al menos $1 para poner una alarma. Apple cobra y hace los reembolsos. No tiene valor en efectivo: no se retira, transfiere ni cambia por dinero, y nunca te pagamos nada. No hay cuentas: tu alcancía se guarda en este iPhone. Si borras la app, cambias de teléfono sin respaldo o usas Erase all data en Ajustes, pierdes lo que quede. Si se vacía, tus alarmas ya puestas suenan igual, sin cargos.\n\nPRIMERO, DORMIR BIEN\nLa mayoría de los adultos necesita 7 horas o más de sueño. Dimebell nunca da su bono por madrugar si te deja con menos de 7 horas, y te avisa si una alarma te deja menos. No es un producto de salud ni hace afirmaciones médicas.\n\nCÓMO FUNCIONA\n1. Compra un paquete de Dime Jar y lee la autorización de cargos. Nada viene marcado de antemano y los cargos empiezan solo cuando aceptas.\n2. Pon tu alarma y pasa la revisión.\n3. ¿Te levantaste al primer timbre? Sin cargo, y ganas Grace.\n4. ¿Pospusiste o llegaste tarde? El cargo sale de tu alcancía con un aviso, siempre dentro de los topes.\n\nBUENO SABER\n• Requiere iOS 26 o posterior.\n• Para adultos de 18 años o más en Estados Unidos.\n\nTérminos de uso (en inglés): https://fae-apps.github.io/dimebell-site/terms/\nAviso de privacidad (en inglés): https://fae-apps.github.io/dimebell-site/privacy/\n\nPon la alarma. Levántate. Quédate con tus 10 centavos."
+      "description": "Posponer cuesta 10 centavos. Para poner alarmas necesitas un paquete de Dime Jar (compra en la app; agrega $5 USD o más).\n\nDimebell es una alarma despertador anti-posponer con cargos pequeños y fijos. Cada vez que pospones, son $0.10. Si a los 15 minutos del primer timbre no la has apagado, son $1, una sola vez por alarma. Apágala al primer timbre y no hay cargo.\n\nTodos los montos son en dólares estadounidenses (USD). Por ahora, la app está en inglés.\n\nPara quien tiene el sueño pesado, pospone sin parar o quiere madrugar. Los cargos salen de tu Dime Jar, cargos prepagados que compras dentro de la app de Apple. Sin cuenta ni deudas. Aceptas los cargos una vez y lo que te prometes en la noche se cumple en la mañana.\n\nJUSTA DESDE EL DISEÑO\n• Los cargos suman como máximo $2 al día, $10 a la semana y $30 al mes.\n• Si no suena, no se cobra. Si no podemos confirmar que sonó, esa alarma no genera cargos.\n• Cada cargo sale de tu Dime Jar al momento, con un aviso. Si queda poco, toma solo lo que quede. Nunca debes nada.\n• Disputa cualquier cargo en la app en 30 días y regresa a tu Dime Jar.\n• 4 días de enfermedad cada 30 días, para usar hasta 12 horas después de la alarma. Sus cargos regresan a tu Dime Jar.\n• Pausa por vacaciones el tiempo que necesites.\n• Dejar de usarla es gratis: pausa, apaga tus alarmas o revoca la autorización en Ajustes.\n\nGRACE: MARGEN QUE TE GANAS\nLas mañanas a tiempo te dan Grace. Al primer timbre: +2. Temprano, en los 30 minutos antes de tu alarma: +3. Rutina para desconectarte cumplida (opcional, según tu palabra): +1. 10 de Grace te cubren una vez que pospones, hasta 2 por semana. Grace nunca cubre el cargo de $1 por llegar tarde. Levantarte temprano cuenta si pusiste la alarma al menos 8 horas antes y no la cambiaste. Grace vence a los 30 días y puedes juntar hasta 30. Grace no es dinero. No tiene valor en efectivo y no se puede comprar, vender, transferir ni reembolsar.\n\nUNA ALARMA DE VERDAD\n• Con AlarmKit de Apple, tu alarma suena con Dimebell cerrada, en silencio o con un modo de concentración.\n• Aparece en la pantalla bloqueada, la Dynamic Island, StandBy y tu Apple Watch enlazado.\n• Dimebell revisa tu configuración al poner una alarma y cada vez que la abres. A la hora de dormir, toca su recordatorio para revisar de nuevo. Si no hubo revisión en las 36 horas previas o algo no se confirma, la alarma suena igual, pero esa noche no hay cargos ni Grace.\n• El iPhone no deja que las apps lean ni cambien el volumen de la alarma: sube Tono y alertas y haz la prueba de timbre.\n• Con el teléfono apagado o sin batería, la alarma no suena y no hay cargo.\n\nTU DIME JAR\nCada paquete de cargos prepagados suma $5 USD o más; necesitas al menos $1 para poner una alarma. Apple cobra y hace los reembolsos. No tiene valor en efectivo: no se retira, transfiere ni cambia por dinero, y nunca pagamos nada. No hay cuentas: tu Dime Jar se guarda en este iPhone. Si borras la app, cambias de teléfono sin respaldo o usas Erase all data en Ajustes, pierdes lo que quede. Si se vacía, tus alarmas ya puestas suenan igual, sin cargos.\n\nPRIMERO, DORMIR BIEN\nLa mayoría de los adultos necesita 7 horas o más de sueño. Dimebell nunca da su bono por madrugar si te deja con menos de 7 horas, y te avisa si una alarma te deja menos. No es un producto de salud ni hace afirmaciones médicas.\n\nCÓMO FUNCIONA\n1. Compra un paquete de Dime Jar y lee la autorización de cargos. Nada viene marcado de antemano y los cargos empiezan solo cuando aceptas.\n2. Pon tu alarma y pasa la revisión.\n3. ¿Te levantaste al primer timbre? Sin cargo, y ganas Grace.\n4. ¿Pospusiste o llegaste tarde? El cargo sale de tu Dime Jar con un aviso, siempre dentro de los topes.\n\nBUENO SABER\n• Requiere iOS 26 o posterior.\n• Para adultos de 18 años o más en Estados Unidos.\n\nTérminos de uso (en inglés): https://fae-apps.github.io/dimebell-site/terms/\nAviso de privacidad (en inglés): https://fae-apps.github.io/dimebell-site/privacy/\n\nPon la alarma. Levántate. Quédate con tus 10 centavos."
     }
   },
   "taglines": {
@@ -719,7 +720,8 @@
         "alarmVolume": "your alarm volume",
         "silentSwitch": "Silent mode and Focus",
         "testRing": "the test ring"
-      }
+      },
+      "notRunYet": "Not run yet"
     },
     "home": {
       "finishSetup": "Finish setup to arm",
@@ -767,7 +769,8 @@
       "deleteLate": "It's past the 15-minute mark, so deleting it now counts as a late stop: {amount} comes out of your jar.",
       "deleteActive": "It's ringing or snoozed now. Deleting it stops it, with no late fee before {time}.",
       "notFound": "This alarm no longer exists. It may have been deleted on another device.",
-      "offPreview": "This alarm is off, so it won't ring. Saving keeps it off. Turn it on from Home."
+      "offPreview": "This alarm is off, so it won't ring. Saving keeps it off. Turn it on from Home.",
+      "readOnlyPreview": "Finish the step below to save this alarm."
     },
     "ringing": {
       "testTitle": "Test ring",
@@ -847,7 +850,8 @@
       "revokeConfirmTitle": "Revoke the fee authorization?",
       "revokeConfirmBody": "Fees stop right away. Alarms you've set keep ringing, with no fees and no Grace. To set or change an alarm, agree again. Your Dime Jar stays as it is.",
       "revokeConfirm": "Revoke",
-      "revoked": "Fee authorization revoked. Fees are off."
+      "revoked": "Fee authorization revoked. Fees are off.",
+      "authorizationOutdated": "You agreed to version {version}. Agree to {current} to turn fees on."
     },
     "caps": {
       "body": "Lower a cap and it applies right away. Raising one takes 24 hours. Caps never go above $2 a day, $10 a week or $30 a month.",
@@ -984,7 +988,9 @@
       "firstBuyBody": "Your Dime Jar is stored only on this phone. There's no account and no copy on our side, so it's lost if you delete the app or move to a new phone without a backup that includes it. Jar packs are prepaid Dimebell fees with no cash value.",
       "firstBuyContinue": "Continue to Apple",
       "setupBuy": "Add {amount} · {price}",
-      "morningRanOut": "Your Dime Jar ran out, so later fees this morning were $0."
+      "morningRanOut": "Your Dime Jar ran out, so later fees this morning were $0.",
+      "rowSnooze": "Snooze · {alarmLabel}",
+      "rowLate": "Late fee · {alarmLabel}"
     }
   },
   "challenge": {
