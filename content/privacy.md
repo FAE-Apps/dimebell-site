@@ -1,10 +1,10 @@
 # Dimebell Privacy Policy
 
-Version 2.0 · Effective December 17, 2026
+Version 2.1 · Effective December 23, 2026
 
 This Privacy Policy explains how Michael Lamar, doing business as FAE Apps ("Dimebell", "we", "us") collects, uses and shares information when you use the Dimebell app and related services (the "Service"). Dimebell is for adults in the United States.
 
-**In short:** Dimebell has no accounts and no sign-in. Your alarms, Dime Jar and records stay in the app on your phone. We do not run a server that receives them, we do not receive your payment card details (Apple handles every purchase), and we do not use analytics, advertising or tracking tools.
+**In short:** Dimebell has no accounts and no sign-in. Your alarms, Dime Jar and records stay in the app on your phone. We do not run a server that receives them, we do not receive your payment card details (Apple handles every purchase), and we do not use advertising or tracking tools. Two things leave your phone, tied only to random IDs: a record of each jar purchase, and anonymous usage data, which you can turn off.
 
 ## 1. Information We Collect
 
@@ -12,7 +12,7 @@ This Privacy Policy explains how Michael Lamar, doing business as FAE Apps ("Dim
 
 **Age range from your app store or device.** Where Apple, Google or your device offers it (for example Apple's Declared Age Range), the app asks for your age range only to confirm you are 18 or older, as some state laws require. The app keeps only the result (18+ or not, and when), does not use it for anything else, and does not share or sell it.
 
-**Purchases from Apple.** You buy jar packs through Apple In-App Purchase. **Apple processes your payment. We never receive or store your card number, bank details or billing address.** To add each purchase to your Dime Jar once, the app keeps the information Apple's StoreKit provides on your phone: the transaction id, product, amount added and date. Apple also gives us sales and refund reports in App Store Connect, which do not identify you by name or email.
+**Purchases from Apple.** You buy jar packs through Apple In-App Purchase. **Apple processes your payment. We never receive or store your card number, bank details or billing address.** To add each purchase to your Dime Jar once, the app keeps the information Apple's StoreKit provides on your phone: the transaction id, product, amount added and date. **RevenueCat** also receives a record of each jar purchase (Section 3). Apple also gives us sales and refund reports in App Store Connect, which do not identify you by name or email.
 
 **Dime Jar and fee records.** Your jar balance and its history: amounts added, each fee taken, and fees put back (sick days, unverified nights, approved disputes). This is the record for each fee and for our "no ring, no charge" policy.
 
@@ -26,6 +26,8 @@ This Privacy Policy explains how Michael Lamar, doing business as FAE Apps ("Dim
 
 **Communications.** If you email us, we receive your message, your email address and anything you choose to include, and we keep our replies.
 
+**Anonymous usage data (you can turn this off).** After you confirm your age and accept the Terms and this Policy, the app sends anonymous usage data to PostHog. It is on by default; to stop it, turn off **Share anonymous usage data** in Settings. It covers: that the app was opened; that setup was started or finished, the Terms accepted and the Fee Authorization signed; that a first alarm was set (not when it rings); that the Dime Jar screen was shown; and whether buying a pack was started, finished, waiting for approval, cancelled or failed, and which pack. Each event has the time, the app version, your iOS version and a random ID created by the app. The ID is not your name, email, Apple ID or advertising identifier. It **never** includes alarm times or labels, rings, snoozes, fees, Grace, your jar balance, your date of birth or anything you type.
+
 **From Apple, if you choose.** If you opt in through your iPhone's settings to share analytics with app developers, Apple may give us aggregated crash and usage data under Apple's privacy policy.
 
 We do not collect your contacts, precise location, photos, microphone recordings, or health data. We do not use alarm times, wake-up events or wind-down results to infer anything about your health, and we do not treat them as health data.
@@ -37,6 +39,7 @@ The app uses this information on your phone to:
 - provide the Service: schedule alarms, run readiness checks, record events, apply caps, Grace, sick days and pauses;
 - keep your Dime Jar: add each Apple purchase once, take fees, put voided fees back, and show you the history;
 - resolve disputes and apply "no ring, no charge";
+- see which steps of the app work well and lead to a purchase (anonymous usage data and purchase records);
 - keep a record of your consent;
 - prevent misuse of the jar and purchases; and
 - show you notices and reminders (Dimebell's notifications are scheduled on your phone).
@@ -47,26 +50,29 @@ We use the messages you send us to provide support, and we may use information t
 
 We **do not sell** your personal information and **do not share it for cross-context behavioral advertising**. We do not use advertising trackers.
 
-Because the app keeps your data on your phone, we generally have nothing to share. Information is shared only:
+Because the app keeps your alarms, jar and records on your phone, there is little to share. Information is shared only:
 
 - **with Apple and Google**, as needed to run the app on their platforms, schedule alarms and notifications, and process In-App Purchases (Apple's handling of your purchase is covered by Apple's privacy policy);
+- **with RevenueCat** (RevenueCat, Inc.), our service provider for purchase records: a random app user ID, the App Store transaction (such as the product, price, currency and date) and basic technical information (such as the app and iOS version and your App Store country). If you share usage data, it also gets the random usage ID and tells PostHog about your jar purchases;
+- **with PostHog** (PostHog, Inc.), our service provider for anonymous usage data, which stores it in the United States. Like any internet service, PostHog and RevenueCat can see your device's IP address when the app contacts them; PostHog is set to discard it, and we ask it not to look up your location;
 - **with our email provider**, for messages you send us;
 - **with authorities or others** when required by law, to protect rights and safety, or to respond to fraud; and
 - **with a successor** in a merger, acquisition or sale of assets, subject to this Policy.
 
 **Do Not Track and Global Privacy Control.** We do not track you across other apps or websites, so we have nothing to change in response to Do Not Track signals. We treat a Global Privacy Control signal as a valid request to opt out of sale and sharing, which we already do not do.
 
-**No third-party analytics.** We do not use third-party analytics, advertising, attribution or crash-reporting SDKs. If we add any in the future, or start storing your information on our own servers, we will update this Policy first and ask for consent where required.
+**Turning usage data off.** The app stops sending it, deletes anything not yet sent, and removes the random usage ID from RevenueCat the next time it connects. RevenueCat still records jar purchases, but PostHog discards its notices for anyone who has turned sharing off. We do not use advertising, attribution or crash-reporting SDKs, and we do not record your screen or taps. If we start storing your information on our own servers, we will update this Policy first and ask for consent where required.
 
 ## 4. Retention
 
 - Jar, purchase, consent, alarm event, readiness and settings data stay in the app on your phone until you use Erase all data or delete the app.
 - Emails you send us: as long as needed to help you and to keep a record of the conversation, and longer if the law requires or for an open legal claim.
 - Apple keeps its own purchase records under Apple's policies.
+- Usage data at PostHog and purchase records at RevenueCat: as long as we need them to understand how the app is used and to keep purchase records. They are tied only to random IDs.
 
 ## 5. Erasing Your Data
 
-There is no account to delete. Use **Erase all data** in Settings: it removes your alarms, readiness data, consent records, settings, Grace and Dime Jar from the app on your phone right away. **Anything left in the jar is forfeited**; the screen shows the amount before you confirm (see Terms Section 13). Deleting the app also removes this data from your phone, and the jar with it. One thing stays on the phone after Erase all data: the list of Apple transaction ids already added to a jar, so the same purchase can never be added twice. It holds no name, email or amount. We keep no copy, so erased data cannot be recovered. Neither removes messages you sent us. To delete those, email mike@formeragencyexecs.com. You can also export a copy of your data in Settings before erasing.
+There is no account to delete. Use **Erase all data** in Settings: it removes your alarms, readiness data, consent records, settings, Grace and Dime Jar from the app on your phone right away. **Anything left in the jar is forfeited**; the screen shows the amount before you confirm (see Terms Section 13). Deleting the app also removes this data from your phone, and the jar with it. One thing stays on the phone after Erase all data: the list of Apple transaction ids already added to a jar, so the same purchase can never be added twice. It holds no name, email or amount. We keep no copy of your alarms, jar or records, so erased data cannot be recovered. Erasing also deletes the random usage ID from the app; events already sent stay with PostHog, and purchase records with RevenueCat, no longer connected to anything on your phone. Neither removes messages you sent us. To delete those, email mike@formeragencyexecs.com. You can also export a copy of your data in Settings before erasing.
 
 ## 6. Your Privacy Rights, Including California (CCPA/CPRA)
 
@@ -82,7 +88,7 @@ Depending on where you live, you may have the right to:
 
 Most of your information is on your phone, where you can see, export, correct and delete it yourself in the app. For anything we hold (such as emails you sent us), email mike@formeragencyexecs.com. We will verify your identity by confirming control of the email address you write from. You may use an authorized agent, and we may ask for proof of the agent's authority. We will respond within the time required by law (for California, 45 days, extendable once). If we deny a request, you may appeal by replying to our decision.
 
-**Categories** (CCPA terms): identifiers (only the email address you write to us from, if you do; the app collects none); characteristics (confirmation that you are 18 or older; the date of birth is not kept); commercial information (jar packs bought, Apple transaction ids, fees and jar history); internet or device activity (alarm events, readiness checks, device and app version). This information is kept in the app on your phone; we receive only what you send us by email and the reports Apple provides. Sources: you, your device and Apple. Purposes and recipients are listed in Sections 2 and 3. Sensitive personal information: none.
+**Categories** (CCPA terms): identifiers (random IDs created by the app and RevenueCat; the email address you write to us from, if you do); characteristics (confirmation that you are 18 or older; the date of birth is not kept); commercial information (jar packs bought, Apple transaction ids, fees and jar history); internet or device activity (alarm events, readiness checks, device and app version, anonymous usage data). This information is kept in the app on your phone, except the purchase records and anonymous usage data described in Sections 1 and 3; we also receive what you send us by email and the reports Apple provides. Sources: you, your device and Apple. Purposes and recipients are listed in Sections 2 and 3. Sensitive personal information: none.
 
 ## 7. Children
 
@@ -90,11 +96,11 @@ The Service is only for people 18 or older. We do not knowingly collect informat
 
 ## 8. Security
 
-The app relies on your phone's own protections, such as your passcode and device encryption. Apple handles all payment data. Keep your phone locked and backed up (a backup is the only way the jar can move to a new phone). No system is completely secure. If a breach affects information we hold, we will notify you as required by law.
+The app relies on your phone's own protections, such as your passcode and device encryption. Apple handles all payment data. Usage data and purchase records are encrypted when they are sent. Keep your phone locked and backed up (a backup is the only way the jar can move to a new phone). No system is completely secure. If a breach affects information we hold, we will notify you as required by law.
 
 ## 9. Where Data Is Processed
 
-The Service is offered in the United States. Your app data is stored on your phone; email you send us and Apple's reports are processed in the United States.
+The Service is offered in the United States. Your app data is stored on your phone; usage data, purchase records, email you send us and Apple's reports are processed in the United States.
 
 ## 10. Changes to This Policy
 
