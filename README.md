@@ -1,6 +1,6 @@
 # Dimebell support site
 
-Static site for GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/ (root)`). Pages: `/`, `/support/`, `/terms/`, `/privacy/`, `/charge-authorization/`.
+Static site for GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/ (root)`). Pages: `/`, `/support/`, `/terms/`, `/privacy/`, `/charge-authorization/`, `/snooze-fees/`.
 
 The HTML is generated and committed. To rebuild after the legal docs or copy change in the app repo (`../dimebell`):
 
@@ -10,4 +10,10 @@ python3 build.py          # copies sources into content/, renders HTML
 git add -A && git commit -m "Rebuild site"
 ```
 
-`python3 build.py --no-sync` renders from the committed `content/` without the app repo. Never edit the HTML or `content/` by hand; edit the sources in the app repo. Fill in `SUPPORT_EMAIL` in `build.py` before launch.
+`python3 build.py --no-sync` renders from the committed `content/` without the app repo. Never edit the HTML or `content/` by hand; edit the sources in the app repo. The home and snooze-fee page text is in `build.py`.
+
+**The site describes the version people can get.** A plain `python3 build.py` copies whatever is checked out in `../dimebell`, so check out the released version first. Use `--no-sync` for site-only edits. The build stops if the fee examples no longer match the fee authorization; update `LATE_MINUTES` and the page text together, on the day the new terms go live.
+
+**Launch day:** set `STORE_STATUS` in `build.py` to `"preorder"` or `"live"`, add `PROVIDER_TOKEN` (App Store Connect → App Analytics → Campaigns), and rebuild.
+
+**Images:** `node tools/make_images.mjs` remakes the link preview and the home page phone from the store screenshots.

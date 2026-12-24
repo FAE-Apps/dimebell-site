@@ -10,6 +10,9 @@ Sources (copied into content/ so the site builds without the app repo):
     ../dimebell/docs/design/copy.json   (name, tagline, platform limits, how it works)
     ../dimebell/docs/design/tokens.json (colors)
 
+Launch day: set STORE_STATUS below to "preorder" or "live" and rebuild. That turns the "Coming soon"
+badge into an App Store button and adds the Smart App Banner on every page.
+
 Requires: pip install markdown
 """
 import html
@@ -37,6 +40,27 @@ LEGAL = [
     ("charge-authorization", "charge-authorization.md"),
 ]
 SUPPORT_EMAIL = "mike@formeragencyexecs.com"
+BASE_URL = "https://fae-apps.github.io/dimebell-site/"
+
+# "soon" until the app has a public App Store page, then "preorder" or "live".
+STORE_STATUS = "soon"
+APP_ID = "6846474954"
+# App Store Connect > App Analytics > Campaigns. Without it, store taps from the site aren't attributed.
+PROVIDER_TOKEN = ""
+
+# Fee examples on the home, support and snooze-fee pages. check_fee_terms() stops the build if the synced
+# fee authorization no longer says the same thing.
+SNOOZE_MINUTES, LATE_MINUTES = 10, 15
+SNOOZE_CENTS, LATE_CENTS, DAY_CAP_CENTS = 10, 100, 200
+
+DESCRIPTIONS = {
+    "": "An iPhone alarm that takes $0.10 when you snooze. Get up at the first ring and it takes nothing. Capped at $2 a day.",
+    "support/": "Get help with Dimebell: contact us, dispute a fee, and see how alarms, fees and the Dime Jar work.",
+    "terms/": "The terms for using Dimebell, the alarm with small snooze fees.",
+    "privacy/": "What Dimebell keeps on your phone, and the little that leaves it.",
+    "charge-authorization/": "Every Dimebell fee, limit and rule you agree to before fees can start.",
+    "snooze-fees/": "How an alarm that charges you to snooze works: what each snooze costs, the daily cap, and who keeps the money.",
+}
 
 
 # Only these files may sit in content/: this repo is public. docs/legal/README.md (internal attorney
@@ -70,6 +94,45 @@ def fix_links(text):
     return text
 
 
+def money(cents):
+    return f"${cents // 100}" if cents % 100 == 0 else f"${cents / 100:.2f}"
+
+
+def fee_after(snoozes):
+    """Fees for one alarm stopped at the ring that follows this many snoozes, with no Grace used."""
+    late = LATE_CENTS if snoozes * SNOOZE_MINUTES > LATE_MINUTES else 0
+    return min(snoozes * SNOOZE_CENTS + late, DAY_CAP_CENTS)
+
+
+def check_fee_terms():
+    text = (CONTENT / "charge-authorization.md").read_text().replace("**", "")
+    for want in (
+        f"Snooze: ${SNOOZE_CENTS / 100:.2f} each time you tap Snooze ({SNOOZE_MINUTES} minutes)",
+        f"Late: ${LATE_CENTS / 100:.2f} if an alarm is not stopped within {LATE_MINUTES} minutes",
+        f"${DAY_CAP_CENTS / 100:.2f} a day",
+    ):
+        if want not in text:
+            raise SystemExit(f"fee examples in build.py don't match charge-authorization.md: {want!r} not found")
+
+
+def fee_table():
+    rows = [("Up at the first ring", 0), ("Snooze once", 1), ("Snooze twice", 2), ("Snooze three times", 3)]
+    body = "".join(f"<tr><td>{label}</td><td>{money(fee_after(n))}</td></tr>" for label, n in rows)
+    return f"""<table class="fees"><thead><tr><th>Your morning</th><th>Fee</th></tr></thead><tbody>{body}
+<tr><td>The most in one day</td><td>{money(DAY_CAP_CENTS)}</td></tr></tbody></table>
+<p class="muted">Each snooze is {SNOOZE_MINUTES} minutes and costs {money(SNOOZE_CENTS)}. If the alarm still isn't stopped {LATE_MINUTES} minutes after it first rang, there is a {money(LATE_CENTS)} late fee, once per alarm. A second snooze runs past that mark, which is why the price jumps.</p>"""
+
+
+def store_cta():
+    if STORE_STATUS == "soon":
+        return '<span class="badge">Coming soon to the App Store</span>'
+    label = {"preorder": "Pre-order on the App Store", "live": "Get it on the App Store"}[STORE_STATUS]
+    url = f"https://apps.apple.com/us/app/id{APP_ID}"
+    if PROVIDER_TOKEN:
+        url += f"?pt={PROVIDER_TOKEN}&amp;ct=site-hero&amp;mt=8"
+    return f'<a class="badge" href="{url}">{label}</a>'
+
+
 def css(tokens):
     lt, dk = tokens["color"]["light"], tokens["color"]["dark"]
     keys = ["bg", "surface", "surfaceAlt", "text", "textMuted", "primary", "onPrimary", "accent", "accentFill", "border", "focus"]
@@ -96,7 +159,12 @@ h3{{font-size:17px;line-height:22px}}
 .lead{{font-size:22px;line-height:30px;color:var(--textMuted)}}
 .hero{{text-align:center;padding:48px 0}}
 .hero img{{width:128px;height:128px;border-radius:28px}}
-.badge{{display:inline-block;margin-top:24px;padding:12px 24px;border-radius:999px;background:var(--primary);color:var(--onPrimary);font-weight:600}}
+.hero .phone{{width:260px;max-width:70%;height:auto;border-radius:0;margin-top:40px}}
+@media (min-width:720px){{.hero.split{{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center;text-align:left}}.hero .phone{{width:280px;max-width:100%;margin-top:0}}}}
+a.badge:hover{{text-decoration:underline}}
+.fees td:last-child,.fees th:last-child{{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}}
+table.fees{{display:table}}
+.badge{{display:inline-block;text-decoration:none;margin-top:24px;padding:12px 24px;border-radius:999px;background:var(--primary);color:var(--onPrimary);font-weight:600}}
 .card{{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 24px;margin:16px 0}}
 .card>:first-child{{margin-top:8px}}
 .muted{{color:var(--textMuted);font-size:15px}}
@@ -110,24 +178,39 @@ footer a{{color:var(--textMuted);margin-right:16px}}
 """
 
 
-def page(title, body, depth, copy):
-    up = "../" * depth
+def page(title, body, path, copy):
+    """path is the page's address under BASE_URL: "" for home, "support/" and so on."""
+    up = "../" * path.count("/")
     name = copy["brand"]["appName"]
-    full_title = name if title == name else f"{title} · {name}"
+    full_title = f"{name}: snooze costs a dime" if title == name else f"{title} · {name}"
+    share_title = "Snooze costs a dime" if title == name else full_title
+    desc, url = DESCRIPTIONS[path], BASE_URL + path
+    banner = "" if STORE_STATUS == "soon" else f'\n<meta name="apple-itunes-app" content="app-id={APP_ID}">'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(full_title)}</title>
-<meta name="description" content="{html.escape(copy['brand']['tagline'])}">
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{html.escape(name)}">
+<meta property="og:title" content="{html.escape(share_title)}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE_URL}assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Snooze costs a dime. Dimebell, an alarm clock for iPhone.">
+<meta name="twitter:card" content="summary_large_image">{banner}
 <link rel="icon" href="{up}assets/favicon.png">
 <link rel="stylesheet" href="{up}assets/site.css">
 </head>
 <body>
 <header>
 <a class="brand" href="{up or './'}"><img src="{up}assets/icon.png" alt="">{html.escape(name)}</a>
-<nav><a href="{up}support/">Support</a><a href="{up}terms/">Terms</a><a href="{up}privacy/">Privacy</a></nav>
+<nav><a href="{up}snooze-fees/">Snooze fees</a><a href="{up}support/">Support</a><a href="{up}terms/">Terms</a><a href="{up}privacy/">Privacy</a></nav>
 </header>
 <main>
 {body}
@@ -167,14 +250,6 @@ def how_it_works(description):
     return "\n".join(out)
 
 
-def without_shared_lead(promo, tagline):
-    """DJ-39: drop the promo's leading sentences that the hero tagline already says."""
-    sentences = re.split(r"(?<=[.!?])\s+", promo.strip())
-    while sentences and sentences[0] in tagline:
-        sentences.pop(0)
-    return " ".join(sentences)
-
-
 # JQ-23 / JQ-24 / JQ-25 release check: the public pages are what App Review and iPhone users read.
 # No draft banner, no other mobile platform, no card-era or internal engineering wording.
 BANNED = re.compile(
@@ -199,17 +274,30 @@ def build():
 
     write("assets/site.css", css(tokens).lstrip())
 
-    promo = without_shared_lead(copy["appStore"]["promoText"], tagline)
-    landing = f"""<section class="hero">
-<img src="assets/icon.png" alt="{html.escape(name)} app icon">
-<h1>{html.escape(name)}</h1>
-<p class="lead">{html.escape(tagline)}</p>
-<p>{html.escape(promo)}</p>
-<span class="badge">Coming soon to the App Store</span>
+    landing = f"""<section class="hero split">
+<div>
+<h1>Snooze costs a dime.</h1>
+<p class="lead">{html.escape(name)} is an iPhone alarm that takes {money(SNOOZE_CENTS)} when you snooze. Get up at the first ring and it takes nothing.</p>
+{store_cta()}
+</div>
+<img class="phone" src="assets/ring.png" width="560" height="1181" alt="The {html.escape(name)} alarm ringing at 7:00 AM. The snooze button reads Snooze, $0.10, above a large Stop button.">
 </section>
-<p class="muted" style="text-align:center"><a href="support/">Support</a> · <a href="terms/">Terms</a> · <a href="privacy/">Privacy</a> · <a href="charge-authorization/">Fee Authorization</a></p>
+<h2>What a morning costs</h2>
+{fee_table()}
+<h2>Before you start</h2>
+<div class="card">
+<ul>
+<li>You need a Dime Jar pack before your first alarm. Packs are In-App Purchases from $4.99, and fees come out of the jar.</li>
+<li>Fees stop at $2 a day, $10 a week and $30 a month. An empty jar means no fees, never a debt.</li>
+<li>No ring, no charge. If the app can't confirm your alarm rang, there is no fee.</li>
+<li>Dispute any fee in the app within 30 days and it goes back in your jar.</li>
+<li>On-time mornings earn Grace, which can cover a snooze. Grace is not money.</li>
+</ul>
+</div>
+<h2>Who keeps the dimes?</h2>
+<p>We do, after Apple takes its share of each pack. We'd rather you kept them. <a href="snooze-fees/">More about snooze fees</a></p>
 """
-    write("index.html", page(name, landing, 0, copy))
+    write("index.html", page(name, landing, "", copy))
 
     for slug, file in LEGAL:
         text = (CONTENT / file).read_text()
@@ -217,7 +305,7 @@ def build():
         if "[" in re.sub(r"\[[^\]]*\]\([^)]*\)", "", text):
             raise SystemExit(f"{file} still has a [PLACEHOLDER]; fill it before publishing")
         body = md(fix_links(text))
-        write(f"{slug}/index.html", page(title, body, 1, copy))
+        write(f"{slug}/index.html", page(title, body, f"{slug}/", copy))
 
     pl = copy["platformLimits"]
     support = f"""<h1>Support</h1>
@@ -227,6 +315,8 @@ def build():
 <p>Email <strong>{html.escape(SUPPORT_EMAIL)}</strong>. For a fee, include the alarm date. You can also dispute any fee in the app within 30 days (Dime Jar &rarr; the fee &rarr; Dispute).</p>
 <p>There is no account. To remove your data, open Settings &rarr; Erase all data. Anything left in your Dime Jar is given up; the app shows the amount before you confirm. Purchase refunds go through Apple at reportaproblem.apple.com.</p>
 </div>
+<h2>What a morning costs</h2>
+{fee_table()}
 <h2>How Dimebell works</h2>
 {how_it_works(copy["appStore"]["description"])}
 <h2>{html.escape(pl["title"])}</h2>
@@ -237,7 +327,32 @@ def build():
 <li>{html.escape(pl["stop"])}</li>
 </ul>
 """
-    write("support/index.html", page("Support", support, 1, copy))
+    write("support/index.html", page("Support", support, "support/", copy))
+
+    answers = f"""<h1>An alarm that charges you to snooze</h1>
+<p class="lead">{html.escape(name)} takes {money(SNOOZE_CENTS)} from a prepaid jar each time you tap Snooze. Here is how that works, and the questions people ask first.</p>
+<h2>What does a snooze cost?</h2>
+{fee_table()}
+<h2>Can it run up a big bill?</h2>
+<p>No. All fees together stop at $2 a day, $10 a week and $30 a month, and you can set lower limits. Fees come only out of the Dime Jar you filled. When it's empty, alarms you already set still ring with no fees. We never have your card, and you never owe a debt.</p>
+<h2>Who keeps the money?</h2>
+<p>We do. You buy a pack through Apple, Apple takes its share, and the rest goes to FAE Apps, which makes {html.escape(name)}. It doesn't go to charity, and what's in the jar can't be cashed out. Get up on time and the jar stays as it is.</p>
+<h2>So you profit when I fail?</h2>
+<p>When you snooze, yes, up to the cap. That's why the limits are low, why every fee sends a notice, and why every dispute you make in the app within 30 days is approved. You can pause fees or revoke your agreement in Settings any time.</p>
+<h2>What if the alarm doesn't ring?</h2>
+<p>No ring, no charge. If your phone was off, or the app has no record that the alarm rang, it takes no fee.</p>
+<h2>What about sick days?</h2>
+<p>You get 4 sick days every 30 days. Use one up to 12 hours after the alarm and that alarm's fees go back in your jar. For a vacation, pause for as long as you need.</p>
+<h2>What do I need?</h2>
+<p>An iPhone with iOS 26 or later. You must be 18 or older and in the US. A Dime Jar pack is needed before your first alarm: $4.99 adds $5, $9.99 adds $10 and $19.99 adds $20.</p>
+<p>{store_cta()}</p>
+<p class="muted">The full rules are in the <a href="../charge-authorization/">Fee Authorization</a> and <a href="../terms/">Terms</a>.</p>
+"""
+    write("snooze-fees/index.html", page("An alarm that charges you to snooze", answers, "snooze-fees/", copy))
+
+    # Submit this in Search Console. A robots.txt here would do nothing: crawlers read it only at the domain root.
+    urls = "".join(f"<url><loc>{BASE_URL}{path}</loc></url>\n" for path in DESCRIPTIONS)
+    write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
 
     for src, dst in [("icon.png", "assets/icon.png"), ("favicon.png", "assets/favicon.png")]:
         p = APP / "assets/images" / src
@@ -249,5 +364,6 @@ if __name__ == "__main__":
     if "--no-sync" not in sys.argv:
         sync()
     check_public_content()
+    check_fee_terms()
     build()
     check_public_pages()
