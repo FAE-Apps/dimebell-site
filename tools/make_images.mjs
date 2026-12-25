@@ -1,5 +1,7 @@
 // Makes assets/share.png (link previews) and assets/ring.png (home page phone).
-// Usage: node tools/make_images.mjs   (needs playwright, and the app repo at ../dimebell)
+// Usage: node tools/make_images.mjs [screenshot.png]   (needs playwright)
+// The screenshot is the fees-on ringing screen, by default store frame 02 in the app repo at ../dimebell.
+// Use the frame from the version the site describes: it shows the late-fee time.
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
@@ -8,7 +10,7 @@ import path from 'node:path';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 const root = path.resolve(import.meta.dirname, '..');
-const shot = path.resolve(root, '../dimebell/store_metadata/screenshots/en-US/01.png');
+const shot = path.resolve(process.argv[2] ?? path.join(root, '../dimebell/store_metadata/screenshots/en-US/02.png'));
 const shotUrl = `data:image/png;base64,${readFileSync(shot, 'base64')}`;
 
 // Where the phone sits in the 1320x2868 store screenshot, and its corner radius.
@@ -19,9 +21,9 @@ const crop = (w) => {
     `background:url(${shotUrl}) ${-phone.x * k}px ${-phone.y * k}px/${1320 * k}px auto no-repeat`;
 };
 
-// A coin crosses the phone's right edge in the store screenshot; cover it with the mirrored left edge.
+// A coin crosses the phone's left edge in the store screenshot; cover it with the mirrored right edge.
 const phoneHtml = (w, pos = 'position:relative') => `<div id="p" style="${pos};${crop(w)}">
-  <div style="position:absolute;inset:0;${crop(w)};transform:scaleX(-1);clip-path:inset(8% 88% 40% 0)"></div></div>`;
+  <div style="position:absolute;inset:0;${crop(w)};transform:scaleX(-1);clip-path:inset(8% 0 40% 88%)"></div></div>`;
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
