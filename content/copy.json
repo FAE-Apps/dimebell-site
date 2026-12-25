@@ -19,19 +19,19 @@
       {
         "id": "accountability",
         "headline": "Accountability is the whole point.",
-        "body": "Dimebell attaches a small, fixed fee to snoozing, so tonight's promise holds tomorrow.",
+        "body": "Dimebell can attach a small, fixed fee to snoozing, so tonight's promise holds tomorrow.",
         "imageAlt": "A woman lying in bed in the morning, smiling at her phone."
       },
       {
         "id": "how",
-        "headline": "Snooze costs a dime.",
-        "body": "Each snooze: $0.10. Not up within 15 minutes of the first ring: $1. Fees come out of a Dime Jar you fill first through Apple (from $4.99). Stop at the first ring and nothing comes out.",
+        "headline": "A snooze can cost a dime.",
+        "body": "Your first alarm is free, with no fees. If you want a nudge with teeth, turn on snooze fees: $0.10 a snooze, $1 if you're not up within 30 minutes. Fees come out of a Dime Jar you fill through Apple.",
         "imageAlt": "A woman sitting at a sunny kitchen counter, smiling at her phone."
       },
       {
         "id": "grace",
-        "headline": "Getting up earns Grace.",
-        "body": "On-time mornings earn Grace. 10 Grace covers one snooze. It's not money, just a little slack.",
+        "headline": "Grace comes with Plus.",
+        "body": "With Dimebell Plus and snooze fees on, on-time mornings earn Grace. 10 Grace covers one snooze. It's not money, just a little slack.",
         "imageAlt": "A woman with a cup of coffee, smiling at her phone."
       },
       {
@@ -44,7 +44,7 @@
   },
   "ageGate": {
     "title": "Quick check",
-    "body": "Dimebell takes small fees from a jar you fill through Apple, so it's for adults in the US only.",
+    "body": "Dimebell can take small fees you choose to turn on, from a jar you fill through Apple, so it's for adults in the US only.",
     "birthdateLabel": "Your date of birth",
     "countryLine": "I live in the United States.",
     "continue": "Continue",
@@ -72,16 +72,16 @@
     "intro": "This is the whole deal. Please read it before you agree.",
     "authorizes": "You authorize {legalEntity} to take these fees from your Dime Jar, fees you choose to set for yourself:",
     "triggers": [
-      "$0.10 each time you snooze, even after the 15-minute mark. A snooze lasts 10 minutes.",
-      "$1 if you don't stop the alarm within 15 minutes of its first ring. Once per alarm."
+      "$0.10 each time you snooze, even after the 30-minute mark. A snooze lasts 10 minutes.",
+      "$1 if you don't stop the alarm within 30 minutes of its first ring. Once per alarm."
     ],
     "capsTitle": "Caps",
     "caps": "Never more than $2 a day, $10 a week or $30 a month, all fees added together.",
     "graceTitle": "Grace",
-    "grace": "Grace you earn by getting up can cover a snooze. It never covers the $1 late fee. Grace has no cash value and can't be bought, sold or refunded.",
+    "grace": "With Dimebell Plus, Grace you earn by getting up can cover a snooze. It never covers the $1 late fee. Grace has no cash value and can't be bought, sold or refunded.",
     "whenTitle": "Where fees come from",
     "when": "You fill your Dime Jar ahead of time with an in-app purchase through Apple. Each fee comes out of your jar the moment it happens. Nothing is ever charged to a card by Dimebell, and there are no bills or debt.",
-    "range": "If a fee is bigger than what's left in your jar, we take only what's left. Your jar never goes below $0. With an empty jar your alarms still ring, with fees off. You need at least $1 in your jar to set or change an alarm.",
+    "range": "If a fee is bigger than what's left in your jar, we take only what's left. Your jar never goes below $0. With an empty jar your alarms still ring, with fees off.",
     "notices": "You get an in-app notice for every fee. If we ever change a fee, trigger, cap or the jar rules, we'll tell you in the app first and ask you to agree again. Changes apply only to future alarms.",
     "noRingTitle": "No ring, no charge",
     "noRing": "If we can't confirm your alarm rang (phone off, app closed by your phone, a failed check or our mistake), that alarm has no fees.",
@@ -96,7 +96,7 @@
     "slideA11y": "Slide to agree to the fee authorization. Double-tap and hold, then drag right.",
     "agreed": "You're all set. Fees are on.",
     "notNow": "Not now",
-    "notNowNote": "You can look around, but alarms stay off until you agree.",
+    "notNowNote": "Your alarms still ring, with fees off, until you agree.",
     "viewTerms": "Terms of Use",
     "versionLine": "Authorization version {version}",
     "reconsentTitle": "Our fee terms changed",
@@ -117,8 +117,8 @@
       "jar": {
         "title": "Dime Jar",
         "ok": "{amount} in your jar.",
-        "fix": "Your Dime Jar is empty, so fees are off. Add at least $1 to set or change alarms.",
-        "low": "{amount} in your jar. Add at least {min} to set or change alarms. Alarms you've set still ring, with fees on."
+        "fix": "Your Dime Jar is empty, so fees are off. Your alarms still ring.",
+        "low": "{amount} in your jar. When it runs out, fees turn off and your alarms still ring."
       },
       "notifications": {
         "title": "Notifications",
@@ -170,7 +170,7 @@
         "waiting": "Ringing in {seconds} seconds. Tap Stop when you hear it.",
         "passed": "Heard it. Test passed.",
         "failed": "We didn't record your Stop. Check the items above and try again.",
-        "due": "Time for a quick test ring. We ask after phone or app updates, and once a week."
+        "due": "Time for a quick test ring. We ask after phone or app updates, and every 8 days."
       },
       "scheduled": {
         "title": "Alarm scheduled",
@@ -226,8 +226,8 @@
     "labelPlaceholder": "Work, gym, anything",
     "snooze": "Snooze",
     "snoozeValue": "10 minutes · $0.10 each",
-    "lateValue": "Not up in 15 minutes: $1",
-    "oneSnoozeNote": "You get one snooze before the 15-minute mark.",
+    "lateValue": "Not up in 30 minutes: $1",
+    "oneSnoozeNote": "Two snoozes fit before the 30-minute mark.",
     "sound": "Sound",
     "bedtime": "Bedtime reminder",
     "bedtimeValue": "{time}",
@@ -255,51 +255,53 @@
     "snoozeChargesOff": "Snooze · no fee tonight",
     "graceWeekLimit": "Grace covers up to 2 snoozes a week. This one is $0.10.",
     "lateClock": "Late fee at {time}",
-    "oneSnoozeNote": "One snooze fits before the 15-minute mark.",
-    "lateHit": "15 minutes passed. Late fee: $1. Snoozes still cost $0.10.",
+    "oneSnoozeNote": "Two snoozes fit before the 30-minute mark.",
+    "lateHit": "30 minutes passed. Late fee: $1. Snoozes still cost $0.10.",
     "stopA11y": "Stop alarm. No fee.",
     "snoozePaidA11y": "Snooze for 10 minutes. Takes 10 cents from your Dime Jar.",
     "snoozeGraceA11y": "Snooze for 10 minutes. Uses 10 Grace, no fee.",
     "systemAlarmStop": "Stop",
     "systemAlarmSnooze": "Snooze $0.10",
     "systemAlarmSnoozeGrace": "Snooze (Grace)",
+    "systemAlarmSnoozePlain": "Snooze",
     "snoozedCountdown": "Ringing again at {time}",
     "snoozedPosted": "−$0.10 from your jar",
     "snoozedCovered": "Covered by Grace. Nothing from your jar."
   },
   "morning": {
     "onTime": {
-      "title": "Up on time.",
+      "title": "Up on time",
       "body": "First ring, no snooze. That's the deal, kept.",
       "grace": "+2 Grace",
       "charge": "$0 today"
     },
     "upEarly": {
-      "title": "Up before the bell.",
+      "title": "Up before the bell",
       "body": "You beat your alarm. Nice and easy.",
       "grace": "+3 Grace",
       "charge": "$0 today",
       "shortSleepNoBonus": "Up early, but that left under 7 hours planned in bed, so no Grace this time. Rest counts too."
     },
     "snoozed": {
-      "title": "Snoozed ×{count}",
-      "body": "Up before the 15-minute mark. That's a win with a small fee.",
+      "title": "Snoozed ×{count}",
+      "body": "Up before the 30-minute mark. That's a win with a small fee.",
       "charge": "−{amount} from your jar",
       "chargeCovered": "{covered} covered by Grace. −{amount} from your jar.",
       "chargeAllCovered": "Covered by Grace. $0 from your jar.",
-      "bodyCovered": "Up before the 15-minute mark. That is a win, and Grace covered it."
+      "bodyCovered": "Up before the 30-minute mark. That is a win, and Grace covered it."
     },
     "late": {
-      "title": "Late today.",
+      "title": "A late start",
       "body": "Tomorrow's a new one.",
       "charge": "−{amount} from your jar ({late} late fee{snoozePart})",
       "snoozePart": " + {snoozeAmount} snooze",
       "graceNote": "Grace can't cover the late fee. Feeling unwell? Use a sick day.",
       "snoozePartPlural": " + {snoozeAmount} snoozes",
-      "chargeNone": "$0 from your jar. It was empty, so there was no fee."
+      "chargeNone": "$0 from your jar. It was empty, so there was no fee.",
+      "sickNote": "Feeling unwell? Use a sick day."
     },
     "excused": {
-      "title": "Excused.",
+      "title": "Excused",
       "bodySick": "Sick day. No fees, no Grace. Feel better.",
       "bodyPause": "Paused. No fees, no Grace.",
       "bodyTimeZone": "Your clock or time zone changed, so this one doesn't count.",
@@ -307,13 +309,13 @@
       "charge": "$0 today"
     },
     "notVerified": {
-      "title": "Not verified.",
+      "title": "Not verified",
       "body": "We couldn't confirm your alarm rang, so it doesn't count. No ring, no charge.",
       "charge": "$0 today",
       "tip": "Run the readiness check so tomorrow counts."
     },
     "chargesOff": {
-      "title": "Fees were off.",
+      "title": "Fees were off",
       "body": "{reason}. Your alarm rang, but this morning has no fees and no Grace.",
       "charge": "$0 today"
     },
@@ -322,7 +324,15 @@
     "monthCapReached": "This month's $30 cap is reached. No more fees until the 1st.",
     "sickDayCta": "Use a sick day",
     "disputeCta": "Dispute",
-    "done": "Done"
+    "done": "Done",
+    "feesOff": {
+      "note": "Snooze fees were off.",
+      "noteJarEmpty": "Your Dime Jar was empty, so snooze fees were off.",
+      "snoozedBody": "Up before the 30-minute mark."
+    },
+    "stopTimeUnknown": {
+      "body": "Your alarm rang, but your phone didn't tell us when you stopped it, so this morning doesn't count."
+    }
   },
   "jarHistory": {
     "title": "Dime Jar",
@@ -362,7 +372,7 @@
   },
   "grace": {
     "title": "Grace",
-    "lead": "Grace is a little slack you earn by getting up. It's not money.",
+    "lead": "Grace is a little slack you earn by getting up. It comes with Dimebell Plus and works while snooze fees are on. It's not money.",
     "haveLine": "You have {grace} Grace",
     "coversLine": "Covers {count} snooze",
     "coversLinePlural": "Covers {count} snoozes",
@@ -448,7 +458,7 @@
     "sectionBreaks": "Breaks",
     "sectionHelp": "Help",
     "sectionData": "Your data",
-    "onThisPhone": "Everything stays on this phone",
+    "onThisPhone": "Your alarms and Dime Jar stay on this phone",
     "onThisPhoneHint": "No account and no sign-in. Your Dime Jar, alarms and Grace are lost if you delete the app or move to a new phone without a backup.",
     "readiness": "Readiness check",
     "testRing": "Test ring",
@@ -581,7 +591,7 @@
   "empty": {
     "alarms": {
       "title": "No alarms yet",
-      "body": "Set one for tomorrow. Stop at the first ring and nothing comes out of your jar.",
+      "body": "Set one for tomorrow. One alarm is free.",
       "cta": "Add alarm"
     },
     "fees": {
@@ -604,17 +614,17 @@
   "appStore": {
     "name": "Dimebell: Wake Up Alarm Clock",
     "subtitle": "Anti-Snooze Accountability",
-    "promoText": "Snooze costs a dime. A Dime Jar pack (In-App Purchase) is needed before your first alarm. Fees are capped at $2 a day, $10 a week and $30 a month. No sign-up.",
-    "promoTextNewYear": "New year, same alarm you keep snoozing? Make 2027 the year you get up. Snooze costs a dime, and fees are capped at $2 a day. Fill a Dime Jar to start.",
-    "keywords": "heavy,sleeper,morning,routine,habit,fee,pay,money,commit,oversleep,early,riser,dime,goal,discipline",
-    "description": "Snooze costs a dime. Setting an alarm needs a Dime Jar pack first (In-App Purchase, adds $5 or more).\n\nDimebell is an anti-snooze alarm clock with small, fixed fees. Every snooze costs $0.10. If you haven't stopped the alarm 15 minutes after it first rings, that's $1, once per alarm. Stop it at the first ring and no fee comes out of your jar.\n\nIt's built for heavy sleepers, chronic snoozers and anyone trying to keep an early morning routine. Fees come out of your Dime Jar: prepaid fees in the app that you buy as packs through Apple In-App Purchase. No account, no card, no bill, no debt. You agree to the fees once, before your first alarm, so the promise you make at night holds in the morning.\n\nFAIR BY DESIGN\n• Fees are capped at $2 a day, $10 a week and $30 a month, all fees together.\n• No ring, no charge. If we can't confirm your alarm rang, that alarm has no fees.\n• Fees come out of your Dime Jar the moment they happen, with a notice for every one. If the jar runs low, a fee takes only what's left. You never owe a cent.\n• Dispute any fee in the app within 30 days, and the fee goes back in your jar.\n• 4 sick days every 30 days, usable up to 12 hours after the alarm. Its fees go back in your jar.\n• Pause for vacation or a rough patch, as long as you need.\n• Stopping is free. Pause, turn off your alarms or revoke the fee authorization in Settings, any time.\n\nGRACE: SLACK YOU EARN\nOn-time mornings earn Grace. Up at the first ring: +2. Up early, in the 30 minutes before your alarm: +3. Kept your wind-down (honor system, opt in): +1. 10 Grace covers one snooze, up to 2 a week. Grace never covers the $1 late fee. Up early counts when the alarm was set at least 8 hours ahead and not changed. Grace expires after 30 days, and you can hold up to 30. Grace is not money. It has no cash value and can't be bought, sold, transferred or refunded.\n\nA REAL ALARM\n• Built on Apple's AlarmKit: your alarm rings even when Dimebell is closed, on Silent and through Focus.\n• It shows on your Lock Screen, in the Dynamic Island, in StandBy and on a paired Apple Watch.\n• Dimebell checks your settings when you set an alarm and each time you open it. At bedtime it sends a reminder: tap it and the readiness check runs again. If no check ran in the 36 hours before an alarm, or something can't be confirmed, your alarm still rings, but that night has no fees and no Grace.\n• iPhone doesn't let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the built-in test ring.\n• If your phone is off or out of battery, the alarm can't ring, and no fee is taken.\n\nTHE DIME JAR\nPacks of prepaid fees add $5 or more, and you need at least $1 in the jar to set an alarm. Apple handles payment and purchase refunds. The jar has no cash value: it can't be withdrawn, transferred or cashed out, and nothing is ever paid out. There are no accounts: your jar is stored on this iPhone. Deleting the app, changing phones without a backup, or using Erase all data in Settings gives up what's left. If your jar is empty, alarms you already set still ring, with no fees.\n\nSLEEP COMES FIRST\nMost adults need 7 or more hours of sleep. Dimebell never gives its early-riser bonus for cutting sleep below 7 hours, and it gently tells you when an alarm leaves less than that. Dimebell is not a sleep or health product and makes no medical claims.\n\nHOW IT WORKS\n1. Buy a Dime Jar pack and read the fee authorization. Nothing is pre-checked, and fees start only after you agree.\n2. Set your alarm and pass the readiness check.\n3. Up at the first ring? No fee, and you earn Grace.\n4. Snoozed or late? The fee comes out of your jar with a notice, always within the caps.\n\nGOOD TO KNOW\n• Requires iOS 26 or later.\n• For adults 18 and older in the US.\n• Dimebell never sees your card. Apple handles every purchase.\n\nTerms of Use: https://fae-apps.github.io/dimebell-site/terms/\nPrivacy Policy: https://fae-apps.github.io/dimebell-site/privacy/\n\nSet the alarm. Get up. Keep your dime.",
+    "promoText": "Get up at the first ring. 10 more minutes in bed: $0.10. Worth it? One alarm is free. Snooze fees are optional and capped at $2 a day.",
+    "promoTextNewYear": "New year, same snooze habit? Make 2027 the year you get up at the first ring. One alarm is free, and optional snooze fees are a dime, capped at $2 a day.",
+    "keywords": "heavy,sleeper,morning,routine,habit,oversleep,early,riser,dime,fee,discipline,commit,bed,motivation",
+    "description": "The alarm you can't ignore. 10 more minutes in bed: $0.10. Worth it?\n\nDimebell is an anti-snooze alarm clock that helps you get up at the first ring. One alarm is free: no purchase, no sign-up, no card.\n\nWant more push? Turn on snooze fees. Every snooze costs $0.10. If you haven't stopped the alarm 30 minutes after its first ring, that's $1, once per alarm. Stop it at the first ring and nothing is taken.\n\nBuilt for heavy sleepers and early risers.\n\nONE FREE ALARM\nSet, edit and hear one alarm without buying or signing anything. It rings with fees off, and you get the test ring and your last 7 mornings.\n\nSNOOZE FEES: OPTIONAL AND CAPPED\n• Fees stay off until you sign the fee authorization (Nothing is pre-checked) and fill your Dime Jar: prepaid fees in the app, bought as packs through Apple In-App Purchase. Packs add $5 or more.\n• Fees are capped at $2 a day, $10 a week and $30 a month, all fees together.\n• No ring, no charge. If we can't confirm your alarm rang, that alarm has no fees.\n• Each fee comes out of your jar the moment it happens, with a notice. If the jar runs low, a fee takes only what's left. You never owe a cent. An empty jar means alarms ring with fees off.\n• Dispute any fee in the app within 30 days, and it goes back in your jar.\n• 4 sick days every 30 days, usable up to 12 hours after the alarm. Their fees go back in your jar.\n• Pause as long as you need. To stop fees, revoke the authorization in Settings any time, for free.\n\nDIMEBELL PLUS\n• Unlimited alarms and your full morning history.\n• Grace, while snooze fees are on: on-time mornings earn cover for a snooze. Up at the first ring: +2. Up early, in the 30 minutes before your alarm: +3 (set at least 8 hours ahead and not changed). Kept your wind-down (opt in): +1. 10 Grace covers one snooze, up to 2 a week, never the $1 late fee. Grace expires after 30 days; you can hold up to 30. Grace is not money: it has no cash value and can't be bought, sold, transferred or refunded.\n• Plus and the Dime Jar are separate: the jar never pays for Plus.\n\nA REAL ALARM\n• Built on Apple's AlarmKit: your alarm rings even when Dimebell is closed, on Silent and through Focus, and shows on your Lock Screen, in the Dynamic Island and on Apple Watch.\n• Dimebell checks your settings when you set an alarm and each time you open it; a bedtime reminder brings you back. A check counts for 8 days. If something can't be confirmed, your alarm still rings, but that night has no fees and no Grace.\n• A good-morning notice greets you when you stop from the Lock Screen. With Plus and fees on, \"Still up?\" after Stop confirms that morning's Grace.\n• iPhone doesn't let apps read or change alarm volume. Keep Ringtone and Alerts turned up and run the test ring.\n• If your phone is off or out of battery, the alarm can't ring, and no fee is taken.\n\nSLEEP COMES FIRST\nMost adults need 7 or more hours of sleep. Dimebell never gives its early-riser bonus for cutting sleep below 7 hours, and tells you when an alarm leaves less than that. Dimebell is not a sleep or health product and makes no medical claims.\n\nTHE FINE PRINT\n• Dime Jar: no cash value. It can't be withdrawn, transferred or cashed out, and nothing is ever paid out. Apple handles payment and purchase refunds. The jar is stored on this iPhone: deleting the app or using Erase all data gives up what's left.\n• Dimebell Plus is an auto-renewable subscription: yearly, $29.99 a year with a 7-day free trial for new subscribers, or monthly, $5.99 a month (US prices). Payment is charged to your Apple Account at confirmation, or when the trial ends. It renews automatically at the same price and period unless cancelled at least 24 hours before the trial or period ends. Manage or cancel in your Apple Account settings.\n• Requires iOS 26 or later. For adults 18 and older in the US.\n\nTerms of Use: https://fae-apps.github.io/dimebell-site/terms/\nPrivacy Policy: https://fae-apps.github.io/dimebell-site/privacy/\n\nSet the alarm. Get up. Keep your dime.",
     "esMX": {
       "name": "Dimebell: Alarma Despertador",
-      "subtitle": "Posponer cuesta 10 centavos",
-      "promoText": "Posponer cuesta 10 centavos de dólar. Antes de tu primera alarma necesitas un paquete de Dime Jar. Los cargos tienen un tope de 2 USD al día. Sin registro.",
-      "promoTextNewYear": "¿Año nuevo, misma alarma que sigues posponiendo? Haz de 2027 el año en que te levantas. Posponer cuesta 10 centavos y los cargos tienen tope de 2 USD al día.",
-      "keywords": "despertar,madrugar,temprano,rutina,hábito,multa,sueño,pesado,dormilón,reto,mañana,disciplina",
-      "description": "Posponer cuesta 10 centavos. Para poner alarmas necesitas un paquete de Dime Jar (compra en la app; agrega $5 USD o más).\n\nDimebell es una alarma despertador anti-posponer con cargos pequeños y fijos. Cada vez que pospones, son $0.10. Si a los 15 minutos del primer timbre no la has apagado, son $1, una sola vez por alarma. Apágala al primer timbre y no hay cargo.\n\nTodos los montos son en dólares estadounidenses (USD). Por ahora, la app está en inglés.\n\nPara quien tiene el sueño pesado, pospone sin parar o quiere madrugar. Los cargos salen de tu Dime Jar, cargos prepagados que compras dentro de la app de Apple. Sin cuenta ni deudas. Aceptas los cargos una vez y lo que te prometes en la noche se cumple en la mañana.\n\nJUSTA DESDE EL DISEÑO\n• Los cargos suman como máximo $2 al día, $10 a la semana y $30 al mes.\n• Si no suena, no se cobra. Si no podemos confirmar que sonó, esa alarma no genera cargos.\n• Cada cargo sale de tu Dime Jar al momento, con un aviso. Si queda poco, toma solo lo que quede. Nunca debes nada.\n• Disputa cualquier cargo en la app en 30 días y regresa a tu Dime Jar.\n• 4 días de enfermedad cada 30 días, para usar hasta 12 horas después de la alarma. Sus cargos regresan a tu Dime Jar.\n• Pausa por vacaciones el tiempo que necesites.\n• Dejar de usarla es gratis: pausa, apaga tus alarmas o revoca la autorización en Ajustes.\n\nGRACE: MARGEN QUE TE GANAS\nLas mañanas a tiempo te dan Grace. Al primer timbre: +2. Temprano, en los 30 minutos antes de tu alarma: +3. Rutina para desconectarte cumplida (opcional, según tu palabra): +1. 10 de Grace te cubren una vez que pospones, hasta 2 por semana. Grace nunca cubre el cargo de $1 por llegar tarde. Levantarte temprano cuenta si pusiste la alarma al menos 8 horas antes y no la cambiaste. Grace vence a los 30 días y puedes juntar hasta 30. Grace no es dinero. No tiene valor en efectivo y no se puede comprar, vender, transferir ni reembolsar.\n\nUNA ALARMA DE VERDAD\n• Con AlarmKit de Apple, tu alarma suena con Dimebell cerrada, en silencio o con un modo de concentración.\n• Aparece en la pantalla bloqueada, la Dynamic Island, StandBy y tu Apple Watch enlazado.\n• Dimebell revisa tu configuración al poner una alarma y cada vez que la abres. A la hora de dormir, toca su recordatorio para revisar de nuevo. Si no hubo revisión en las 36 horas previas o algo no se confirma, la alarma suena igual, pero esa noche no hay cargos ni Grace.\n• El iPhone no deja que las apps lean ni cambien el volumen de la alarma: sube Tono y alertas y haz la prueba de timbre.\n• Con el teléfono apagado o sin batería, la alarma no suena y no hay cargo.\n\nTU DIME JAR\nCada paquete de cargos prepagados suma $5 USD o más; necesitas al menos $1 para poner una alarma. Apple cobra y hace los reembolsos. No tiene valor en efectivo: no se retira, transfiere ni cambia por dinero, y nunca pagamos nada. No hay cuentas: tu Dime Jar se guarda en este iPhone. Si borras la app, cambias de teléfono sin respaldo o usas Erase all data en Ajustes, pierdes lo que quede. Si se vacía, tus alarmas ya puestas suenan igual, sin cargos.\n\nPRIMERO, DORMIR BIEN\nLa mayoría de los adultos necesita 7 horas o más de sueño. Dimebell nunca da su bono por madrugar si te deja con menos de 7 horas, y te avisa si una alarma te deja menos. No es un producto de salud ni hace afirmaciones médicas.\n\nCÓMO FUNCIONA\n1. Compra un paquete de Dime Jar y lee la autorización de cargos. Nada viene marcado de antemano y los cargos empiezan solo cuando aceptas.\n2. Pon tu alarma y pasa la revisión.\n3. ¿Te levantaste al primer timbre? Sin cargo, y ganas Grace.\n4. ¿Pospusiste o llegaste tarde? El cargo sale de tu Dime Jar con un aviso, siempre dentro de los topes.\n\nBUENO SABER\n• Requiere iOS 26 o posterior.\n• Para adultos de 18 años o más en Estados Unidos.\n\nTérminos de uso (en inglés): https://fae-apps.github.io/dimebell-site/terms/\nAviso de privacidad (en inglés): https://fae-apps.github.io/dimebell-site/privacy/\n\nPon la alarma. Levántate. Quédate con tus 10 centavos."
+      "subtitle": "Levántate al primer timbre",
+      "promoText": "Levántate al primer timbre. 10 minutos más en la cama: $0.10 USD. ¿Vale la pena? Una alarma es gratis. Los cargos son opcionales y tienen tope de $2 USD al día.",
+      "promoTextNewYear": "¿Año nuevo, misma alarma que sigues posponiendo? Haz de 2027 el año en que te levantas al primer timbre. Una alarma es gratis y los cargos son opcionales.",
+      "keywords": "posponer,centavos,despertar,madrugar,rutina,hábito,sueño,pesado,dormilón,mañana,disciplina,reto",
+      "description": "La alarma que no puedes ignorar. 10 minutos más en la cama: $0.10. ¿Vale la pena?\n\nDimebell es una alarma despertador anti-posponer que te ayuda a levantarte al primer timbre. Una alarma es gratis: sin compras, sin registro, sin tarjeta.\n\n¿Quieres más empuje? Activa los cargos por posponer. Cada vez que pospones, son $0.10. Si a los 30 minutos del primer timbre no la has apagado, son $1, una sola vez por alarma. Apágala al primer timbre y no se cobra nada.\n\nTodos los montos son en dólares estadounidenses (USD). Por ahora, la app está en inglés.\n\nPara quien tiene el sueño pesado o quiere madrugar.\n\nUNA ALARMA GRATIS\nPon, edita y escucha una alarma sin comprar ni firmar nada. Suena sin cargos, con la prueba de timbre y tus últimas 7 mañanas.\n\nCARGOS OPCIONALES Y CON TOPE\n• Los cargos están apagados hasta que firmas la autorización (nada viene marcado de antemano) y llenas tu Dime Jar: cargos prepagados en la app, comprados en paquetes con Apple. Cada paquete suma $5 USD o más.\n• Los cargos suman como máximo $2 al día, $10 a la semana y $30 al mes.\n• Si no suena, no se cobra.\n• Cada cargo sale de tu Dime Jar al momento, con un aviso. Si queda poco, toma solo lo que quede: nunca debes nada. Con el Dime Jar vacío, las alarmas suenan sin cargos.\n• Disputa cualquier cargo en la app en 30 días y regresa a tu Dime Jar.\n• 4 días de enfermedad cada 30 días, hasta 12 horas después de la alarma. Sus cargos regresan a tu Dime Jar.\n• Pausa cuando quieras. Para detener los cargos, revoca la autorización en Ajustes, gratis.\n\nDIMEBELL PLUS\n• Alarmas ilimitadas y todo tu historial de mañanas.\n• Grace, con cargos activados: las mañanas a tiempo te dan margen para posponer. Al primer timbre: +2. Temprano, en los 30 minutos antes de tu alarma: +3 (puesta al menos 8 horas antes y sin cambios). 10 de Grace cubren una vez que pospones, hasta 2 por semana, nunca el cargo de $1 por tarde. Grace vence a los 30 días; puedes juntar hasta 30. Grace no es dinero. No tiene valor en efectivo y no se puede comprar, vender, transferir ni reembolsar.\n• Plus va aparte: el Dime Jar nunca lo paga.\n\nUNA ALARMA DE VERDAD\n• Con AlarmKit de Apple, suena con Dimebell cerrada, en silencio o con un modo de concentración, y aparece en la pantalla bloqueada, la Dynamic Island y el Apple Watch.\n• Dimebell revisa tu configuración al poner una alarma y cada vez que la abres; a la hora de dormir te lo recuerda. Cada revisión vale 8 días. Si algo no se confirma, la alarma suena igual, pero esa noche no hay cargos ni Grace.\n• Al detenerla desde la pantalla bloqueada, te damos los buenos días. Con Plus y cargos, \"Still up?\" confirma la Grace de esa mañana.\n• El iPhone no deja que las apps lean ni cambien el volumen de la alarma: sube Tono y alertas y haz la prueba de timbre.\n• Con el teléfono apagado o sin batería, la alarma no suena y no hay cargo.\n\nPRIMERO, DORMIR BIEN\nLa mayoría de los adultos necesita 7 horas o más de sueño. Dimebell nunca da su bono por madrugar si te deja con menos de 7 horas, y te avisa si una alarma te deja menos. No es un producto de salud ni hace afirmaciones médicas.\n\nLETRA PEQUEÑA\n• Dime Jar: sin valor en efectivo; no se retira, transfiere ni cambia por dinero, y nunca pagamos nada. Apple cobra y hace los reembolsos. Se guarda en este iPhone: si borras la app o usas Erase all data, pierdes lo que quede.\n• Dimebell Plus es una suscripción de renovación automática: anual, $29.99 al año con 7 días de prueba gratis para nuevos suscriptores, o mensual, $5.99 al mes. Se cobra a tu Apple Account al confirmar, o al terminar la prueba. Se renueva por el mismo periodo y precio salvo que canceles al menos 24 horas antes de que termine la prueba o el periodo. Administra o cancela en los ajustes de tu Apple Account.\n• Requiere iOS 26 o posterior. Para adultos de 18 años o más en Estados Unidos.\n\nTérminos de uso (en inglés): https://fae-apps.github.io/dimebell-site/terms/\nAviso de privacidad (en inglés): https://fae-apps.github.io/dimebell-site/privacy/"
     }
   },
   "taglines": {
@@ -687,7 +697,14 @@
         "capMonth": "Monthly cap",
         "paymentTitle": "How fees are paid",
         "paymentBefore": "charged to your card in batches",
-        "paymentNow": "taken from your prepaid Dime Jar, filled through Apple. At least {min} in the jar to set alarms. No card is ever charged and there is never a debt."
+        "paymentNow": "taken from your prepaid Dime Jar, filled through Apple. No card is ever charged and there is never a debt.",
+        "lateWindow": "Late fee if not stopped within",
+        "optionalTitle": "Alarms and fees",
+        "optionalBefore": "this authorization had to be signed before you could set an alarm",
+        "optionalNow": "one alarm is free and rings with fees off. Snooze fees are optional: they're on only while this authorization is signed and your jar has money. Dimebell Plus adds more alarms.",
+        "graceTitle": "Grace",
+        "graceBefore": "on-time mornings earned Grace, which covered a snooze",
+        "graceNow": "Grace comes with Dimebell Plus and works only while snooze fees are on. Without Plus, Grace you have doesn't cover snoozes."
       },
       "slideTapHint": "Tap to agree with a button instead.",
       "cashTitle": "No cash value",
@@ -695,7 +712,8 @@
       "diffSameAmounts": "The amounts are the same. How fees are paid changed, so we need your OK again.",
       "readSigned": "Read the full authorization",
       "agreedOn": "Agreed {date} · version {version}",
-      "agreedBody": "Your fee authorization is in force. You can revoke it any time in Settings."
+      "agreedBody": "Your fee authorization is in force. You can revoke it any time in Settings.",
+      "diffMinutes": "{count} minutes"
     },
     "readiness": {
       "checking": "Checking",
@@ -704,7 +722,7 @@
       "authorizationFix": "Agree to the fee authorization so your alarm can count.",
       "continueChargesOff": "Continue with fees off",
       "unavailable": "This can't be checked here, so fees stay off. Real alarms need the Dimebell app on your phone.",
-      "demoNote": "These checks are simulated here so you can try everything. Run the test ring to turn fees on.",
+      "demoNote": "These checks are simulated here so you can try everything. Run the test ring to check your phone can ring.",
       "checkedAt": "Checked at {time}. Nothing changed.",
       "checkedChanged": "Checked at {time}.",
       "armedFor": "Armed for {time}",
@@ -758,7 +776,7 @@
         "noAuthorization": "Agree to the fee authorization to set or change alarms.",
         "authorizationOutdated": "The fee authorization changed. Agree to the new version to set or change alarms.",
         "ageMinor": "Your Apple Account says you're under 18. Dimebell is 18+, so you can't set alarms and no fees are taken. You can still turn an alarm off, or erase your data in Settings.",
-        "jarLow": "Add at least $1 to your Dime Jar to set or change alarms. You can still turn an alarm off."
+        "jarLow": "Your Dime Jar is empty, so this alarm rings with fees off."
       },
       "fix": {
         "terms": "Review the Terms",
@@ -766,7 +784,7 @@
         "settings": "Open Settings",
         "jar": "Open Dime Jar"
       },
-      "deleteLate": "It's past the 15-minute mark, so deleting it now counts as a late stop: {amount} comes out of your jar.",
+      "deleteLate": "It's past the 30-minute mark, so deleting it now counts as a late stop: {amount} comes out of your jar.",
       "deleteActive": "It's ringing or snoozed now. Deleting it stops it, with no late fee before {time}.",
       "notFound": "This alarm no longer exists. It may have been deleted on another device.",
       "offPreview": "This alarm is off, so it won't ring. Saving keeps it off. Turn it on from Home.",
@@ -777,9 +795,9 @@
       "snoozedTitle": "Snoozed",
       "stopNow": "Stop now",
       "noFeesTonight": "No fees tonight. Your alarm still rings.",
-      "lateHitPartial": "15 minutes passed. Late fee: {amount}, all that was left in your jar. No more fees this morning.",
-      "lateHitJarEmpty": "15 minutes passed. Your jar is empty, so there's no fee.",
-      "lateHitCap": "15 minutes passed. Your fee cap is reached, so there are no more fees."
+      "lateHitPartial": "30 minutes passed. Late fee: {amount}, all that was left in your jar. No more fees this morning.",
+      "lateHitJarEmpty": "30 minutes passed. Your jar is empty, so there's no fee.",
+      "lateHitCap": "30 minutes passed. Your fee cap is reached, so there are no more fees."
     },
     "morning": {
       "rang": "Rang {time}",
@@ -791,7 +809,8 @@
         "consent": "The fee authorization needed a new OK",
         "age": "Your Apple Account says you're under 18",
         "jar": "Your Dime Jar was empty"
-      }
+      },
+      "stopNoticed": "Stop noticed {time}"
     },
     "fees": {
       "detailTitle": "Fee",
@@ -843,12 +862,14 @@
       "authorizationNone": "Not agreed yet",
       "exportData": "Export my data",
       "exportDone": "Your data export is ready.",
+      "shareUsage": "Share anonymous usage data",
+      "shareUsageHint": "Helps us see which parts of Dimebell work. Never your alarms, fees, Grace or jar balance.",
       "windDownHint": "Tap \"Going to sleep\" and put the phone down. Keep it, earn +1 Grace. Dimebell can't see what other apps you use.",
       "pauseShort": "No fees, no Grace. Alarms keep ringing.",
       "revoke": "Revoke fee authorization",
       "revokeHint": "Fees stop right away. Alarms keep ringing.",
       "revokeConfirmTitle": "Revoke the fee authorization?",
-      "revokeConfirmBody": "Fees stop right away. Alarms you've set keep ringing, with no fees and no Grace. To set or change an alarm, agree again. Your Dime Jar stays as it is.",
+      "revokeConfirmBody": "Snooze fees stop right away. Your alarms keep ringing and you can still set and change them, with fees off. To turn fees on again, sign the authorization again. Your Dime Jar stays as it is.",
       "revokeConfirm": "Revoke",
       "revoked": "Fee authorization revoked. Fees are off.",
       "authorizationOutdated": "You agreed to version {version}. Agree to {current} to turn fees on."
@@ -936,11 +957,11 @@
     },
     "jar": {
       "title": "Dime Jar",
-      "why": "Your Dime Jar holds prepaid Dimebell fees. Fill it through Apple before your first alarm, and each snooze or late stop takes a little out. Stop at the first ring and nothing comes out.",
+      "why": "Your Dime Jar holds prepaid Dimebell fees. It's optional and used only if you turn snooze fees on: fill it through Apple and each snooze or late stop takes a little out.",
       "balanceLabel": "In your jar",
       "balanceA11y": "{amount} in your Dime Jar",
       "statusReady": "Ready",
-      "statusLow": "Below {min}: fill your jar to set alarms",
+      "statusLow": "Running low. Fees stay on until it's empty.",
       "statusEmpty": "Empty: alarms ring, fees off",
       "howTitle": "How it works",
       "how": "Each snooze takes {snooze} and a late stop takes {late}, straight from your jar. Never more than {day} a day, {week} a week or {month} a month.",
@@ -954,7 +975,7 @@
       "pending": "Your purchase is waiting for approval. We'll add it as soon as Apple confirms.",
       "failed": "That purchase didn't finish. If Apple charged you, it'll be added to your jar automatically.",
       "unavailable": "Purchases aren't available on this device right now.",
-      "noCashValue": "Your Dime Jar holds prepaid Dimebell fees. It has no cash value and can't be withdrawn or transferred.",
+      "noCashValue": "The jar has no cash value and can't be withdrawn or transferred.",
       "appleRefunds": "Refunds are handled by Apple",
       "graceNotMoney": "Grace is separate and is never money.",
       "historyTitle": "History",
@@ -972,17 +993,17 @@
       "homeLowTitle": "Fill your Dime Jar to set alarms",
       "homeLowBody": "You need at least {min} in your jar to set or change alarms. Alarms you've set still ring.",
       "homeEmptyTitle": "Your Dime Jar is empty",
-      "homeEmptyNeedsJar": "Add at least {min} to your Dime Jar to set alarms.",
+      "homeEmptyNeedsJar": "Set your first alarm. It's free.",
       "homeStatusEmpty": "Jar empty. Alarms ring, fees off.",
       "leftInJar": "Left in your jar: {amount}",
       "snoozeJarEmpty": "Snooze · jar empty, no fee",
       "emptyNotice": {
         "title": "Your Dime Jar is empty",
-        "body": "Your alarms still ring, with fees off. Add at least $1 to set or change alarms."
+        "body": "Your alarms still ring, with fees off. Add to your jar to turn fees back on."
       },
       "eraseForfeit": "You have {amount} in your Dime Jar. It has no cash value, so it's given up when you erase your data. For a purchase refund, ask Apple at reportaproblem.apple.com.",
       "eraseEmpty": "Your Dime Jar is empty. Nothing is given up.",
-      "statusEmptyNoAlarms": "Empty: add at least {min} to set alarms",
+      "statusEmptyNoAlarms": "Empty: snooze fees are off",
       "onThisPhone": "Your jar is stored only on this phone. It's lost if you delete the app or move to a new phone without a backup that includes it.",
       "firstBuyTitle": "Before your first jar pack",
       "firstBuyBody": "Your Dime Jar is stored only on this phone. There's no account and no copy on our side, so it's lost if you delete the app or move to a new phone without a backup that includes it. Jar packs are prepaid Dimebell fees with no cash value.",
@@ -991,6 +1012,138 @@
       "morningRanOut": "Your Dime Jar ran out, so later fees this morning were $0.",
       "rowSnooze": "Snooze · {alarmLabel}",
       "rowLate": "Late fee · {alarmLabel}"
+    },
+    "v3": {
+      "home": {
+        "statusFeesOff": "Set · snooze fees off",
+        "statusCheck": "Check your settings",
+        "graceWithPlus": "Grace comes with Dimebell Plus",
+        "feesOffLine": "Snooze fees off · Free alarm",
+        "statusTestRing": "Set",
+        "runTestRing": "Run the test ring",
+        "feesOffLinePlus": "Snooze fees off"
+      },
+      "editor": {
+        "plusRequired": "One alarm is free. More alarms come with Dimebell Plus.",
+        "seePlus": "See Dimebell Plus",
+        "snoozeValueOff": "10 minutes · no fee",
+        "previewOff": "{day} at {time}. This alarm rings with snooze fees off.",
+        "turnFeesOn": "Turn snooze fees on",
+        "plusPreview": "More alarms come with Dimebell Plus."
+      },
+      "plus": {
+        "title": "Dimebell Plus",
+        "body": "Get up at the first ring, with every alarm you need.",
+        "feature": {
+          "unlimited": "As many alarms as you need",
+          "grace": "Grace: on-time mornings earn cover for a snooze, while snooze fees are on",
+          "history": "Your full history of mornings"
+        },
+        "yearlyTrial": "Dimebell Plus Yearly: {days} days free, then {price} a year",
+        "yearly": "Dimebell Plus Yearly: {price} a year",
+        "monthly": "Dimebell Plus Monthly: {price} a month",
+        "selected": "Selected",
+        "startTrial": "Start my {days} free days",
+        "subscribe": "Subscribe for {price}",
+        "keepFree": "Keep one free alarm",
+        "sameEitherWay": "You pay the same whether you snooze or not. Snooze fees are optional and separate.",
+        "renewalTrial": "Free for {days} days, then {price} {period}. Renews automatically until you cancel. Cancel at least 24 hours before the trial or a period ends to avoid the next charge. Manage or cancel in your Apple Account settings.",
+        "renewal": "{price} {period}. Renews automatically until you cancel. Cancel at least 24 hours before a period ends to avoid the next charge. Manage or cancel in your Apple Account settings.",
+        "per": {
+          "year": "a year",
+          "month": "a month"
+        },
+        "restore": "Restore purchases",
+        "restored": "Dimebell Plus is back on.",
+        "nothingToRestore": "No Dimebell Plus subscription found for this Apple Account.",
+        "welcome": "Welcome to Dimebell Plus.",
+        "pending": "Waiting for approval. Plus turns on when Apple confirms it.",
+        "failed": "That didn't go through. Nothing was charged. Try again in a moment.",
+        "unavailable": "Purchases aren't available on this device right now.",
+        "activeTitle": "You have Dimebell Plus",
+        "activeBody": "Unlimited alarms and your full history are on. Grace works while snooze fees are on.",
+        "activeRenews": "Renews on {date} unless you cancel.",
+        "manage": "Manage or cancel in your Apple Account settings (Settings > your name > Subscriptions).",
+        "done": "Done",
+        "unreachable": "Couldn't reach the App Store. Check your connection and try again.",
+        "activeEnds": "Plus ends on {date}. Auto-renew is off.",
+        "activeTrial": "Your free trial ends on {date}. Plus then renews unless you cancel."
+      },
+      "notices": {
+        "stillUpTitle": "Still up?",
+        "stillUpBody": "Tap to confirm you're up and keep this morning's Grace.",
+        "goodMorningTitle": "Good morning",
+        "goodMorningBody": "You stopped your alarm. Tap to see your morning."
+      },
+      "mornings": {
+        "title": "Your mornings",
+        "empty": "Your mornings show here after your first alarm rings.",
+        "more": "{count} earlier morning is in your full history with Dimebell Plus.",
+        "morePlural": "{count} earlier mornings are in your full history with Dimebell Plus.",
+        "feesNote": "Every fee and refund stays in the Dime Jar history, with or without Plus.",
+        "feesOff": "Snooze fees off",
+        "notFound": "We couldn’t find that morning. It may have been erased."
+      },
+      "share": {
+        "button": "Share Dimebell",
+        "text": "I am getting up at the first ring with Dimebell. {url}"
+      },
+      "offer": {
+        "jarTitle": "Fees would have been {amount} this morning.",
+        "jarBody": "Turn snooze fees on? They come out of a jar you fill yourself, never more than {day} a day. To stop them, revoke the authorization in Settings any time.",
+        "jarCta": "Turn fees on"
+      },
+      "jar": {
+        "signFirstTitle": "Sign the fee authorization first",
+        "signFirstBody": "Fees come out of the jar only after you agree to them. Read and sign it, then add money here.",
+        "signFirstCta": "Read and sign",
+        "statusOptional": "Optional · fees off",
+        "graceWithPlus": "Comes with Dimebell Plus"
+      },
+      "settings": {
+        "plusRow": "Dimebell Plus",
+        "plusOn": "On",
+        "plusOff": "Unlimited alarms, your full history and Grace (with snooze fees on)",
+        "jarOptional": "Optional. Snooze fees are off.",
+        "plusFree": "Free",
+        "pauseShortNoGrace": "No fees while paused. Alarms keep ringing.",
+        "windDownHintNoGrace": "Tap \"Going to sleep\" and put the phone down. Dimebell can't see what other apps you use.",
+        "pauseShortFeesOff": "Alarms keep ringing. Paused mornings don’t count for the challenge or reset it.",
+        "onlyWithFees": "Only while snooze fees are on",
+        "planRow": "Your plan"
+      },
+      "readiness": {
+        "optional": "Optional",
+        "feesOptional": "Snooze fees are off. Your alarms still ring.",
+        "authorizationOptional": "Not signed. Only needed if you turn snooze fees on.",
+        "subtitleFeesOff": "We check these so your alarm can really ring.",
+        "allGoodFeesOff": "All set. Your alarm is ready.",
+        "checkTitleFeesOff": "Worth a look",
+        "checkBodyFeesOff": "We couldn't confirm {item}. Fix it so your alarm rings the way you expect."
+      },
+      "grace": {
+        "needsFees": "Works while snooze fees are on. It is not money.",
+        "needsPlusBody": "With Plus and snooze fees on, on-time mornings earn Grace, and 10 Grace covers a snooze. Without fees there's nothing for Grace to cover, so none is earned.",
+        "needsFeesTitle": "Grace works while snooze fees are on",
+        "needsFeesBody": "Grace is earned and used only on mornings with snooze fees on: a signed fee authorization and money in your Dime Jar. With fees off there's nothing for it to cover.",
+        "historyEmpty": "No Grace yet."
+      },
+      "erase": {
+        "plusNote": "Erasing does not cancel Dimebell Plus. Manage or cancel it in your Apple Account settings."
+      },
+      "pause": {
+        "confirmFeesOff": "Pause",
+        "howFeesOff": "While paused, mornings don’t count for the challenge or reset it. Your alarms keep ringing. Turn one off on Home if you would rather sleep in. A pause covers alarms at least 1 hour after you start it.",
+        "howNoGrace": "While paused: no fees. Your alarms keep ringing. Turn one off on Home if you would rather sleep in. A pause covers alarms at least 1 hour after you start it. For an alarm sooner than that, use a sick day.",
+        "activeNoGrace": "Paused until {date}. No fees.",
+        "activeOpenNoGrace": "Paused. No fees.",
+        "activeFeesOff": "Paused until {date}. Alarms keep ringing.",
+        "activeOpenFeesOff": "Paused. Alarms keep ringing.",
+        "resumedFeesOff": "Welcome back. Your mornings count for the challenge again.",
+        "notYetBodyFeesOff": "Your {time} alarm still counts for the challenge: it is less than 1 hour after the pause started.",
+        "morningBodyNoGrace": "Paused. No fees.",
+        "morningBodyFeesOff": "Paused. This morning doesn’t count for the challenge."
+      }
     }
   },
   "challenge": {
@@ -1008,9 +1161,9 @@
     "doneBody": "Seven mornings in a row, no snooze. That rhythm is yours now.",
     "explainerTitle": "How it works",
     "rules": [
-      "A morning counts when you stop the alarm at the first ring, with no snooze.",
+      "A morning counts when you stop the alarm at the first ring, with no snooze, or tap “I'm up” before it rings.",
       "A snooze or a late stop starts the count again. Every morning is a fresh start.",
-      "Sick days, paused nights and nights with fees off don’t count and don’t reset it."
+      "Sick days, paused nights and mornings we couldn’t confirm don’t count and don’t reset it. With snooze fees off, your mornings count just the same."
     ],
     "noMoney": "Just for you: no money, no Grace, no prizes. Only the streak.",
     "homeCard": "No-Snooze Challenge",

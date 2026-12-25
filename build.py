@@ -50,11 +50,11 @@ PROVIDER_TOKEN = ""
 
 # Fee examples on the home, support and snooze-fee pages. check_fee_terms() stops the build if the synced
 # fee authorization no longer says the same thing.
-SNOOZE_MINUTES, LATE_MINUTES = 10, 15
+SNOOZE_MINUTES, LATE_MINUTES = 10, 30
 SNOOZE_CENTS, LATE_CENTS, DAY_CAP_CENTS = 10, 100, 200
 
 DESCRIPTIONS = {
-    "": "An iPhone alarm that takes $0.10 when you snooze. Get up at the first ring and it takes nothing. Capped at $2 a day.",
+    "": "An iPhone alarm with optional snooze fees: $0.10 a snooze, capped at $2 a day. One alarm is free.",
     "support/": "Get help with Dimebell: contact us, dispute a fee, and see how alarms, fees and the Dime Jar work.",
     "terms/": "The terms for using Dimebell, the alarm with small snooze fees.",
     "privacy/": "What Dimebell keeps on your phone, and the little that leaves it.",
@@ -116,11 +116,11 @@ def check_fee_terms():
 
 
 def fee_table():
-    rows = [("Up at the first ring", 0), ("Snooze once", 1), ("Snooze twice", 2), ("Snooze three times", 3)]
+    rows = [("Up at the first ring", 0), ("Snooze once", 1), ("Snooze twice", 2), ("Snooze three times", 3), ("Snooze four times", 4)]
     body = "".join(f"<tr><td>{label}</td><td>{money(fee_after(n))}</td></tr>" for label, n in rows)
     return f"""<table class="fees"><thead><tr><th>Your morning</th><th>Fee</th></tr></thead><tbody>{body}
 <tr><td>The most in one day</td><td>{money(DAY_CAP_CENTS)}</td></tr></tbody></table>
-<p class="muted">Each snooze is {SNOOZE_MINUTES} minutes and costs {money(SNOOZE_CENTS)}. If the alarm still isn't stopped {LATE_MINUTES} minutes after it first rang, there is a {money(LATE_CENTS)} late fee, once per alarm. A second snooze runs past that mark, which is why the price jumps.</p>"""
+<p class="muted">Each snooze is {SNOOZE_MINUTES} minutes and costs {money(SNOOZE_CENTS)}. If the alarm still isn't stopped {LATE_MINUTES} minutes after it first rang, there is a {money(LATE_CENTS)} late fee, once per alarm. A fourth snooze runs past that mark, which is why the price jumps. Fees are optional: they stay off until you sign the fee authorization and fill your Dime Jar.</p>"""
 
 
 def store_cta():
@@ -277,7 +277,7 @@ def build():
     landing = f"""<section class="hero split">
 <div>
 <h1>Snooze costs a dime.</h1>
-<p class="lead">{html.escape(name)} is an iPhone alarm that takes {money(SNOOZE_CENTS)} when you snooze. Get up at the first ring and it takes nothing.</p>
+<p class="lead">{html.escape(name)} is an iPhone alarm that can take {money(SNOOZE_CENTS)} when you snooze. Get up at the first ring and it takes nothing. One alarm is free.</p>
 {store_cta()}
 </div>
 <img class="phone" src="assets/ring.png" width="560" height="1181" alt="The {html.escape(name)} alarm ringing at 7:00 AM. The snooze button reads Snooze, $0.10, above a large Stop button.">
@@ -287,11 +287,12 @@ def build():
 <h2>Before you start</h2>
 <div class="card">
 <ul>
-<li>You need a Dime Jar pack before your first alarm. Packs are In-App Purchases from $4.99, and fees come out of the jar.</li>
+<li>One alarm is free and rings with fees off: no purchase, no sign-up.</li>
+<li>Snooze fees are optional. Turn them on by signing the fee authorization and filling a Dime Jar: packs are In-App Purchases from $4.99, and fees come out of the jar.</li>
 <li>Fees stop at $2 a day, $10 a week and $30 a month. An empty jar means no fees, never a debt.</li>
 <li>No ring, no charge. If the app can't confirm your alarm rang, there is no fee.</li>
 <li>Dispute any fee in the app within 30 days and it goes back in your jar.</li>
-<li>On-time mornings earn Grace, which can cover a snooze. Grace is not money.</li>
+<li>Dimebell Plus ($29.99 a year with a 7-day free trial, or $5.99 a month) adds unlimited alarms, your full history and Grace: with fees on, on-time mornings earn cover for a snooze. Grace is not money.</li>
 </ul>
 </div>
 <h2>Who keeps the dimes?</h2>
@@ -330,7 +331,7 @@ def build():
     write("support/index.html", page("Support", support, "support/", copy))
 
     answers = f"""<h1>An alarm that charges you to snooze</h1>
-<p class="lead">{html.escape(name)} takes {money(SNOOZE_CENTS)} from a prepaid jar each time you tap Snooze. Here is how that works, and the questions people ask first.</p>
+<p class="lead">{html.escape(name)} can take {money(SNOOZE_CENTS)} from a prepaid jar each time you tap Snooze, if you turn fees on. Here is how that works, and the questions people ask first.</p>
 <h2>What does a snooze cost?</h2>
 {fee_table()}
 <h2>Can it run up a big bill?</h2>
@@ -344,7 +345,7 @@ def build():
 <h2>What about sick days?</h2>
 <p>You get 4 sick days every 30 days. Use one up to 12 hours after the alarm and that alarm's fees go back in your jar. For a vacation, pause for as long as you need.</p>
 <h2>What do I need?</h2>
-<p>An iPhone with iOS 26 or later. You must be 18 or older and in the US. A Dime Jar pack is needed before your first alarm: $4.99 adds $5, $9.99 adds $10 and $19.99 adds $20.</p>
+<p>An iPhone with iOS 26 or later. You must be 18 or older and in the US. One alarm is free. For snooze fees, sign the fee authorization and fill a Dime Jar: $4.99 adds $5, $9.99 adds $10 and $19.99 adds $20. Dimebell Plus adds unlimited alarms for $29.99 a year (7-day free trial) or $5.99 a month.</p>
 <p>{store_cta()}</p>
 <p class="muted">The full rules are in the <a href="../charge-authorization/">Fee Authorization</a> and <a href="../terms/">Terms</a>.</p>
 """
