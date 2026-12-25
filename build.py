@@ -45,8 +45,8 @@ BASE_URL = "https://fae-apps.github.io/dimebell-site/"
 # "soon" until the app has a public App Store page, then "preorder" or "live".
 STORE_STATUS = "soon"
 APP_ID = "6846474954"
-# App Store Connect > App Analytics > Campaigns. Without it, store taps from the site aren't attributed.
-PROVIDER_TOKEN = ""
+# The account provider ID. After launch, check it against a link made in App Store Connect > App Analytics > Campaigns.
+PROVIDER_TOKEN = "129312181"
 
 # Fee examples on the home, support and snooze-fee pages. check_fee_terms() stops the build if the synced
 # fee authorization no longer says the same thing.
