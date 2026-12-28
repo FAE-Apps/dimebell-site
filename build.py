@@ -43,7 +43,7 @@ SUPPORT_EMAIL = "mike@formeragencyexecs.com"
 BASE_URL = "https://fae-apps.github.io/dimebell-site/"
 
 # "soon" until the app has a public App Store page, then "preorder" or "live".
-STORE_STATUS = "soon"
+STORE_STATUS = "live"
 APP_ID = "6846474954"
 # The account provider ID. After launch, check it against a link made in App Store Connect > App Analytics > Campaigns.
 PROVIDER_TOKEN = "129312181"
